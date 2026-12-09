@@ -12,6 +12,7 @@ The investigations below are numbered in the order they were written. Read them 
 6. [Investigation 006 — The New Covenant, the Law, and the Governed Will](INVESTIGATION-006-NEW-COVENANT-LAW-GRACE-FAITH-AND-THE-WILL.md)
 7. [Investigation 007 — The Governed Will: Pharaoh, the Hardening of the Heart, and the Authority of God](INVESTIGATION-007-GOVERNED-WILL-PHARAOH-AND-THE-HARDENING-OF-THE-HEART.md)
 8. [Investigation 008 — When God Gives Them Over: The Heart, Human Desire, and Divine Judgment](INVESTIGATION-008-WHEN-GOD-GIVES-THEM-OVER.md)
+9. [Investigation 009 — Judicial Hardening, Human Persistence, and the Promise of a New Heart](INVESTIGATION-009-JUDICIAL-HARDENING-AND-THE-NEW-HEART.md)
 
 ## Reading principle
 
