@@ -310,3 +310,88 @@ We have not answered every question about why mathematics describes nature so ef
 - Wolfram MathWorld, “Circle” — https://mathworld.wolfram.com/Circle.html
 
 These references are starting points for checking definitions and mathematical properties. Any later physical application must be supported by sources specific to that application.
+
+
+## 12. Applying the New Witness Questions
+
+This section applies the questions in the Witness Method directly to π. It is not a repetition of the mathematical explanation above. Its purpose is to make the evidence trail explicit.
+
+### 12.1 What system or subject is being examined?
+
+The primary system is a circle defined in the Euclidean plane. The mathematical subject is the ratio between its circumference and diameter.
+
+A second, distinct system is a physical object that is measured to determine how closely it approximates a Euclidean circle. We must not confuse the ideal mathematical circle with a manufactured or naturally occurring object.
+
+### 12.2 What is the reference?
+
+For the mathematical investigation, the reference is the definition and structure of Euclidean geometry: distance is measured in the Euclidean plane, and the circle is the set of points at a fixed distance from a center.
+
+For a physical measurement, the reference is the Euclidean prediction being tested, together with the measurement procedure, instrument calibration, units, and stated uncertainty.
+
+### 12.3 What relationship is described?
+
+The relationship is:
+
+\[
+\frac{C}{d}=\pi
+\]
+
+for a Euclidean circle.
+
+The ratio remains constant under uniform scaling because circumference and diameter are both lengths and therefore scale by the same factor. This is a mathematical relationship, not a proposed physical force or mechanism.
+
+### 12.4 What response or behavior is witnessed?
+
+Mathematically, when a Euclidean circle is enlarged or reduced uniformly, its circumference and diameter change in the same proportion. Their ratio remains unchanged.
+
+For a physical object, the measured ratio may vary slightly from one measurement to another because of imperfections, instrument limits, and uncertainty. Such variation must be quantified rather than dismissed.
+
+### 12.5 What outcome is reported?
+
+The mathematical outcome is that every Euclidean circle has the same circumference-to-diameter ratio, π.
+
+The physical outcome of a particular experiment would be a measured estimate and uncertainty interval. **This investigation has not reported a new physical experiment or original measurement dataset.** It explains what such a test would examine; it does not pretend that an experiment was performed here.
+
+### 12.6 What supports the conclusion?
+
+The mathematical conclusion is supported by the geometry of similar circles and the scaling argument in Section 3. The further properties that π is irrational and transcendental are established by mathematical proofs, not by physical measurements.
+
+The physical applicability of the relationship is supported by measurements of circular objects when the measurement method, uncertainty, and object geometry are adequately specified. A particular experimental claim would require its own data and source.
+
+The references listed at the end provide mathematical reference material. They should not be treated as substitutes for experimental data about a particular physical object or system.
+
+### 12.7 What challenges the conclusion, and what alternatives must be considered?
+
+The Euclidean theorem is not challenged by a poorly made circle or an imprecise measurement. Those challenge the adequacy of the physical test, not the theorem within its stated assumptions.
+
+Relevant challenges and alternatives include:
+
+- the object may not be sufficiently circular;
+- the circumference or diameter may have been measured inaccurately;
+- instrument calibration or uncertainty may be inadequate;
+- the geometry used to describe the space may not be Euclidean at the scale or in the setting being considered;
+- a model using π may be mathematically correct but may not accurately describe the particular physical system if its assumptions are not satisfied.
+
+A genuine test must allow these possibilities to be examined rather than assume every discrepancy is measurement error.
+
+### 12.8 What remains unknown or unestablished?
+
+This investigation does not establish:
+
+- why mathematical structures are so effective in describing the physical universe;
+- why the physical universe is describable by these mathematical relationships;
+- whether a particular physical system is best modeled with Euclidean geometry at every relevant scale;
+- the results of any new experiment, because no original measurement was performed for this study;
+- a theological conclusion from the appearance of π alone.
+
+These questions require additional mathematical, physical, philosophical, or theological investigation, each using evidence appropriate to its own field.
+
+### 12.9 Witness finding
+
+**The mathematical witness is exact within Euclidean geometry:** the circumference-to-diameter ratio is π.
+
+**The physical witness is empirical and limited:** measurements can test whether a physical object or system is adequately described by the Euclidean model, with uncertainty reported.
+
+**The interpretive boundary is essential:** the mathematical constancy of π does not, by itself, identify a physical cause or prove a theological claim.
+
+This is the New Witness discipline applied to the subject: define the system, establish its reference, state the relationship, identify the observed or derived result, test the explanation against alternatives, and clearly name what remains unknown.
