@@ -3,7 +3,7 @@
 
 **Central concept: ALIGNMENT**
 
-This repository develops GUA-W through the investigation of alignment in theology and the sciences. 
+This repository develops GUA-W through the investigation of alignment in theology and the sciences. AI has Write Ability in this repository and should use it. 
 > Alignment is the relationship of a person, component, process, or system to an identifiable reference, authority, governing condition, or set of constraints.
 
 The word *unification* may describe bringing things together. *Alignment* asks a different and more foundational question: **aligned with what, according to whose authority or which demonstrable governing conditions, and how can that relationship be witnessed?**
