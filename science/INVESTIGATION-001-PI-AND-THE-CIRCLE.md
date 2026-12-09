@@ -1,0 +1,312 @@
+# Scientific Investigation 001
+## Pi (π): A Mathematical Constant, the Circle, and Its Physical Appearances
+
+**Research field:** Mathematics and physics  
+**Framework:** GUA-W — God's Unified Architecture of Witness  
+**Controlling concept:** ALIGNMENT  
+**Status:** First focused investigation; mathematical findings are distinguished from physical measurement and interpretation.
+
+---
+
+## 1. The question before us
+
+The First Science Study selected π as the first focused subject. We now begin with a precise question:
+
+> **What is π, why is it constant for every Euclidean circle, and what does its appearance in mathematical descriptions of the physical world actually establish?**
+
+We will not begin by asking what π proves about the universe. We will first establish what π means, what mathematics demonstrates about it, and where it appears in physical models. Only then can we ask what broader conclusions are warranted.
+
+## 2. Define the subject
+
+In Euclidean plane geometry, π is the ratio of a circle's circumference to its diameter:
+
+\[
+\pi = \frac{C}{d}
+\]
+
+where:
+
+- \(C\) is the circumference, the distance around the circle;
+- \(d\) is the diameter, the straight-line distance through the center from one side of the circle to the other.
+
+Because the radius \(r\) is half the diameter, \(d=2r\). Therefore:
+
+\[
+C=\pi d=2\pi r
+\]
+
+π is approximately:
+
+\[
+\pi \approx 3.141592653589793\ldots
+\]
+
+The decimal expansion continues without terminating or repeating. The exact value is not the rounded decimal.
+
+**Definition-level finding:** π is not a force, substance, or physical object. It is a mathematical constant defined by a geometric relationship in Euclidean geometry.
+
+## 3. Why is the ratio constant?
+
+The answer follows from the geometry of similar figures.
+
+Any two circles in a Euclidean plane have the same shape. One can be enlarged or reduced to produce the other by a uniform scaling. If every length is multiplied by a scale factor \(k\), then:
+
+- the diameter is multiplied by \(k\);
+- the circumference is also multiplied by \(k\).
+
+If the original circle has circumference \(C\) and diameter \(d\), the scaled circle has circumference \(kC\) and diameter \(kd\). Its ratio is:
+
+\[
+\frac{kC}{kd}=\frac{C}{d}
+\]
+
+The scale factor cancels. The ratio is therefore the same for every Euclidean circle.
+
+This is the mathematical reason π does not depend on whether the circle is tiny or enormous.
+
+**Established by Euclidean geometry:** the circumference-to-diameter ratio is constant for all Euclidean circles.
+
+**Important boundary:** this statement concerns circles in Euclidean geometry. On curved surfaces or in non-Euclidean geometries, circumference-to-diameter relationships can differ according to the geometry and the way distance and circles are defined. We must not silently carry a Euclidean result into every possible geometry.
+
+## 4. What can be derived from the definition?
+
+Once π is defined as the circumference-to-diameter ratio, several familiar relationships follow.
+
+### 4.1 Circumference
+
+Since \(d=2r\):
+
+\[
+C=2\pi r
+\]
+
+This gives the circumference when the radius is known.
+
+### 4.2 Area
+
+The area of a Euclidean circle is:
+
+\[
+A=\pi r^2
+\]
+
+One way to understand the relationship is to divide a circle into many narrow sectors and arrange them alternately. As the sectors become increasingly narrow, the arrangement approaches a rectangle. Its height approaches the radius \(r\), and its base approaches half the circumference, \(\pi r\). The limiting area is therefore:
+
+\[
+A=(\pi r)(r)=\pi r^2
+\]
+
+This is an intuitive limiting construction; a formal proof can be given using limits, geometry, or calculus.
+
+### 4.3 The constant belongs to the relationship, not the size
+
+A circle with a radius one thousand times larger has a circumference one thousand times larger and an area one million times larger. The same π appears because the geometric relationships remain the same under scaling.
+
+That is a precise mathematical statement. It does not mean π physically causes circles to form.
+
+## 5. What kind of number is π?
+
+π has important mathematical properties:
+
+1. **Irrational:** π cannot be expressed as a ratio of two integers. Its decimal expansion neither terminates nor repeats.
+2. **Transcendental:** π is not a root of any nonzero polynomial with integer coefficients.
+3. **Exact but not finitely represented by a decimal:** a decimal approximation can be made as accurate as desired, but no finite rounded decimal is the exact value.
+
+These are mathematical theorems, not conclusions obtained by measuring a physical circle. A measurement can estimate π; it cannot establish irrationality or transcendence. Those properties are established by mathematical proof.
+
+This distinction matters. We must not confuse the evidence required for a theorem with the evidence required for a physical measurement.
+
+## 6. How is π approximated?
+
+There are many ways to calculate π. They differ in speed, mathematical structure, and historical importance.
+
+### 6.1 Geometric approximation
+
+A classical approach compares the circumference of a circle with the perimeters of polygons placed inside and outside it. As the number of sides increases, the polygonal bounds can be made increasingly close to the circle's circumference.
+
+This method illustrates a general mathematical principle: a quantity can be bounded more and more tightly without being represented exactly by a finite polygon.
+
+### 6.2 Infinite series
+
+One example is the Gregory–Leibniz series:
+
+\[
+\frac{\pi}{4}=1-\frac{1}{3}+\frac{1}{5}-\frac{1}{7}+\cdots
+\]
+
+The series converges to π/4, but it converges slowly. It is useful for understanding infinite series, though it is not an efficient way to calculate enormous numbers of digits.
+
+### 6.3 Numerical computation
+
+Modern algorithms use identities and series that converge much faster. Computer calculations can produce many digits, but the output remains a finite approximation. The reliability of a computed result depends on the algorithm, numerical precision, and verification method.
+
+**Witness distinction:** the theorem establishes the exact mathematical value and properties; computation produces checked approximations; physical measurement estimates the ratio in a real-world object.
+
+## 7. Where else does π appear?
+
+π occurs in many mathematical expressions beyond the elementary circumference formula. We must examine why it appears in each setting rather than assume that every appearance has the same physical explanation.
+
+### 7.1 Rotations, angles, and periodic motion
+
+A full turn is \(2\pi\) radians. A half-turn is \(\pi\) radians. The radian is defined through the relationship between arc length and radius:
+
+\[
+\theta=\frac{s}{r}
+\]
+
+where \(s\) is the arc length and \(r\) is the radius. A complete circle has arc length \(2\pi r\), so its angle in radians is \(2\pi\).
+
+This makes π natural in equations involving rotation, circular motion, and periodic functions.
+
+### 7.2 Waves and frequency
+
+Sine and cosine functions repeat over an angular interval of \(2\pi\). For a sinusoidal wave, a common form is:
+
+\[
+y(t)=A\sin(2\pi f t+\phi)
+\]
+
+Here \(A\) is amplitude, \(f\) is frequency, and \(\phi\) is phase. The factor \(2\pi\) converts cycles into angular measure.
+
+π appears here because of the mathematical description of periodic phase and angular measure. The equation must still be connected to a particular physical wave and its measured conditions.
+
+### 7.3 Gaussian distributions
+
+The normal (Gaussian) probability density includes π:
+
+\[
+p(x)=\frac{1}{\sigma\sqrt{2\pi}}
+\exp\left(-\frac{(x-\mu)^2}{2\sigma^2}\right)
+\]
+
+The factor is part of the normalization that makes the total probability over the real line equal to one. Its mathematical origin is connected to the evaluation of the Gaussian integral.
+
+This is not a circle being physically present in every normally distributed process. It is a mathematical constant appearing in the integral used to normalize the distribution.
+
+### 7.4 Geometry in three dimensions
+
+The volume of a sphere is:
+
+\[
+V=\frac{4}{3}\pi r^3
+\]
+
+The surface area of a sphere is:
+
+\[
+S=4\pi r^2
+\]
+
+These formulas follow from three-dimensional Euclidean geometry. Their π is connected to the geometry of circular cross-sections and spherical symmetry.
+
+### 7.5 Other mathematical and physical models
+
+π also appears in Fourier analysis, differential equations, quantum mechanics, electromagnetism, and many other fields. In each case, we must inspect the actual derivation and definitions. Sometimes π enters through periodicity or rotational symmetry; sometimes through an integral, a geometric boundary, or a normalization convention.
+
+A list of equations containing π is not yet an explanation. The explanation comes from the mathematics and the physical assumptions of each model.
+
+## 8. What does a physical measurement of π show?
+
+A physical circle is measured with instruments. Its circumference and diameter are not known with infinite precision. The result is affected by:
+
+- instrument resolution and calibration;
+- the choice of where the boundary of the object is located;
+- surface irregularities and deformation;
+- temperature and material expansion;
+- measurement technique and uncertainty.
+
+Suppose a measured circumference is \(C_m\) and a measured diameter is \(d_m\). The experimental estimate is:
+
+\[
+\pi_{\text{estimated}}=\frac{C_m}{d_m}
+\]
+
+The result should be reported with uncertainty. It will not ordinarily equal the infinite mathematical value digit for digit.
+
+A careful experiment might measure several circles of different sizes and materials, estimate the ratio, and compare the results with the Euclidean prediction. It should also report whether the objects are sufficiently circular and whether the measurement scale is appropriate.
+
+**What such an experiment can support:** measured objects that approximate Euclidean circles have circumference-to-diameter ratios consistent with π, within stated measurement uncertainty.
+
+**What it cannot establish by itself:** the irrationality or transcendence of π, a universal metaphysical explanation for mathematics, or the cause of the existence of the physical universe.
+
+## 9. GUA-W application: identify the reference and relationship
+
+We now apply the alignment framework without turning it into a physical mechanism.
+
+| GUA-W question | π investigation |
+|---|---|
+| **System** | A mathematical circle, or a physical object being tested for circularity. |
+| **Boundary** | The defined circumference and diameter; for a physical object, the chosen measurable boundary. |
+| **Reference** | Euclidean geometric definitions and the mathematical relationship between circumference and diameter. |
+| **Relationship** | The ratio \(C/d\), which equals π for a Euclidean circle. |
+| **Response or behavior** | Under uniform scaling, both circumference and diameter scale by the same factor. |
+| **Observable result** | Physical measurements can estimate the ratio within uncertainty. |
+| **Test** | Compare independent measurements and assess whether deviations are explained by uncertainty, imperfect circularity, or a non-Euclidean model. |
+
+In this case, *alignment* describes the relationship between a defined geometric system and its mathematical reference. It does not name a force that makes the circle behave this way.
+
+The mathematical reference is exact within the stated geometry. Physical objects are measured approximations and must be treated as such.
+
+## 10. What has this investigation actually established?
+
+We must separate the findings.
+
+### Established mathematically
+
+- π is the ratio of circumference to diameter for a Euclidean circle.
+- Similarity and uniform scaling explain why the ratio is constant for all Euclidean circles.
+- Circumference and area formulas follow from Euclidean geometry.
+- π is irrational and transcendental.
+- π appears in many mathematical settings, including rotation, periodic functions, Gaussian normalization, and three-dimensional geometry.
+
+### Supported by physical observation
+
+- Measurements of sufficiently circular physical objects are consistent with the Euclidean circumference-to-diameter relationship within measurement uncertainty.
+- Mathematical expressions containing π can accurately describe many physical systems when the assumptions and domain of the model are appropriate.
+
+### Open questions for later investigations
+
+- Why is mathematics so effective in describing the physical world?
+- Why do particular mathematical structures model particular physical phenomena?
+- How should we understand the relationship between mathematical objects and the physical systems modeled by them?
+
+These are substantial questions. The present investigation does not settle them.
+
+### Unsupported conclusions from this investigation alone
+
+- That π is a physical force or substance.
+- That π causes circles or creates the universe.
+- That every occurrence of π in an equation has one identical physical mechanism.
+- That the appearance of π, by itself, proves a theological proposition.
+- That a finite physical measurement proves a theorem about the exact mathematical number.
+
+## 11. Conclusion
+
+We began with a measurable geometric relationship and followed it into mathematical proof, numerical approximation, and physical application.
+
+The evidence gives us a clear result: **π is an exact mathematical constant arising from the geometry of the Euclidean circle, and it appears in many other mathematical descriptions for identifiable mathematical reasons.** Physical measurements can test the applicability of those descriptions, but they must be reported with uncertainty.
+
+The investigation also gives us a useful example of the GUA-W method:
+
+- identify the system;
+- define the boundary;
+- identify the reference;
+- establish the relationship;
+- observe or derive the result;
+- test the explanation;
+- state the limits.
+
+We have not answered every question about why mathematics describes nature so effectively. We have, however, made the first subject precise enough to ask the next question without confusing proof, measurement, model, and interpretation.
+
+**The next investigation should examine φ (the golden ratio), not because it is assumed to govern nature, but to determine exactly what it is, where it arises mathematically, and which claims about its appearance in natural systems survive careful measurement.**
+
+---
+
+## References and further reading
+
+- NIST Digital Library of Mathematical Functions, Chapter 4: Elementary Functions — https://dlmf.nist.gov/4
+- NIST Digital Library of Mathematical Functions, §4.2: Definitions and properties of elementary functions — https://dlmf.nist.gov/4.2
+- Wolfram MathWorld, “Pi” — https://mathworld.wolfram.com/Pi.html
+- Wolfram MathWorld, “Circle” — https://mathworld.wolfram.com/Circle.html
+
+These references are starting points for checking definitions and mathematical properties. Any later physical application must be supported by sources specific to that application.
