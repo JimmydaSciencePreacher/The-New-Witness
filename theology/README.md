@@ -13,9 +13,10 @@ The investigations below are numbered in the order they were written. Read them 
 7. [Investigation 007 — The Governed Will: Pharaoh, the Hardening of the Heart, and the Authority of God](INVESTIGATION-007-GOVERNED-WILL-PHARAOH-AND-THE-HARDENING-OF-THE-HEART.md)
 8. [Investigation 008 — When God Gives Them Over: The Heart, Human Desire, and Divine Judgment](INVESTIGATION-008-WHEN-GOD-GIVES-THEM-OVER.md)
 9. [Investigation 009 — Judicial Hardening, Human Persistence, and the Promise of a New Heart](INVESTIGATION-009-JUDICIAL-HARDENING-AND-THE-NEW-HEART.md)
+10. [Investigation 010 — The Father Gives, the Son Accomplishes, and God Works Within](INVESTIGATION-010-THE-FATHER-GIVES-THE-SON-ACCOMPLISHES-GOD-WORKS-IN-US.md)
 
 ## Reading principle
 
 The number identifies the writing sequence, not a claim that every investigation answers every question raised by the previous one. Follow the studies in order, compare each conclusion with its cited Scriptures, and keep explicit biblical statements distinct from inferences.
 
-New investigations will continue with **Investigation 009**.
+New investigations will continue with **Investigation 011**.
