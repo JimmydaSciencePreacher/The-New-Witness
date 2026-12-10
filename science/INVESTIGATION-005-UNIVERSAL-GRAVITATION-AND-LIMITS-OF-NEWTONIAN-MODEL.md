@@ -109,7 +109,7 @@ g\approx9.8\;\text{m}/\text{s}^2
 
 The value of g varies with location, altitude, latitude, local geology, and the rotation and shape of Earth. It is not the same universal constant as G.
 
-The displayed value of G is a rounded working value, not an exact number. The 2022 CODATA recommended value is \(6.67430(15)\times10^{-11}\;\text{m}^3\,\text{kg}^{-1}\,\text{s}^{-2}\), where the parenthetical digits express the standard uncertainty in the final quoted digits. Because precision determinations of G show appreciable scatter, a careful calculation should identify the value and uncertainty set it uses rather than imply that all experiments produce exactly the same result. NIST maintains the CODATA recommendations and the underlying references. [11]
+The displayed value of G is a rounded working value, not an exact number. The 2022 CODATA recommended value is \(6.67430(15)\times10^{-11}\;\text{m}^3\,\text{kg}^{-1}\,\text{s}^{-2}\), where the parenthetical digits express the standard uncertainty in the final quoted digits. Because precision determinations of G show appreciable scatter, a careful calculation should identify the value and uncertainty set it uses rather than imply that all experiments produce exactly the same result. NIST maintains the CODATA recommendations and the underlying references. [8]
 
 ### 3.1 Deriving g from Newton's law
 
@@ -163,7 +163,7 @@ For a freely falling test body, these equations give:
 
 If passive gravitational mass and inertial mass are equal in the same units, the ratio is one and the idealized free-fall acceleration is independent of the test body's composition and mass. Newtonian mechanics treats this equality as an empirical fact used in the theory; precision experiments test how accurately it holds.
 
-The equivalence principle is central to the development of general relativity. The weak equivalence principle states that freely falling test bodies with different compositions follow the same trajectories in a given gravitational field when non-gravitational influences are controlled. Modern tests, including the MICROSCOPE satellite experiment, have tested this universality to very high precision. This is experimental support for an equivalence, not a proof that inertial and gravitational mass are conceptually identical in every theory. [12]
+The equivalence principle is central to the development of general relativity. The weak equivalence principle states that freely falling test bodies with different compositions follow the same trajectories in a given gravitational field when non-gravitational influences are controlled. The MICROSCOPE satellite mission compared co-located titanium-alloy and platinum-alloy test masses in orbit. Its final analysis found no violation and constrained the Eötvös parameter to \(\eta=[-1.5\pm2.3\,\text{(stat)}\pm1.5\,\text{(syst)}]\times10^{-15}\) at one standard deviation in the statistical uncertainty. This is a quantitative experimental result with stated statistical and systematic uncertainties, not a claim of absolute proof. [7] This is experimental support for an equivalence, not a proof that inertial and gravitational mass are conceptually identical in every theory. [7]
 
 **Important distinction:** the cancellation of a test mass in the Newtonian equation is a mathematical consequence once the mass-equivalence assumption is made. The empirical equality itself is a physical claim tested by experiment.
 
@@ -431,9 +431,13 @@ For a spherical body of mass M, outside the body, the magnitude of the Newtonian
 g(r)=G\frac{M}{r^2}
 \]
 
-The field points toward the mass.
+The field points toward the mass. In vector form, for a point source at the origin:
 
-A test mass m placed in that field experiences a force:
+\[
+\vec g(\vec r)=-\frac{GM}{r^2}\hat r
+\]
+
+where \(\hat r\) points radially outward, so the minus sign indicates attraction toward the source. A test mass m placed in that field experiences a force:
 
 \[
 \vec F=m\vec g
