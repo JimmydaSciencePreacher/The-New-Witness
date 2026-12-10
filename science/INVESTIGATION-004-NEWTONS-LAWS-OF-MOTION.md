@@ -280,6 +280,22 @@ A straight-line relationship between net force and acceleration, for fixed mass,
 
 A published textbook's summary of experiments is secondary evidence; it is not a substitute for the raw dataset of a particular experiment. This investigation describes a reproducible experimental design but does not claim to have conducted it or to possess original measurements. The evidence for Newtonian mechanics is cumulative: repeated controlled tests and the successful prediction of many independent phenomena, not one demonstration alone. [7]
 
+### 7.3 A worked uncertainty example (hypothetical)
+
+Suppose a cart's measured net force is \(F=1.20\pm0.02\,\text{N}\) and its measured mass is \(m=0.500\pm0.001\,\text{kg}\), where the stated uncertainties are independent standard uncertainties. The predicted acceleration is:
+
+\[
+a=\frac{F}{m}=\frac{1.20}{0.500}=2.40\,\text{m/s}^2.
+\]
+
+For independent uncertainties, first-order propagation for \(a=F/m\) gives:
+
+\[
+\frac{u(a)}{a}=\sqrt{\left(\frac{u(F)}{F}\right)^2+\left(\frac{u(m)}{m}\right)^2}.
+\]
+
+Substitution gives \(u(a)\approx0.041\,\text{m/s}^2\), so the calculated prediction is approximately \(2.40\pm0.04\,\text{m/s}^2\) (standard uncertainty). This is an illustration of uncertainty propagation, not experimental data collected for this investigation. A real comparison must also include uncertainty in the measured acceleration and account for correlations and systematic effects where relevant.
+
 ### 7.2 What would challenge the model?
 
 Potential challenges include:
@@ -645,11 +661,11 @@ Future investigations should identify whether they are reusing a law of motion, 
 ## References and further reading
 
 1. OpenStax, *University Physics Volume 1*, §5.2, “Newton's First Law” (inertial frames, uniform relative motion, and the practical approximation of Earth-fixed frames). https://openstax.org/books/university-physics-volume-1/pages/5-2-newtons-first-law
-2. University of Illinois Urbana-Champaign, “Kinetics of Point Masses,” discussion of momentum form and the warning that variable-mass problems require momentum-flow accounting. https://dynamicref.web.engr.illinois.edu/rep.html
+2. University of Illinois Urbana-Champaign, “Kinetics of Point Masses,” discussion of momentum form and the warning that variable-mass problems require momentum-flow accounting. https://mechref.engr.illinois.edu/dyn/rep.html
 3. National Institute of Standards and Technology (NIST), *The International System of Units (SI)*, including the SI base units and derived units. https://www.nist.gov/pml/special-publication-330
 4. OpenStax, *University Physics Volume 1*, §5.5, “Newton's Third Law,” and §9.3, “Conservation of Linear Momentum” (interaction pairs, system boundaries, and momentum conservation). https://openstax.org/books/university-physics-volume-1/pages/5-5-newtons-third-law ; https://openstax.org/books/university-physics-volume-1/pages/9-3-conservation-of-linear-momentum
 5. OpenStax, *University Physics Volume 1*, §6.2, “Friction” (static and kinetic friction as empirical models and their conditions). https://openstax.org/books/university-physics-volume-1/pages/6-2-friction
-6. OpenStax, AP Physics Lab Manual, “Activity 2: Effect of Force on Different Masses” (cart, pulley, and added-mass investigation). https://assets.openstax.org/oscms-prodcms/media/documents/STUDENT_-_AP_Physics_Lab_Manual_Full.pdf
+6. OpenStax, AP Physics Lab Manual, “Activity 2: Effect of Force on Different Masses” (cart, pulley, and added-mass investigation). https://assets.openstax.org/oscms-prodcms/media/documents/TEACHER_-_AP_Physics_Lab_Manual_Full.pdf
 7. OpenStax, *University Physics Volume 1*, §5.3, “Newton's Second Law” (experimental basis for force-acceleration and inverse-mass relationships). https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law
 8. OpenStax, *Physics*, §10.2, “Consequences of Special Relativity” (relativistic momentum and its low-speed classical limit). https://openstax.org/books/physics/pages/10-2-consequences-of-special-relativity
 9. OpenStax, *College Physics 2e*, §28 summary (general relativity and the low-velocity, weak-gravity limit of classical physics). https://openstax.org/books/college-physics-2e/pages/28-section-summary
