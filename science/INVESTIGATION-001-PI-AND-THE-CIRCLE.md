@@ -451,7 +451,7 @@ A later investigation may strengthen the overall research sequence, but it must 
 2. Wolfram MathWorld, “Circle” (circle definition, circumference, similarity/scaling, and area). https://mathworld.wolfram.com/Circle.html
 3. Wolfram MathWorld, “Pi” (irrationality and transcendence results; Lindemann's 1882 proof). https://mathworld.wolfram.com/Pi.html
 4. OpenStax, *Calculus Volume 2*, §5.6, “Ratio and Root Tests” (Gregory–Leibniz series and convergence context). https://openstax.org/books/calculus-volume-2/pages/5-6-ratio-and-root-tests
-5. OpenStax, *Calculus Volume 2*, §6.4, “Working with Taylor Series” (normal density and Gaussian integral). https://openstax.org/books/calculus-volume-2/pages/6-4-working-with-taylor-series
+5. NIST/SEMATECH, *e-Handbook of Statistical Methods*, §1.3.6.6.1, “Normal Distribution” (normal probability density, including its normalization factor and the role of π). https://www.itl.nist.gov/div898/handbook/eda/section3/eda3661.htm
 6. NIST Technical Note 1297, Appendix A, “Law of Propagation of Uncertainty” (propagation formula, including covariance). https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty
 7. NASA Glenn Research Center, “The Transcendentality of Pi” (educational discussion of irrationality and transcendence). https://www.grc.nasa.gov/www/k-12/Numbers/Math/Mathematical_Thinking/transcendentality_of_p.htm
 
