@@ -354,10 +354,10 @@ In this study, *alignment* means a measurable relationship to a defined geometri
 
 ### Supported by scientific observation
 
-- Many plants exhibit regular phyllotactic arrangements.
-- In many spiral arrangements, divergence angles are close to the golden angle.
-- Fibonacci-number spiral counts occur in a number of familiar plant structures.
-- Plant development at the shoot apex is central to the formation of phyllotactic patterns.
+- Many plants exhibit regular phyllotactic arrangements. [1,7]
+- In many spiral arrangements, divergence angles are close to the golden angle, though this is not the pattern of every plant or every developmental stage. [1,4]
+- Fibonacci-number spiral (parastichy) counts occur in a number of familiar plant structures, but counts can vary within a species and across developmental stages. [1,2,4]
+- Plant development at the shoot apex is central to the formation of phyllotactic patterns; auxin distribution and inhibitory fields have experimental and modeling support as parts of the developmental explanation. [7]
 
 These are general findings from the scientific literature. A claim about an individual specimen still requires measurement. The observed divergence angle should be measured between successive organ positions relative to a declared axis and developmental stage; a mature plant's visible spiral counts (parastichies) are not themselves a direct measurement of the angle at which primordia were initiated. [1,8]
 
@@ -365,7 +365,7 @@ These are general findings from the scientific literature. A claim about an indi
 
 - The golden angle's mathematical properties can help explain why certain arrangements distribute successive organs relatively evenly.
 - Developmental spacing processes can generate Fibonacci-related phyllotactic patterns.
-- Possible adaptive advantages, including light capture or reduced transitions during growth, have been modeled and debated; no single explanation should be declared universal from these studies alone.
+- Possible adaptive advantages, including light capture or reduced transitions during growth, have been modeled and debated. Strauss et al. (2020) found the golden angle to be one of several angles that were optimal in their light-capture model; Okabe (2015) proposed a distinct model based on the energy cost of transitions between phyllotactic arrangements. Neither model establishes a universal explanation for every plant. [3,4]
 
 ### Open questions
 
@@ -449,7 +449,7 @@ The mathematical claims follow from algebra, geometry, and the recurrence relati
 The biological claims are supported by published research on phyllotaxis, including:
 - Mitchison's mathematical analysis of Fibonacci phyllotaxis and spacing mechanisms (1977).
 - Kuhlemeier's review of plant phyllotaxis (2017).
-- Research comparing the golden angle with other Fibonacci-related angles in models of light capture (Strauss et al., 2020; published online in 2019).
+- Research comparing the golden angle with other Fibonacci-related angles in models of light capture (Strauss et al., 2020; published online in 2019), and Okabe's (2015) proposed transition-cost model. [3,4]
 
 These sources support the existence of phyllotactic patterns and the scientific debate about their development and possible advantages. They do not support every popular claim made about φ.
 
@@ -581,4 +581,4 @@ Future investigations may reuse these results, but must identify which result th
 8. Jean, R. V. (1994). *Phyllotaxis: A Systemic Study in Plant Morphogenesis*. Cambridge University Press. https://doi.org/10.1017/CBO9780511565446
 9. Wolfram MathWorld, “Fibonacci Number” (recurrence, Binet's formula, and convergence of successive ratios to φ). https://mathworld.wolfram.com/FibonacciNumber.html
 
-The cited biological literature includes models with differing assumptions and conclusions. Okabe (2015), for example, proposes a model in which the golden angle minimizes an energy cost associated with transitions between phyllotactic patterns; this is a proposed explanatory model, not a settled universal mechanism. Strauss et al. (2020) test light capture and show multiple comparably optimal angles under their model. These papers should be read comparatively, not treated as unanimous proof of one mechanism.
+The cited biological literature includes models with differing assumptions and conclusions. Okabe (2015) proposes a model in which the golden angle minimizes an energy cost associated with transitions between phyllotactic patterns; this is a proposed adaptive model, not an experimentally established universal cause. Strauss et al. (2020) test light capture and find that the golden angle is optimal in their model but is not the only optimal angle. These papers should be read comparatively, not treated as unanimous proof of one mechanism.
