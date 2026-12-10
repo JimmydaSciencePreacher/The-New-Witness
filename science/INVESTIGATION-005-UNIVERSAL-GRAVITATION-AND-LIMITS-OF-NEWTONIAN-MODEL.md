@@ -53,7 +53,15 @@ where:
 
 The force acts along the line joining the two masses and is attractive in Newton's theory.
 
-In vector form, the direction must also be specified. The force on one mass points toward the other mass.
+In vector form, let \(\vec r_1\) and \(\vec r_2\) be the position vectors of masses \(m_1\) and \(m_2\). The force on mass 1 due to mass 2 is:
+
+\[
+\vec F_{1\leftarrow2}=G\frac{m_1m_2}{|\vec r_2-\vec r_1|^3}(\vec r_2-\vec r_1)
+\]
+
+The denominator is the cube of the separation because the displacement vector in the numerator supplies one factor of distance; the force magnitude therefore varies as \(1/r^2\). The force on mass 2 due to mass 1 is equal in magnitude and opposite in direction. These are forces on different bodies, consistent with Newton's third law.
+
+**Model boundary:** this point-mass equation is exact for point masses. For extended bodies, the net force is found by summing or integrating the contributions from their mass elements. The shell theorem makes the point-mass result exact outside a spherically symmetric mass distribution; inside such a distribution, the field depends on the enclosed mass and is not generally \(GM/r^2\) using the total mass.
 
 ### 2.2 What the inverse-square relationship says
 
@@ -99,6 +107,8 @@ g\approx9.8\;\text{m}/\text{s}^2
 
 The value of g varies with location, altitude, latitude, local geology, and the rotation and shape of Earth. It is not the same universal constant as G.
 
+The displayed value of G is a rounded working value, not an exact number. The 2022 CODATA recommended value is \(6.67430(15)\times10^{-11}\;\text{m}^3\,\text{kg}^{-1}\,\text{s}^{-2}\), where the parenthetical digits express the standard uncertainty in the final quoted digits. Because precision determinations of G show appreciable scatter, a careful calculation should identify the value and uncertainty set it uses rather than imply that all experiments produce exactly the same result. NIST maintains the CODATA recommendations and the underlying references. [11]
+
 ### 3.1 Deriving g from Newton's law
 
 For an object of mass m near a spherical Earth of mass M and radius r, Newton's gravitational law gives:
@@ -134,6 +144,26 @@ g=G\frac{M_E}{R_E^2}
 The small object's mass cancels. This is why, in the idealized model and when air resistance is negligible, objects of different masses have the same gravitational acceleration at the same location.
 
 The cancellation is mathematical. Real falling objects may not behave identically when air resistance, buoyancy, shape, or other forces matter.
+
+### 3.1.1 Inertial mass and gravitational mass
+
+Investigation 004 used mass as the measure of inertia in Newtonian mechanics. Gravitation introduces a second role for mass:
+
+- **Inertial mass** \(m_i\) measures resistance to acceleration in \(\vec F=m_i\vec a\).
+- **Passive gravitational mass** \(m_p\) measures how strongly a body responds to an external gravitational field, through \(\vec F_g=m_p\vec g\).
+- **Active gravitational mass** describes the strength of the gravitational field a body produces in Newtonian theory.
+
+For a freely falling test body, these equations give:
+
+\[
+\vec a=\frac{m_p}{m_i}\vec g
+\]
+
+If passive gravitational mass and inertial mass are equal in the same units, the ratio is one and the idealized free-fall acceleration is independent of the test body's composition and mass. Newtonian mechanics treats this equality as an empirical fact used in the theory; precision experiments test how accurately it holds.
+
+The equivalence principle is central to the development of general relativity. The weak equivalence principle states that freely falling test bodies with different compositions follow the same trajectories in a given gravitational field when non-gravitational influences are controlled. Modern tests, including the MICROSCOPE satellite experiment, have tested this universality to very high precision. This is experimental support for an equivalence, not a proof that inertial and gravitational mass are conceptually identical in every theory. [12]
+
+**Important distinction:** the cancellation of a test mass in the Newtonian equation is a mathematical consequence once the mass-equivalence assumption is made. The empirical equality itself is a physical claim tested by experiment.
 
 ### 3.2 Mass and weight revisited
 
@@ -176,6 +206,49 @@ The force is extraordinarily small. It is difficult to measure directly without 
 
 This example shows why gravitational attraction between ordinary objects is usually unnoticed in daily life, even though it is part of the Newtonian model.
 
+### 4.1 Dimensional check
+
+The SI unit of \(G\) is:
+
+\[
+[G]=\text{N}\,\text{m}^2\,\text{kg}^{-2}
+=\text{m}^3\,\text{kg}^{-1}\,\text{s}^{-2}
+\]
+
+Substituting into \(Gm_1m_2/r^2\) gives:
+
+\[
+\frac{(\text{m}^3\,\text{kg}^{-1}\,\text{s}^{-2})(\text{kg})(\text{kg})}{\text{m}^2}
+=\text{kg}\,\text{m}\,\text{s}^{-2}=\text{N}
+\]
+
+The dimensions are those of force. This confirms dimensional consistency, not by itself the physical truth of the law.
+
+### 4.2 A worked uncertainty estimate (hypothetical)
+
+Suppose each mass is measured as \(1.000\pm0.001\,\text{kg}\), and their center separation is \(1.000\pm0.001\,\text{m}\). Treat the stated standard uncertainties as independent, and use the rounded value of G with its uncertainty neglected for this illustrative calculation. For
+
+\[
+F=Gm_1m_2r^{-2}
+\]
+
+first-order relative uncertainty propagation gives:
+
+\[
+\left(\frac{u(F)}{F}\right)^2\approx
+\left(\frac{u(m_1)}{m_1}\right)^2+
+\left(\frac{u(m_2)}{m_2}\right)^2+
+\left(2\frac{u(r)}{r}\right)^2
+\]
+
+Thus the relative standard uncertainty is approximately \(0.00245\), or \(0.245\%\). For the predicted force above, this corresponds to approximately:
+
+\[
+F=(6.6743\pm0.0164)\times10^{-11}\,\text{N}
+\]
+
+This is a hypothetical propagation exercise, not an experimental result. A real uncertainty budget must include uncertainty in G, calibration, alignment, shape and dimensions, environmental disturbances, correlations, and systematic effects. The approximation also assumes the uncertainties are small enough for linear propagation.
+
 **What this calculation establishes:** the predicted force under the stated idealized assumptions.
 
 **What it does not establish:** that this particular pair of masses was measured in an experiment. This is a calculation from the law and the stated values.
@@ -186,7 +259,7 @@ Newton's law contains G, but Newton did not determine its modern experimental va
 
 In the late eighteenth century, Henry Cavendish performed a famous torsion-balance experiment. Small masses were suspended from a thin fiber. Nearby larger masses exerted a tiny gravitational attraction, twisting the fiber. The resulting deflection could be measured.
 
-The experiment provided a way to determine the strength of gravitational attraction between laboratory masses and thereby estimate the quantity now expressed through G.
+The experiment provided a way to determine the mean density of Earth from the measured gravitational attraction between laboratory masses and the known gravitational acceleration near Earth's surface. The modern gravitational constant \(G\) can then be inferred when Earth's mass and other quantities are expressed in the Newtonian framework. It is common in modern summaries to describe Cavendish's work as a measurement of G, but historically his stated aim was to determine Earth's density; we should preserve that historical distinction. [5]
 
 The historical description is often called “weighing the Earth,” because a measured value of G, together with Earth's measured surface acceleration and radius, allows Earth's mass to be calculated.
 
@@ -196,7 +269,7 @@ A simplified rearrangement is:
 M_E=\frac{gR_E^2}{G}
 \]
 
-The experiment did not involve placing Earth on a scale. It measured a small gravitational interaction and used the resulting value in a mathematical calculation.
+The experiment did not involve placing Earth on a scale. It measured a small gravitational interaction and used the result, together with terrestrial measurements and Newtonian theory, to infer Earth's mean density. Later treatments recast the experiment as a determination of G. [5]
 
 ### 5.1 Why the experiment matters
 
@@ -304,6 +377,28 @@ This connects a measurable orbital period and orbital size to the mass of the ce
 
 It also shows how mathematical relationships can be used to infer quantities that are difficult to measure directly.
 
+### 6.4 Numerical orbital prediction: a low-Earth circular orbit
+
+Consider an idealized circular orbit 400 km above Earth's mean radius. Use \(M_E=5.9722\times10^{24}\,\text{kg}\), \(R_E=6.371\times10^6\,\text{m}\), and \(G=6.6743\times10^{-11}\,\text{m}^3\,\text{kg}^{-1}\,\text{s}^{-2}\). The orbital radius measured from Earth's center is:
+
+\[
+r=R_E+h=6.771\times10^6\,\text{m}
+\]
+
+The circular speed predicted by Newtonian gravitation is:
+
+\[
+v=\sqrt{\frac{GM_E}{r}}\approx7.67\times10^3\,\text{m/s}
+\]
+
+The period is:
+
+\[
+T=2\pi\sqrt{\frac{r^3}{GM_E}}\approx5.54\times10^3\,\text{s}\approx92.4\,\text{min}
+\]
+
+This is an ideal two-body estimate. It omits atmospheric drag, Earth's oblateness, variations in Earth's gravity field, the Moon and Sun, and orbital maneuvers. It is not a prediction of the exact orbit of a named spacecraft. The calculation illustrates how a measured central mass and orbital radius generate testable speed and period predictions.
+
 ## 7. Kepler's laws and Newton's explanation
 
 Before Newton published his law of universal gravitation, Johannes Kepler had formulated three laws describing planetary motion from astronomical observations.
@@ -350,6 +445,20 @@ Instead of calculating the force between every possible pair of objects from the
 
 For multiple sources in Newtonian theory, the resulting gravitational field is obtained by vector addition of the individual fields. This is the principle of superposition.
 
+The gravitational potential per unit test mass for a point source, taking zero potential at infinity, is:
+
+\[
+\phi(r)=-\frac{GM}{r}
+\]
+
+The corresponding potential energy of a test mass m is:
+
+\[
+U(r)=m\phi(r)=-\frac{GMm}{r}
+\]
+
+The negative sign reflects the chosen zero at infinite separation and the fact that work must be supplied to separate two attracting masses to infinity. For a two-body system with finite masses, the mutual potential energy is \(-Gm_1m_2/r\). Potential energy is a property of the interacting system, not a force acting on one object. The field is related to potential by \(\vec g=-\nabla\phi\).
+
 For complicated bodies, the field depends on their mass distribution. The simple inverse-square formula using center-to-center distance applies exactly to point masses and to spherically symmetric bodies outside them. It is not automatically exact for every irregular object at every separation.
 
 ## 9. Tides: gravity is not identical at every point
@@ -390,7 +499,7 @@ In general relativity, the gravitational field is described through spacetime ge
 
 The key point is not that Newton's equation became useless. In weak gravitational fields and at speeds much smaller than the speed of light, Newtonian gravity is often an excellent approximation to general relativity.
 
-General relativity becomes important when greater precision is needed or when gravitational fields and velocities make Newtonian approximations inadequate.
+General relativity becomes important when greater precision is needed or when gravitational fields and velocities make Newtonian approximations inadequate. There is no universal single speed or field-strength threshold: the relevant question is whether the relativistic correction exceeds the error tolerance of the problem. In weak fields and slow-motion limits, general relativity reduces to Newtonian gravity to leading order. Newtonian gravity also assumes an instantaneous action across space, whereas relativistic changes in the gravitational field propagate causally at the speed of light in general relativity.
 
 ### 10.2 Evidence that required a broader model
 
@@ -465,6 +574,8 @@ The word does not mean that all forces share one mechanism, nor does it add a ne
 - The force is attractive and acts along the line joining the masses.
 - G is the universal gravitational constant in the Newtonian law.
 - The local gravitational acceleration g depends on the source mass and distance in the idealized spherical model.
+- The equality of inertial and gravitational mass is an empirical foundation of Newtonian free-fall predictions and a central testable feature of the equivalence principle.
+- Gravitational potential energy for two point masses, with zero at infinite separation, is \(-Gm_1m_2/r\).
 - Combining universal gravitation with Newton's laws of motion predicts many falling and orbital motions.
 - Circular-orbit speed and period can be derived from the gravitational law and Newtonian dynamics.
 
@@ -582,6 +693,9 @@ A particular claim should be supported by the specific measurement and its uncer
 Challenges and limitations include:
 
 - uncertainty in measured masses, distances, and gravitational parameters;
+- whether inertial and gravitational mass remain equivalent within the precision of a test;
+- assumptions about spherical symmetry, point masses, and the shell theorem;
+- uncertainty in G, which remains comparatively difficult to determine precisely;
 - irregular mass distributions and multiple gravitational sources;
 - non-gravitational forces acting on satellites and planets;
 - tidal and rotational effects;
@@ -663,7 +777,9 @@ The central question will be:
 3. OpenStax, *Physics*, Section 7.2: Newton's Law of Universal Gravitation and Einstein's Theory of General Relativity.  
    https://openstax.org/books/physics/pages/7-2-newtons-law-of-universal-gravitation-and-einsteins-theory-of-general-relativity
 4. Newton, Isaac. *Philosophiæ Naturalis Principia Mathematica* (1687). Historical primary source for the mathematical formulation of classical mechanics and universal gravitation.
-5. Cavendish, Henry. “Experiments to Determine the Density of the Earth” (1798). Historical experimental account of the torsion-balance measurement of gravitational attraction.
+5. Cavendish, Henry. “Experiments to Determine the Density of the Earth” (1798). Historical primary account; Cavendish's stated objective was Earth's mean density, not a modern direct determination of G.
+11. National Institute of Standards and Technology (NIST), CODATA recommended values of the fundamental physical constants, including the 2022 recommended value and uncertainty for G. https://www.nist.gov/programs-projects/codata-values-fundamental-physical-constants
+12. Touboul, P. et al. (MICROSCOPE Collaboration), “MICROSCOPE Mission: Final Results of the Test of the Equivalence Principle,” *Physical Review Letters* 129, 121102 (2022). See also ESA's mission summary. https://doi.org/10.1103/PhysRevLett.129.121102
 6. National Institute of Standards and Technology (NIST), Schlamminger et al., “Redetermination of the Gravitational Constant with the BIPM torsion balance at NIST” (April 16, 2026). This is a specific modern measurement, not by itself a new consensus recommended value.  
    https://www.nist.gov/publications/redetermination-gravitational-constant-bipm-torsion-balance-nist
 7. Rothleitner, Christian, and Stephan Schlamminger. “Measurements of the Newtonian Constant of Gravitation, G,” *Review of Scientific Instruments* 88 (2017).  
