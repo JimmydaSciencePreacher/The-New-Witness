@@ -123,6 +123,26 @@ This formula assumes a constant rate under the stated model. Real financial prod
 
 **Boundary:** this derivation does not mean that money, interest, or any other physical quantity is inherently compelled to grow at e. The rate and model conditions determine whether the equation applies.
 
+### 3.2 Numerical check: finite versus continuous compounding
+
+Take \(P=\$1{,}000\), \(r=0.05\ \text{year}^{-1}\), and \(t=2\ \text{years}\).
+
+With monthly compounding, \(m=12\):
+
+\[
+A_{12}(2)=1000\left(1+\frac{0.05}{12}\right)^{24}
+\approx \$1{,}104.94.
+\]
+
+With continuous compounding:
+
+\[
+A(2)=1000e^{0.05(2)}
+\approx \$1{,}105.17.
+\]
+
+The difference is about \(\$0.23\) under these assumptions. This numerical comparison checks the corrected finite formula against its continuous limit. The exponent \(rt\) is dimensionless because the annual rate is multiplied by time in years.
+
 ## 4. The deeper calculus relationship
 
 The most important mathematical feature of the exponential function is its relationship to its rate of change.
@@ -265,6 +285,15 @@ t_{1/2}=\frac{\ln 2}{\lambda}
 \]
 
 This is a mathematical relationship between the decay constant and half-life under the exponential-decay model.
+
+For example, if \(\lambda=0.10\ \text{year}^{-1}\), then
+
+\[
+t_{1/2}=\frac{0.693147\ldots}{0.10\ \text{year}^{-1}}
+\approx 6.93\ \text{years}.
+\]
+
+The units are years because dividing a dimensionless logarithm by a rate in inverse years produces years. This is a calculation from the model parameter, not a new measurement of a particular isotope.
 
 ### 6.1 Radioactive decay
 
