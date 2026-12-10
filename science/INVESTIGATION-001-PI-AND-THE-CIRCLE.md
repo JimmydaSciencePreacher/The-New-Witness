@@ -43,7 +43,7 @@ C=\pi d=2\pi r
 
 The decimal expansion continues without terminating or repeating. The exact value is not the rounded decimal.
 
-**Definition-level finding:** π is not a force, substance, or physical object. It is a mathematical constant defined by a geometric relationship in Euclidean geometry.
+**Definition-level finding:** π is not a force, substance, or physical object. It is a mathematical constant defined by a geometric relationship in Euclidean geometry. The NIST Digital Library of Mathematical Functions gives this definition directly and provides an integral representation of π. [1]
 
 ## 3. Why is the ratio constant?
 
@@ -64,7 +64,7 @@ The scale factor cancels. The ratio is therefore the same for every Euclidean ci
 
 This is the mathematical reason π does not depend on whether the circle is tiny or enormous.
 
-**Established by Euclidean geometry:** the circumference-to-diameter ratio is constant for all Euclidean circles.
+**Established by Euclidean geometry:** the circumference-to-diameter ratio is constant for all Euclidean circles. Standard mathematical references also present the scaling relationship. [2]
 
 **Important boundary:** this statement concerns circles in Euclidean geometry. On curved surfaces or in non-Euclidean geometries, circumference-to-diameter relationships can differ according to the geometry and the way distance and circles are defined. We must not silently carry a Euclidean result into every possible geometry.
 
@@ -109,10 +109,10 @@ That is a precise mathematical statement. It does not mean π physically causes 
 π has important mathematical properties:
 
 1. **Irrational:** π cannot be expressed as a ratio of two integers. Its decimal expansion neither terminates nor repeats.
-2. **Transcendental:** π is not a root of any nonzero polynomial with integer coefficients.
+2. **Transcendental:** π is not a root of any nonzero polynomial with integer coefficients. The historical proof of transcendence is associated with Ferdinand von Lindemann (1882). [3]
 3. **Exact but not finitely represented by a decimal:** a decimal approximation can be made as accurate as desired, but no finite rounded decimal is the exact value.
 
-These are mathematical theorems, not conclusions obtained by measuring a physical circle. A measurement can estimate π; it cannot establish irrationality or transcendence. Those properties are established by mathematical proof.
+These are mathematical theorems, not conclusions obtained by measuring a physical circle. A measurement can estimate π; it cannot establish irrationality or transcendence. Those properties are established by mathematical proof. [3]
 
 This distinction matters. We must not confuse the evidence required for a theorem with the evidence required for a physical measurement.
 
@@ -128,7 +128,7 @@ This method illustrates a general mathematical principle: a quantity can be boun
 
 ### 6.2 Infinite series
 
-One example is the Gregory–Leibniz series:
+One example is the Gregory–Leibniz series. Its identity follows from the power series for the inverse tangent; it is mathematically valid but converges slowly. [4]
 
 \[
 \frac{\pi}{4}=1-\frac{1}{3}+\frac{1}{5}-\frac{1}{7}+\cdots
@@ -179,7 +179,9 @@ p(x)=\frac{1}{\sigma\sqrt{2\pi}}
 \exp\left(-\frac{(x-\mu)^2}{2\sigma^2}\right)
 \]
 
-The factor is part of the normalization that makes the total probability over the real line equal to one. Its mathematical origin is connected to the evaluation of the Gaussian integral.
+The factor is part of the normalization that makes the total probability over the real line equal to one. Its mathematical origin is connected to the evaluation of the Gaussian integral. [5]
+
+Here, p(x) is a probability density, not the probability that a continuous random variable equals the single value x. Probabilities are obtained by integrating the density over an interval.
 
 This is not a circle being physically present in every normally distributed process. It is a mathematical constant appearing in the integral used to normalize the distribution.
 
@@ -225,6 +227,22 @@ The result should be reported with uncertainty. It will not ordinarily equal the
 
 A careful experiment might measure several circles of different sizes and materials, estimate the ratio, and compare the results with the Euclidean prediction. It should also report whether the objects are sufficiently circular and whether the measurement scale is appropriate.
 
+### 8.1 Why uncertainty must be propagated
+
+The ratio is calculated from two measured quantities, so uncertainty in both contributes to uncertainty in the estimate. For \(R=C/d\), first-order propagation gives:
+
+\[
+ u_c(R)^2=\left(\frac{1}{d}\right)^2u(C)^2+\left(-\frac{C}{d^2}\right)^2u(d)^2+2\left(\frac{1}{d}\right)\left(-\frac{C}{d^2}\right)u(C,d)
+\]
+
+where \(u(C)\) and \(u(d)\) are standard uncertainties and \(u(C,d)\) is their covariance. If the measurements are uncorrelated, the covariance term is zero and:
+
+\[
+\frac{u_c(R)}{R}=\sqrt{\left(\frac{u(C)}{C}\right)^2+\left(\frac{u(d)}{d}\right)^2}
+\]
+
+This is illustrative, not a report of an experiment performed here. Suppose hypothetically that \(C=314.2\pm0.5\;\mathrm{mm}\) and \(d=100.0\pm0.2\;\mathrm{mm}\), with independent standard uncertainties. Then \(R=3.142\), and propagation gives approximately \(u_c(R)=0.008\). The result is \(R=3.142\pm0.008\) (standard uncertainty), consistent with π at this precision. The method follows NIST guidance; actual work must identify important uncertainty sources and correlations. [6]
+
 **What such an experiment can support:** measured objects that approximate Euclidean circles have circumference-to-diameter ratios consistent with π, within stated measurement uncertainty.
 
 **What it cannot establish by itself:** the irrationality or transcendence of π, a universal metaphysical explanation for mathematics, or the cause of the existence of the physical universe.
@@ -259,10 +277,11 @@ We must separate the findings.
 - π is irrational and transcendental.
 - π appears in many mathematical settings, including rotation, periodic functions, Gaussian normalization, and three-dimensional geometry.
 
-### Supported by physical observation
+### Physical applicability and evidence status
 
-- Measurements of sufficiently circular physical objects are consistent with the Euclidean circumference-to-diameter relationship within measurement uncertainty.
-- Mathematical expressions containing π can accurately describe many physical systems when the assumptions and domain of the model are appropriate.
+- The Euclidean circumference-to-diameter relationship makes a testable prediction for physical objects adequately modeled as circles in Euclidean space.
+- Mathematical expressions containing π can accurately describe physical systems when the assumptions and domain of the model are appropriate.
+- This investigation presents no particular physical measurement dataset and conducts no original experiment. It establishes the mathematical prediction and explains how a physical test should be performed; it does not claim a new empirical confirmation.
 
 ### Open questions for later investigations
 
@@ -301,16 +320,6 @@ We have not answered every question about why mathematics describes nature so ef
 **The next investigation should examine φ (the golden ratio), not because it is assumed to govern nature, but to determine exactly what it is, where it arises mathematically, and which claims about its appearance in natural systems survive careful measurement.**
 
 ---
-
-## References and further reading
-
-- NIST Digital Library of Mathematical Functions, Chapter 4: Elementary Functions — https://dlmf.nist.gov/4
-- NIST Digital Library of Mathematical Functions, §4.2: Definitions and properties of elementary functions — https://dlmf.nist.gov/4.2
-- Wolfram MathWorld, “Pi” — https://mathworld.wolfram.com/Pi.html
-- Wolfram MathWorld, “Circle” — https://mathworld.wolfram.com/Circle.html
-
-These references are starting points for checking definitions and mathematical properties. Any later physical application must be supported by sources specific to that application.
-
 
 ## 12. Applying the New Witness Questions
 
@@ -434,3 +443,16 @@ As the sequence develops, each investigation should:
 
 A later investigation may strengthen the overall research sequence, but it must not silently change the meaning or evidential status of an earlier result. Mathematical proof, physical measurement, model-based explanation, and interpretation remain distinct throughout.
 
+---
+
+## References and further reading
+
+1. National Institute of Standards and Technology (NIST), *Digital Library of Mathematical Functions*, §3.12, “Mathematical Constants” (definition and integral representation of π). https://dlmf.nist.gov/3.12
+2. Wolfram MathWorld, “Circle” (circle definition, circumference, similarity/scaling, and area). https://mathworld.wolfram.com/Circle.html
+3. Wolfram MathWorld, “Pi” (irrationality and transcendence results; Lindemann's 1882 proof). https://mathworld.wolfram.com/Pi.html
+4. OpenStax, *Calculus Volume 2*, §5.6, “Ratio and Root Tests” (Gregory–Leibniz series and convergence context). https://openstax.org/books/calculus-volume-2/pages/5-6-ratio-and-root-tests
+5. OpenStax, *Calculus Volume 2*, §6.4, “Working with Taylor Series” (normal density and Gaussian integral). https://openstax.org/books/calculus-volume-2/pages/6-4-working-with-taylor-series
+6. NIST Technical Note 1297, Appendix A, “Law of Propagation of Uncertainty” (propagation formula, including covariance). https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty
+7. NASA Glenn Research Center, “The Transcendentality of Pi” (educational discussion of irrationality and transcendence). https://www.grc.nasa.gov/www/k-12/Numbers/Math/Mathematical_Thinking/transcendentality_of_p.htm
+
+These sources support the mathematical definitions, identities, and uncertainty method cited here. They do not supply an experimental dataset for a physical circle measurement; no such dataset is claimed. Any later physical application must cite the specific experiment or measurement record being discussed.
