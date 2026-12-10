@@ -44,11 +44,6 @@ Scientific uses of *alignment* must be defined in the relevant field. The term d
 6. **State the limits** — distinguish direct evidence, interpretation, analogy, and open questions.
 
 This sequence is a research guide, not a claim that every theological or scientific process has identical causal structure.
-
-## Foundational theological witness: Noah
-
-Genesis 6:22 says Noah did according to all that God commanded him. Genesis 7:1 records God's instruction to enter the ark. 1 Peter 3:20 identifies eight persons as brought safely through the flood. These passages provide a starting case for examining divine initiative, provision, command, human response, and deliverance.
-
 The study must preserve the distinction between what each passage explicitly says and conclusions drawn by connecting the passages.
 
 ## Research standards
