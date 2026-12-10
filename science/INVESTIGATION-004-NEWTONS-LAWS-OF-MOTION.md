@@ -82,11 +82,13 @@ The familiar experience is consistent with inertia, but a proper physical analys
 
 The first law does more than describe an object that is left alone. It identifies a special class of reference frames—**inertial frames**—in which the laws of Newtonian mechanics take their standard form.
 
-An inertial frame is not one that must be absolutely motionless. In Newtonian mechanics, a frame moving at constant velocity relative to an inertial frame is also inertial.
+An inertial frame is not one that must be absolutely motionless. In Newtonian mechanics, a frame moving at constant velocity in a straight line relative to an inertial frame is also inertial. The transformation between such frames is a Galilean transformation: positions differ by a constant-velocity shift, while Newtonian time is treated as the same for both observers.
 
-A rotating or accelerating frame is generally non-inertial. In such a frame, apparent or inertial forces may need to be included to use Newton's equations in that frame.
+A rotating or accelerating frame is generally non-inertial. In such a frame, inertial (often called fictitious) force terms, such as centrifugal or Coriolis terms, may need to be included to use Newton's equations in that frame. These terms account for the acceleration or rotation of the chosen coordinates; they are not additional interactions with another body.
 
-**Important distinction:** the first law establishes the inertial-frame condition; it does not say that every observer in every moving or rotating frame will see motion in the same way.
+In practice, no laboratory frame is perfectly isolated from all gravitational and rotational effects. A frame fixed to Earth's surface is often an excellent approximation to an inertial frame for ordinary experiments, but corrections can matter in precision work or large-scale motion. [1]
+
+**Important distinction:** the first law identifies the inertial-frame condition; it does not say that every observer in every moving or rotating frame will describe motion identically.
 
 ## 4. Newton's Second Law: force and change in momentum
 
@@ -114,7 +116,9 @@ This is the familiar form:
 \boxed{\vec F_{\text{net}}=m\vec a}
 \]
 
-The force in this equation is the **net external force** on the chosen system, not simply any one force acting on it.
+The force in this equation is the **net external force** on the chosen system, not simply any one force acting on it. The equation is applied to a clearly defined system and reference frame. For a fixed collection of matter in an inertial frame, the total external force equals the time rate of change of that system's total momentum. Internal forces do not appear in the total-system balance, although they can change the motion of parts within the system.
+
+**Variable-mass warning:** writing \(\sum\vec F_{\text{external}}=d(m\vec v)/dt\) for a body whose mass is entering or leaving is not, by itself, a complete open-system equation. Momentum carried across the system boundary must also be accounted for. A rocket, for example, gains thrust because expelled propellant carries momentum away. One safe method is to include the rocket and expelled material in a larger closed system; another is to use an appropriate control-volume momentum balance. Do not expand the derivative and treat \(m\vec a+\dot m\vec v\) as the whole rocket equation while ignoring the velocity of the mass crossing the boundary. [2]
 
 ### 4.1 What the equation says
 
@@ -124,7 +128,7 @@ For a fixed mass in an inertial frame:
 - for the same net force, a greater mass produces less acceleration;
 - acceleration points in the direction of the net force.
 
-The equation is vectorial. Direction matters.
+The equation is vectorial. Direction matters. In three dimensions it represents three component equations, one for each coordinate axis. A free-body diagram is a bookkeeping tool: isolate the selected body, draw only forces acting on it, choose axes, and sum components.
 
 If several forces act, they must be added as vectors:
 
@@ -138,7 +142,7 @@ A book resting on a table has gravity acting downward and a normal contact force
 
 Mass and weight are related but are not the same physical quantity.
 
-- **Mass** is measured in kilograms (kg).
+- **Mass** is a scalar measure of inertia in Newtonian mechanics and is measured in kilograms (kg). In the theory, inertial mass quantifies the body's resistance to acceleration under a given net force.
 - **Weight** is the gravitational force acting on a body and is measured in newtons (N).
 
 Near Earth's surface, for a body in a region where gravitational acceleration is approximately constant:
@@ -165,7 +169,7 @@ The units in \(F=ma\) therefore agree:
 \text{kg}\cdot\frac{\text{m}}{\text{s}^2}=\text{N}
 \]
 
-Dimensional consistency is a necessary check on an equation, but it does not by itself prove that the equation correctly describes a physical system.
+Dimensional consistency is a necessary check on an equation, but it does not by itself prove that the equation correctly describes a physical system. The newton is a derived SI unit, not a separate base unit: one newton is the force that gives a one-kilogram mass an acceleration of one metre per second squared. [3]
 
 ## 5. Newton's Third Law: interactions
 
@@ -191,7 +195,9 @@ If a person pushes a wall, the person exerts a force on the wall, and the wall e
 
 The two forces do not cancel on one object because they act on different objects. To calculate the acceleration of the person, we consider the forces acting on the person. To calculate the wall's motion or deformation, we consider the forces acting on the wall and its support.
 
-This is a frequent source of confusion in elementary mechanics.
+This is a frequent source of confusion in elementary mechanics. The force pair is equal and opposite, but the resulting accelerations need not be equal: the two bodies can have different masses and different additional forces.
+
+**Scope qualification:** the simple equal-and-opposite pair statement is the Newtonian interaction rule for the forces being modeled. In electromagnetic systems, momentum can also be stored and transported by fields. If a particle-only description appears not to balance momentum instantaneously, the field momentum must be included in the complete accounting. The third law should not be used as a substitute for defining the system and tracking all relevant momentum. [4]
 
 ### 5.2 Walking
 
@@ -245,9 +251,9 @@ Vertically, if the box has no vertical acceleration, the upward normal force bal
 N-mg=0
 \]
 
-This example assumes the stated friction force remains 20 N, the box stays in contact with the floor, and the mass is constant. In a real experiment, friction may vary with surface condition, speed, temperature, and other factors.
+This example assumes the box is already sliding, so the stated 20 N is kinetic friction; the applied push and kinetic-friction magnitude remain constant over the interval considered; the floor is level; and the mass is constant. The vertical acceleration is zero, so the normal force balances the weight: \(N=mg\). If the box were initially at rest, we would first need to determine whether the applied force exceeds the maximum available static friction. Static friction adjusts up to a limiting value; it is not automatically equal to \(\mu_s N\) in every situation. Kinetic friction is commonly approximated by \(f_k=\mu_k N\), but this is an empirical model with a limited range of applicability. Friction and drag depend on the contact materials, surface condition, speed, and surrounding medium. [5]
 
-The calculation demonstrates how the law is applied once the forces and assumptions are specified. It does not independently establish that the assumed friction value is correct.
+The calculation demonstrates how the law is applied once the forces and assumptions are specified. It does not independently establish that the assumed friction value is correct. The 20 N value is stipulated for this worked example, not reported as a measurement.
 
 ## 7. How are Newton's laws tested?
 
@@ -270,7 +276,25 @@ A careful procedure would:
 7. Compare measured acceleration with the prediction \(a=F_{\text{net}}/m\).
 8. Report calibration, uncertainty, residuals, and any systematic deviations.
 
-A straight-line relationship between net force and acceleration, for fixed mass, supports the model over the tested range. It does not show that every possible force or every physical regime has been tested.
+A straight-line relationship between net force and acceleration, for fixed mass, supports the model over the tested range. A complementary test holds net force approximately constant and varies the system mass; the predicted acceleration is inversely proportional to mass. A credible report should show the raw force and motion data, calibration checks, the method used to estimate acceleration, uncertainty bars, residuals, repeat trials, and any deviations from the ideal model. A student-lab protocol using carts, added masses, and a pulley provides one practical example of this kind of test. [6]
+
+A published textbook's summary of experiments is secondary evidence; it is not a substitute for the raw dataset of a particular experiment. This investigation describes a reproducible experimental design but does not claim to have conducted it or to possess original measurements. The evidence for Newtonian mechanics is cumulative: repeated controlled tests and the successful prediction of many independent phenomena, not one demonstration alone. [7]
+
+### 7.3 A worked uncertainty example (hypothetical)
+
+Suppose a cart's measured net force is \(F=1.20\pm0.02\,\text{N}\) and its measured mass is \(m=0.500\pm0.001\,\text{kg}\), where the stated uncertainties are independent standard uncertainties. The predicted acceleration is:
+
+\[
+a=\frac{F}{m}=\frac{1.20}{0.500}=2.40\,\text{m/s}^2.
+\]
+
+For independent uncertainties, first-order propagation for \(a=F/m\) gives:
+
+\[
+\frac{u(a)}{a}=\sqrt{\left(\frac{u(F)}{F}\right)^2+\left(\frac{u(m)}{m}\right)^2}.
+\]
+
+Substitution gives \(u(a)\approx0.041\,\text{m/s}^2\), so the calculated prediction is approximately \(2.40\pm0.04\,\text{m/s}^2\) (standard uncertainty). This is an illustration of uncertainty propagation, not experimental data collected for this investigation. A real comparison must also include uncertainty in the measured acceleration and account for correlations and systematic effects where relevant.
 
 ### 7.2 What would challenge the model?
 
@@ -321,23 +345,23 @@ where:
 
 Here c is the speed of light in vacuum.
 
-At speeds much smaller than c, \(\gamma\) is close to 1, and Newtonian momentum is recovered as an approximation. At relativistic speeds, the corrections matter.
+At speeds much smaller than \(c\), \(\gamma\) is close to 1, and Newtonian momentum is recovered as an approximation. At relativistic speeds, the corrections matter. There is no single sharp speed at which Newtonian mechanics suddenly stops working: the required precision determines when relativistic corrections become significant. [8]
 
 This does not make Newtonian mechanics useless. It identifies the domain in which it is an approximation to a more general theory.
 
 ### 8.3 Strong gravity and spacetime: general relativity
 
-Newton's law of universal gravitation and Newtonian mechanics describe gravity with great success in many settings. General relativity provides a more complete account of gravitation as related to spacetime geometry.
+Newton's law of universal gravitation is a separate force model from Newton's three laws of motion. General relativity provides a more complete theory of gravitation, describing gravity through spacetime geometry rather than as a Newtonian force acting instantaneously at a distance.
 
-For weak gravitational fields and low speeds, Newtonian gravity is often an excellent approximation. In conditions such as strong gravitational fields or high-precision orbital measurements, relativistic effects can become important.
+For weak gravitational fields and slow-moving bodies, Newtonian gravity is often an excellent approximation. In strong gravitational fields, or when precision is high enough to resolve relativistic corrections, general relativity is required. This limitation primarily concerns the Newtonian model of gravity and the spacetime framework; it should not be carelessly described as a failure of the three motion laws in every local, nongravitational calculation. [9]
 
 Newton's laws of motion should not be confused with Newton's separate law of universal gravitation. They are historically and conceptually related parts of classical mechanics, but they are distinct statements.
 
 ### 8.4 Very small scales: quantum mechanics
 
-At atomic and subatomic scales, classical trajectories and Newtonian descriptions do not provide the full account of observed behavior. Quantum mechanics is required for phenomena such as atomic energy levels and quantum measurement outcomes.
+At atomic and subatomic scales, classical trajectories and Newtonian descriptions do not provide the full account of observed behavior. Quantum mechanics is required for phenomena such as atomic energy levels, quantized angular momentum, and quantum measurement outcomes.
 
-Classical mechanics can emerge as an effective approximation in appropriate limits, but the quantum theory is not simply Newton's laws applied to tiny objects.
+Classical mechanics can emerge as an effective approximation in appropriate regimes, but macroscopic size alone is not a complete explanation of classical behavior. The relevant quantum state, interactions, environmental decoherence, and measurement resolution matter. The quantum theory is not simply Newton's laws applied to tiny objects. [10]
 
 ### 8.5 Non-inertial frames
 
@@ -398,8 +422,9 @@ It does not mean that all physical systems share one mechanism, nor that the wor
 
 - Motion must be described relative to a reference frame.
 - Newton's first law identifies inertial frames and describes motion when net force is zero.
-- Newton's second law relates net external force to the rate of change of momentum.
+- For a fixed system in an inertial frame, Newton's second law relates net external force to the rate of change of total momentum.
 - For constant mass, the second law takes the familiar form \(\vec F_{\text{net}}=m\vec a\).
+- Open systems with mass crossing their boundary require momentum-flux terms; the simple body equation must not be applied to variable-mass systems without that accounting.
 - Newton's third law describes equal-and-opposite interaction forces acting on different bodies.
 - Mass and weight are distinct quantities.
 - Momentum conservation follows for an isolated system under the appropriate momentum balance.
@@ -635,10 +660,16 @@ Future investigations should identify whether they are reusing a law of motion, 
 
 ## References and further reading
 
-1. Newton, Isaac. *Philosophiæ Naturalis Principia Mathematica* (1687). Historical primary source for the formulation of classical mechanics.
-2. OpenStax, *University Physics Volume 1*, chapters on motion, Newton's laws, applications of Newton's laws, and momentum — https://openstax.org/details/books/university-physics-volume-1
-3. National Institute of Standards and Technology (NIST), SI units and the definition of the newton — https://www.nist.gov/pml/owm/metric-si/si-units
-4. OpenStax, *University Physics Volume 3*, modern physics topics including special relativity and quantum physics — https://openstax.org/details/books/university-physics-volume-3
-5. NASA, educational resources on orbital motion and Newtonian mechanics — https://science.nasa.gov/
+1. OpenStax, *University Physics Volume 1*, §5.2, “Newton's First Law” (inertial frames, uniform relative motion, and the practical approximation of Earth-fixed frames). https://openstax.org/books/university-physics-volume-1/pages/5-2-newtons-first-law
+2. University of Illinois Urbana-Champaign, “Kinetics of Point Masses,” discussion of momentum form and the warning that variable-mass problems require momentum-flow accounting. https://mechref.engr.illinois.edu/dyn/rep.html
+3. National Institute of Standards and Technology (NIST), *The International System of Units (SI)*, including the SI base units and derived units. https://www.nist.gov/pml/special-publication-330
+4. OpenStax, *University Physics Volume 1*, §5.5, “Newton's Third Law,” and §9.3, “Conservation of Linear Momentum” (interaction pairs, system boundaries, and momentum conservation). https://openstax.org/books/university-physics-volume-1/pages/5-5-newtons-third-law ; https://openstax.org/books/university-physics-volume-1/pages/9-3-conservation-of-linear-momentum
+5. OpenStax, *University Physics Volume 1*, §6.2, “Friction” (static and kinetic friction as empirical models and their conditions). https://openstax.org/books/university-physics-volume-1/pages/6-2-friction
+6. OpenStax, AP Physics Lab Manual, “Activity 2: Effect of Force on Different Masses” (cart, pulley, and added-mass investigation). https://assets.openstax.org/oscms-prodcms/media/documents/TEACHER_-_AP_Physics_Lab_Manual_Full.pdf
+7. OpenStax, *University Physics Volume 1*, §5.3, “Newton's Second Law” (experimental basis for force-acceleration and inverse-mass relationships). https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law
+8. OpenStax, *Physics*, §10.2, “Consequences of Special Relativity” (relativistic momentum and its low-speed classical limit). https://openstax.org/books/physics/pages/10-2-consequences-of-special-relativity
+9. OpenStax, *College Physics 2e*, §28 summary (general relativity and the low-velocity, weak-gravity limit of classical physics). https://openstax.org/books/college-physics-2e/pages/28-section-summary
+10. OpenStax, *College Physics 2e*, §29 introduction to quantum physics (quantum domain and the correspondence principle). https://openstax.org/books/college-physics-2e/pages/29-introduction-to-quantum-physics
+11. Newton, Isaac. *Philosophiæ Naturalis Principia Mathematica* (1687). Historical primary source for the formulation of classical mechanics.
 
-These references support the mathematical and scientific foundations. Any later claim about a particular experiment, measurement, or historical test should identify the specific primary evidence and its limitations.
+These references support the mathematical formulations, physical models, experimental methods, and domain qualifications discussed here. The lab manual is a proposed procedure, not evidence that this investigation performed the experiment. Any claim about a particular measured result should identify the actual dataset, apparatus, uncertainty, and experimental conditions.
