@@ -34,7 +34,7 @@ Euler's number is the mathematical constant:
 e=2.718281828459045\ldots
 \]
 
-It is irrational and transcendental. Its decimal expansion continues without terminating or repeating.
+It is irrational and transcendental. Its decimal expansion continues without terminating or repeating. These are established mathematical theorems, not conclusions drawn from a finite decimal approximation. Hermite proved the transcendence of e in 1873; this investigation records that result but does not reproduce Hermite's proof. [8]
 
 One way to define e is through the limit:
 
@@ -43,6 +43,22 @@ e=\lim_{n\to\infty}\left(1+\frac{1}{n}\right)^n
 \]
 
 This limit arises from a mathematical model of repeated compounding as the number of compounding intervals increases while the total time remains fixed.
+
+The exponential function also has the power-series representation
+
+\[
+e^x=\sum_{n=0}^{\infty}\frac{x^n}{n!}
+=1+x+\frac{x^2}{2!}+\frac{x^3}{3!}+\cdots,
+\]
+
+which converges for every real (and complex) value of x. Setting x=1 gives
+
+\[
+e=\sum_{n=0}^{\infty}\frac{1}{n!}
+=1+1+\frac{1}{2!}+\frac{1}{3!}+\cdots.
+\]
+
+This series provides a second exact representation, not merely a decimal approximation. It also explains why factorials appear in accurate numerical calculations of e. [1]
 
 Another definition comes from the natural logarithm and the exponential function. The natural exponential function is commonly written:
 
@@ -98,21 +114,23 @@ This is the mathematical origin of the familiar continuous-compounding expressio
 
 ### 3.1 From discrete compounding to the continuous model
 
-The same reasoning can be written for an initial amount \(P\), annual rate \(r\), and elapsed time \(t\), when interest is compounded \(m\) times per year:
+For an initial amount \(P\), nominal annual interest rate \(r\), elapsed time \(t\) measured in years, and \(m\) compounding periods per year, the finite-compounding formula is
 
 \[
-A_m(t)=P\left(1+\frac{rt}{m}\right)^m
+A_m(t)=P\left(1+\frac{r}{m}\right)^{mt},
 \]
 
-As the number of compounding intervals per year increases without bound, with the nominal rate and elapsed time held fixed:
+assuming \(mt\) is an integer number of compounding periods. The rate \(r\) is expressed per year, so each period applies the nominal rate \(r/m\). Taking the limit as the compounding frequency increases gives
 
 \[
-\lim_{m\to\infty}P\left(1+\frac{rt}{m}\right)^m=Pe^{rt}
+\lim_{m\to\infty}P\left(1+\frac{r}{m}\right)^{mt}
+=P\left[\lim_{m\to\infty}\left(1+\frac{r}{m}\right)^m\right]^t
+=Pe^{rt}.
 \]
 
-This gives the continuous-compounding model introduced below. The discrete formula describes a finite number of compounding steps; the limiting expression describes the mathematical ideal as the step size approaches zero. This limit does not claim that a real financial account performs infinitely many separate transactions. It defines the continuous model.
+Equivalently, if \(n\) is the total number of equal compounding intervals over the entire elapsed time \(t\), each interval has length \(t/n\), and the finite formula is \(P(1+rt/n)^n\). These are two descriptions of the same schedule; the meanings of \(m\) and \(n\) must not be confused.
 
-
+The discrete formula describes a finite number of compounding steps; the limiting expression describes the mathematical ideal as the step size approaches zero. It does not claim that a real financial account performs infinitely many separate transactions. It defines the continuous model.
 
 For initial amount \(P\), annual rate \(r\), and time \(t\), continuous compounding is:
 
@@ -125,6 +143,26 @@ This formula assumes a constant rate under the stated model. Real financial prod
 **Mathematical finding:** e arises naturally as the limit of increasingly frequent compounding in this particular model.
 
 **Boundary:** this derivation does not mean that money, interest, or any other physical quantity is inherently compelled to grow at e. The rate and model conditions determine whether the equation applies.
+
+### 3.2 Numerical check: finite versus continuous compounding
+
+Take \(P=\$1{,}000\), \(r=0.05\ \text{year}^{-1}\), and \(t=2\ \text{years}\).
+
+With monthly compounding, \(m=12\):
+
+\[
+A_{12}(2)=1000\left(1+\frac{0.05}{12}\right)^{24}
+\approx \$1{,}104.94.
+\]
+
+With continuous compounding:
+
+\[
+A(2)=1000e^{0.05(2)}
+\approx \$1{,}105.17.
+\]
+
+The difference is about \(\$0.23\) under these assumptions. This numerical comparison checks the corrected finite formula against its continuous limit. The exponent \(rt\) is dimensionless because the annual rate is multiplied by time in years.
 
 ## 4. The deeper calculus relationship
 
@@ -144,19 +182,19 @@ we have:
 
 In words: the instantaneous rate of change equals the current value.
 
-More generally, if the rate is proportional to the amount, with proportionality constant k, then:
+More generally, if the rate is proportional to the amount, with proportionality constant \(k\), then:
 
 \[
-\frac{dy}{dt}=ky
+\frac{dy}{dt}=ky,\qquad y(0)=y_0.
 \]
 
-The solution is:
+Separating variables for \(y\ne0\) gives \(dy/y=k\,dt\). Integrating from the initial state to time \(t\) gives \(\ln|y(t)|-\ln|y_0|=kt\), and therefore
 
 \[
-y(t)=y_0e^{kt}
+y(t)=y_0e^{kt}.
 \]
 
-where \(y_0\) is the initial value.
+The zero initial condition also gives the zero solution. The constant \(k\) has units of inverse time, so the exponent \(kt\) is dimensionless. If time is measured in years, for example, \(k\) must be expressed per year. The initial condition is essential: the differential equation specifies a family of solutions until an initial value is supplied.
 
 - If \(k>0\), the model describes exponential growth.
 - If \(k<0\), it describes exponential decay.
@@ -203,10 +241,10 @@ The phrase **may be a useful approximation** matters. Each example has condition
 
 ### 5.1 Population growth
 
-If a population has a constant per-capita growth rate and resources do not impose a meaningful constraint over the interval being modeled, then:
+If a population is modeled as a continuous quantity with a constant net per-capita growth rate and no important density-dependent constraint over the interval being modeled, then:
 
 \[
-\frac{dN}{dt}=rN
+\frac{dN}{dt}=rN,\qquad N(0)=N_0
 \]
 
 has the solution:
@@ -217,9 +255,11 @@ N(t)=N_0e^{rt}
 
 Here:
 
-- \(N(t)\) is population at time t;
-- \(N_0\) is initial population;
-- r is the per-capita growth rate.
+- \(N(t)\) is the modeled population at time \(t\);
+- \(N_0\) is the population at the chosen initial time \(t=0\);
+- \(r\) is the net per-capita growth rate, with units of inverse time.
+
+In a simple birth-death description, \(r\) can represent per-capita birth rate minus per-capita death rate. The model also assumes that immigration, emigration, age structure, and changing environmental conditions either are negligible or have been incorporated appropriately. It is a deterministic approximation to population change, not a claim that individual births and deaths occur continuously. [4]
 
 But real populations encounter limits: food, space, disease, competition, predation, environmental change, and age structure. The constant-rate assumption can fail.
 
@@ -267,15 +307,24 @@ t_{1/2}=\frac{\ln 2}{\lambda}
 
 This is a mathematical relationship between the decay constant and half-life under the exponential-decay model.
 
-### 6.1 Radioactive decay
-
-For a large collection of radioactive nuclei, the number of undecayed nuclei is commonly modeled by:
+For example, if \(\lambda=0.10\ \text{year}^{-1}\), then
 
 \[
-N(t)=N_0e^{-\lambda t}
+t_{1/2}=\frac{0.693147\ldots}{0.10\ \text{year}^{-1}}
+\approx 6.93\ \text{years}.
 \]
 
-The model expresses a constant probability per unit time of decay for each nucleus, under the relevant physical description. Individual nuclear decay events are probabilistic; the exponential law describes the statistical behavior of a population of nuclei.
+The units are years because dividing a dimensionless logarithm by a rate in inverse years produces years. This is a calculation from the model parameter, not a new measurement of a particular isotope.
+
+### 6.1 Radioactive decay
+
+For a collection of radioactive nuclei, the expected number of undecayed nuclei is modeled by:
+
+\[
+\mathbb{E}[N(t)]=N_0e^{-\lambda t},
+\]
+
+where \(N_0\) is the initial number (or expected initial number) and \(\lambda>0\) is the decay constant. The model assumes a constant decay probability per unit time for each nucleus and independent decay events in the standard description. The decay constant has units of inverse time. Individual nuclear decay events are probabilistic: the actual count in a finite sample fluctuates around the expected curve. The smooth exponential is an ensemble/statistical law, not a promise that an individual sample follows a perfectly smooth curve at every instant. [3,6]
 
 This distinction is important:
 
@@ -288,13 +337,15 @@ This distinction is important:
 
 Newton's law of cooling states, in a simplified setting, that the rate at which an object's temperature changes is proportional to the difference between its temperature and the surrounding temperature.
 
-If ambient temperature is constant and the relevant heat-transfer conditions remain sufficiently stable:
+If ambient temperature is constant, material properties and the heat-transfer coefficient are approximately constant, and the object's internal temperature is sufficiently uniform, the lumped-capacitance approximation gives:
 
 \[
-T(t)-T_{\text{ambient}}=(T_0-T_{\text{ambient}})e^{-kt}
+T(t)-T_{\text{ambient}}=(T_0-T_{\text{ambient}})e^{-kt}.
 \]
 
-This model is useful in appropriate conditions. It may be inadequate when ambient temperature changes, radiation becomes important, material properties vary, or internal temperature gradients cannot be ignored.
+For a simple convective lumped system, \(k=hA_s/(\rho Vc_p)\), where \(h\) is the convective heat-transfer coefficient, \(A_s\) is surface area, \(\rho\) is density, \(V\) is volume, and \(c_p\) is specific heat capacity. Thus \(k\) has units of inverse time. A common check for the uniform-internal-temperature approximation is a small Biot number, \(Bi=hL_c/k_s\lesssim0.1\), where \(L_c=V/A_s\) and \(k_s\) is the solid's thermal conductivity. If this condition is not met, internal temperature gradients may be important and a spatial heat-conduction model may be required. [7]
+
+The model may also be inadequate when ambient temperature changes, radiation or other heat-transfer modes are important, or material properties and boundary conditions vary.
 
 Again, e is part of the mathematical solution. Heat transfer is the physical process being modeled.
 
@@ -498,17 +549,21 @@ These observations do not establish that every system follows the same law under
 
 ### 12.5 What outcome is reported?
 
-The mathematical outcome is exact: the proportional-rate differential equation has an exponential solution involving e.
+The mathematical outcome is exact: for constant \(k\) and the initial condition \(y(0)=y_0\), the proportional-rate differential equation has the solution \(y(t)=y_0e^{kt}\). The limit and series representations of e are exact mathematical identities.
 
-The scientific outcome is conditional: exponential models can accurately describe particular measured processes within defined conditions and ranges. The model's validity must be evaluated for each system.
+The scientific outcome is conditional: exponential models can accurately describe particular measured processes within defined conditions and ranges. Radioactive decay is supported by extensive experimental study; simplified cooling and population models require their own system-specific validation and stated assumptions. The model's validity must be evaluated for each system. [3,4,6,7]
 
 This investigation does not report a new experiment or original dataset. It explains the mathematical structure and examines established classes of application. It does not claim to have measured a radioactive sample, cooled an object, or monitored a population for this study.
 
 ### 12.6 What supports the conclusion?
 
-The mathematical claims are supported by the limit definition of e, properties of the exponential and logarithmic functions, and the solution of the proportional-rate differential equation.
+The mathematical claims are supported by the limit definition and power series for e, the properties of the exponential and logarithmic functions, and the solution of the proportional-rate differential equation. The finite-compounding expression above was also checked dimensionally and algebraically; the corrected form distinguishes compounding frequency per year from the total number of intervals over the elapsed period.
 
-The scientific applications are supported by established work in calculus-based modeling, nuclear physics, heat transfer, and population dynamics. The references below provide sources for checking these foundations.
+The radioactive-decay model has a statistical basis: a constant probability of decay per unit time leads to exponential survival probability, and the expected count follows the exponential law. NIST's historical measurement circular describes the statistical assumption and the experimentally established decay relation; the IAEA training material summarizes the decay constant and half-life relationship. [3,6]
+
+The cooling example is a conditional lumped-capacitance model. Its applicability depends on the Biot number and thermal boundary conditions, rather than on the exponential equation alone. [7]
+
+The population example is a deterministic approximation with a constant net per-capita rate; resource limits motivate the logistic alternative. [4]
 
 For any specific experimental claim, the actual dataset, measurement method, model assumptions, and uncertainty must be examined. A textbook formula is not experimental evidence for a particular sample.
 
@@ -637,10 +692,13 @@ Future investigations should identify whether they inherit a definition, a mathe
 
 ## References and further reading
 
-1. NIST Digital Library of Mathematical Functions, Chapter 4: Elementary Functions — https://dlmf.nist.gov/4
-2. OpenStax, *Calculus Volume 1*, sections on exponential and logarithmic functions and differential equations — https://openstax.org/details/books/calculus-volume-1
-3. OpenStax, *University Physics Volume 3*, sections on nuclear physics and radioactive decay — https://openstax.org/details/books/university-physics-volume-3
-4. OpenStax, *Biology 2e*, population ecology and population growth — https://openstax.org/details/books/biology-2e
-5. Bergman, T. L., Lavine, A. S., Incropera, F. P., and DeWitt, D. P., *Fundamentals of Heat and Mass Transfer*, for heat-transfer models and their assumptions.
+1. National Institute of Standards and Technology (NIST), *Digital Library of Mathematical Functions*, §4.2(iii) and equations 4.2.12–4.2.19, including the exponential power series and e — https://dlmf.nist.gov/4.2
+2. OpenStax, *Calculus Volume 1*, §§1.5 and 3.9, for the limit definition, continuous compounding, and derivatives of exponential/logarithmic functions — https://openstax.org/details/books/calculus-volume-1
+3. Curtiss, L. F. (1949). *Measurements of Radioactivity*, National Bureau of Standards Circular 476, especially the exponential decay law and “Statistical Nature” section — https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular476.pdf
+4. OpenStax, *Biology 2e*, §45.3, “Environmental Limits to Population Growth,” for exponential and logistic population models — https://openstax.org/books/biology-2e/pages/45-3-environmental-limits-to-population-growth
+5. OpenStax, *Calculus Volume 2*, §4.4, “The Logistic Equation,” for the constant-rate model and its limitations — https://openstax.org/books/calculus-volume-2/pages/4-4-the-logistic-equation
+6. International Atomic Energy Agency, *Nuclear Physics and Reactor Theory*, Module 1, radioactive decay and half-life — https://gnssn.iaea.org/main/bptc/BPTC%20Module%20Documents/Module01%20Nuclear%20physics%20and%20reactor%20theory.pdf
+7. ASHRAE, *ASHRAE Handbook—Fundamentals* (2025), Chapter 4, “Heat Transfer,” lumped-capacitance example and Biot-number applicability — https://handbook.ashrae.org/Handbooks/F25/SI/f25_ch04/f25_ch04_si.aspx
+8. O'Connor, J. J., and Robertson, E. F., “The number e,” MacTutor History of Mathematics, University of St Andrews; historical account of Hermite's 1873 proof of transcendence — https://mathshistory.st-andrews.ac.uk/HistTopics/e/
 
-These sources provide mathematical and disciplinary foundations. A later case study should cite the specific experimental evidence for the particular system under examination.
+These sources provide mathematical and disciplinary foundations. A later case study should cite the specific experimental dataset, measurement method, uncertainty, and conditions for the particular system under examination.
