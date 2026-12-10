@@ -36,7 +36,7 @@ Its approximate decimal value is:
 \phi\approx1.6180339887\ldots
 \]
 
-It is irrational: it cannot be expressed exactly as a ratio of two integers.
+It is irrational: it cannot be expressed exactly as a ratio of two integers. This follows because \(\sqrt5\) is irrational: if \(\sqrt5=p/q\) in lowest terms, then \(p^2=5q^2\), so 5 divides \(p\), and consequently 5 also divides \(q\), contradicting that the fraction is in lowest terms. [5]
 
 The number is also characterized by the equation:
 
@@ -126,11 +126,13 @@ The Fibonacci sequence begins:
 0,\ 1,\ 1,\ 2,\ 3,\ 5,\ 8,\ 13,\ 21,\ 34,\ 55,\ 89,\ldots
 \]
 
-Each term after the first two is the sum of the two preceding terms:
+We use the indexing \(F_0=0\), \(F_1=1\), and for \(n\geq1\):
 
 \[
 F_{n+1}=F_n+F_{n-1}
 \]
+
+This explicit indexing removes a common ambiguity: some sources begin the listed sequence with \(1,1\) and shift the subscripts by one.
 
 As the terms increase, the ratio of one term to the preceding term approaches φ:
 
@@ -151,7 +153,19 @@ Some early ratios are:
 | 34/21 | 1.6190 |
 | 55/34 | 1.6176 |
 
-The ratios alternate around φ and approach it more closely as the sequence advances.
+The ratios alternate around φ and approach it more closely as the sequence advances. This can be proved using Binet's formula. Let \(\psi=(1-\sqrt5)/2\); then
+
+\[
+F_n=\frac{\phi^n-\psi^n}{\sqrt5}
+\]
+
+and therefore
+
+\[
+\frac{F_{n+1}}{F_n}=\phi\,\frac{1-(\psi/\phi)^{n+1}}{1-(\psi/\phi)^n}\longrightarrow\phi,
+\]
+
+because \(|\psi/\phi|=\phi^{-2}<1\). The limiting statement is thus a theorem, not merely a pattern suggested by the decimal table. [5,9]
 
 **What this establishes:** the Fibonacci sequence and the golden ratio are connected by a precise mathematical limit.
 
@@ -166,6 +180,8 @@ Its value is:
 \[
 \theta=\frac{360^\circ}{\phi^2}
 \]
+
+The fraction of the full turn occupied by the smaller angle is \(1/\phi^2=(3-\sqrt5)/2\approx0.381966\). The remaining fraction is \(1/\phi\approx0.618034\); the ratio of the larger angle to the smaller angle is therefore \(\phi\). This states precisely what it means to divide the turn in the golden-ratio proportion.
 
 Since \(\phi^2=\phi+1\):
 
@@ -232,13 +248,13 @@ In many spiral phyllotactic systems:
 - visible spiral families can have counts corresponding to consecutive Fibonacci numbers;
 - different species and different developmental stages can show different arrangements.
 
-A review of phyllotaxis describes the prevalence of spiral arrangements with average divergence angles close to the golden angle. (Kuhlemeier, 2017.)
+A review of phyllotaxis describes spiral arrangements as common and reports that average divergence angles between successive organs are often close to the golden angle. It also describes distichous, decussate, and other arrangements, so the golden-angle statement applies to a major pattern class rather than every plant. (Kuhlemeier, 2017.) [1]
 
 ### 7.2 What is the proposed biological process?
 
 Plant organs develop from small growing regions called primordia near the shoot apical meristem. Their positions are related to the geometry and developmental activity of this growing region.
 
-Researchers have investigated local interactions among existing primordia, inhibitory effects, and the role of plant growth regulators such as auxin in determining where new primordia form.
+Researchers have investigated local interactions among existing primordia, inhibitory fields, and the role of plant growth regulators such as auxin in determining where new primordia form. Reviews describe experimental and modeling work in which auxin distribution and transport are central to organogenesis and inhibitory spacing, while tissue mechanics and meristem geometry also contribute. These are interacting research explanations, not a single settled mechanism that can be applied without qualification to every species. (Kuhlemeier, 2017; Galván-Ampudia et al., 2016.) [1,7]
 
 The mathematical pattern and the biological mechanism are related questions, but they are not identical:
 
@@ -249,19 +265,25 @@ A mathematical ratio does not itself explain the biochemical process.
 
 ### 7.3 Why might the golden angle occur?
 
-One important mathematical feature of the golden angle is that it is poorly approximated by fractions with small denominators. Successive placements around a circle therefore avoid repeatedly lining up in a small number of radial directions.
+One important mathematical feature of the golden angle is that its fraction of a turn has the continued-fraction expansion
 
-This can help produce relatively even distribution as new organs are added.
+\[
+\frac{\theta}{360^\circ}=\frac{1}{\phi^2}=[0;2,1,1,1,\ldots].
+\]
+
+Its successive rational convergents include \(1/2,\ 1/3,\ 2/5,\ 3/8,\ 5/13,\ldots\), whose numerators and denominators are Fibonacci-related. The continued fraction explains why no small-denominator fraction gives an especially close approximation; the golden ratio is famously among the most difficult irrational numbers to approximate by rationals. [5,6]
+
+Successive placements around a circle therefore avoid repeatedly lining up in a small number of radial directions. This can help produce relatively even distribution as new organs are added, but it is a mathematical property, not by itself proof of the biological mechanism or evolutionary cause.
 
 However, the explanation of why a particular biological pattern occurs requires developmental and experimental evidence. Different models have proposed different mechanisms and possible advantages.
 
-Mitchison's 1977 analysis showed how Fibonacci phyllotaxis can arise mathematically from an expanding apex combined with a suitable spacing mechanism. This is a model of pattern formation, not proof that one biological mechanism explains every plant.
+Mitchison's 1977 analysis showed how Fibonacci phyllotaxis can arise mathematically from an expanding apex combined with a suitable spacing mechanism. He discussed inhibitory spacing as one plausible candidate but noted that the same mathematical treatment could accommodate depletion or competition for a compound. This is a model of pattern formation, not proof that one biological mechanism explains every plant. [2]
 
 ### 7.4 Does the golden angle uniquely maximize light capture?
 
 That question has been tested rather than simply assumed.
 
-Strauss and colleagues' study of simulated leaf arrangements found that other angles associated with Fibonacci-like sequences could provide comparable light capture under the modeled conditions. The authors argued that the iterative organ-positioning process itself may be a more plausible target of evolutionary selection than one uniquely privileged angle. Their results concern the models and plant forms they tested; they do not establish that all phyllotactic systems have the same light-capture outcome.
+Strauss and colleagues used computational simulations with idealized leaves and scanned leaves from Arabidopsis thaliana and Cardamine hirsuta. In their model, the golden angle optimized the modeled light-capture measure, but other angles associated with Fibonacci-like sequences achieved equally good results. The authors suggested that the iterative organ-positioning mechanism may be a more plausible target of evolutionary selection than one uniquely privileged angle. Their light-capture measure is an approximation, not plant fitness in the broad sense; the model's results are conditional on its geometry, leaf traits, lighting assumptions, and simulated species. It does not establish that all phyllotactic systems have the same light-capture outcome. [3]
 
 This is an important caution: even when the golden angle is common and mathematically distinctive, we should not claim that every occurrence is explained by one simple advantage.
 
@@ -332,18 +354,18 @@ In this study, *alignment* means a measurable relationship to a defined geometri
 
 ### Supported by scientific observation
 
-- Many plants exhibit regular phyllotactic arrangements.
-- In many spiral arrangements, divergence angles are close to the golden angle.
-- Fibonacci-number spiral counts occur in a number of familiar plant structures.
-- Plant development at the shoot apex is central to the formation of phyllotactic patterns.
+- Many plants exhibit regular phyllotactic arrangements. [1,7]
+- In many spiral arrangements, divergence angles are close to the golden angle, though this is not the pattern of every plant or every developmental stage. [1,4]
+- Fibonacci-number spiral (parastichy) counts occur in a number of familiar plant structures, but counts can vary within a species and across developmental stages. [1,2,4]
+- Plant development at the shoot apex is central to the formation of phyllotactic patterns; auxin distribution and inhibitory fields have experimental and modeling support as parts of the developmental explanation. [7]
 
-These are general findings from the scientific literature. A claim about an individual specimen still requires measurement.
+These are general findings from the scientific literature. A claim about an individual specimen still requires measurement. The observed divergence angle should be measured between successive organ positions relative to a declared axis and developmental stage; a mature plant's visible spiral counts (parastichies) are not themselves a direct measurement of the angle at which primordia were initiated. [1,8]
 
 ### Supported interpretations, with qualifications
 
 - The golden angle's mathematical properties can help explain why certain arrangements distribute successive organs relatively evenly.
 - Developmental spacing processes can generate Fibonacci-related phyllotactic patterns.
-- Possible adaptive advantages, including light capture or reduced transitions during growth, have been modeled and debated; no single explanation should be declared universal from these studies alone.
+- Possible adaptive advantages, including light capture or reduced transitions during growth, have been modeled and debated. Strauss et al. (2020) found the golden angle to be one of several angles that were optimal in their light-capture model; Okabe (2015) proposed a distinct model based on the energy cost of transitions between phyllotactic arrangements. Neither model establishes a universal explanation for every plant. [3,4]
 
 ### Open questions
 
@@ -427,7 +449,7 @@ The mathematical claims follow from algebra, geometry, and the recurrence relati
 The biological claims are supported by published research on phyllotaxis, including:
 - Mitchison's mathematical analysis of Fibonacci phyllotaxis and spacing mechanisms (1977).
 - Kuhlemeier's review of plant phyllotaxis (2017).
-- Research comparing the golden angle with other Fibonacci-related angles in models of light capture (Strauss et al., 2020; published online in 2019).
+- Research comparing the golden angle with other Fibonacci-related angles in models of light capture (Strauss et al., 2020; published online in 2019), and Okabe's (2015) proposed transition-cost model. [3,4]
 
 These sources support the existence of phyllotactic patterns and the scientific debate about their development and possible advantages. They do not support every popular claim made about φ.
 
@@ -553,5 +575,10 @@ Future investigations may reuse these results, but must identify which result th
 2. Mitchison, G. J. (1977). “Phyllotaxis and the Fibonacci series.” *Science*, 196(4287), 270–275. https://doi.org/10.1126/science.196.4287.270
 3. Strauss, S., Lempe, J., Prusinkiewicz, P., Tsiantis, M., and Smith, R.S. (2020). “Phyllotaxis: is the golden angle optimal for light capture?” *New Phytologist*, 225, 499–510. https://doi.org/10.1111/nph.16040
 4. Okabe, T. (2015). “Biophysical optimality of the golden angle in phyllotaxis.” *Scientific Reports*, 5, 15358. https://doi.org/10.1038/srep15358
+5. Wolfram MathWorld, “Golden Ratio.” https://mathworld.wolfram.com/GoldenRatio.html
+6. Wolfram MathWorld, “Continued Fraction.” https://mathworld.wolfram.com/ContinuedFraction.html
+7. Galván-Ampudia, C. S., et al. (2016). “Phyllotaxis: from patterns of organogenesis at the meristem to shoot architecture.” *WIREs Developmental Biology*, 5(4), 460–473. https://doi.org/10.1002/wdev.231
+8. Jean, R. V. (1994). *Phyllotaxis: A Systemic Study in Plant Morphogenesis*. Cambridge University Press. https://doi.org/10.1017/CBO9780511565446
+9. Wolfram MathWorld, “Fibonacci Number” (recurrence, Binet's formula, and convergence of successive ratios to φ). https://mathworld.wolfram.com/FibonacciNumber.html
 
-The cited biological literature includes models with differing assumptions and conclusions. It should be read comparatively, not treated as unanimous proof of one mechanism.
+The cited biological literature includes models with differing assumptions and conclusions. Okabe (2015) proposes a model in which the golden angle minimizes an energy cost associated with transitions between phyllotactic patterns; this is a proposed adaptive model, not an experimentally established universal cause. Strauss et al. (2020) test light capture and find that the golden angle is optimal in their model but is not the only optimal angle. These papers should be read comparatively, not treated as unanimous proof of one mechanism.
