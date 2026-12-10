@@ -165,7 +165,7 @@ and therefore
 \frac{F_{n+1}}{F_n}=\phi\,\frac{1-(\psi/\phi)^{n+1}}{1-(\psi/\phi)^n}\longrightarrow\phi,
 \]
 
-because \(|\psi/\phi|=\phi^{-2}<1\). The limiting statement is thus a theorem, not merely a pattern suggested by the decimal table. [5]
+because \(|\psi/\phi|=\phi^{-2}<1\). The limiting statement is thus a theorem, not merely a pattern suggested by the decimal table. [5,9]
 
 **What this establishes:** the Fibonacci sequence and the golden ratio are connected by a precise mathematical limit.
 
@@ -579,5 +579,6 @@ Future investigations may reuse these results, but must identify which result th
 6. Wolfram MathWorld, “Continued Fraction.” https://mathworld.wolfram.com/ContinuedFraction.html
 7. Galván-Ampudia, C. S., et al. (2016). “Phyllotaxis: from patterns of organogenesis at the meristem to shoot architecture.” *WIREs Developmental Biology*, 5(4), 460–473. https://doi.org/10.1002/wdev.231
 8. Jean, R. V. (1994). *Phyllotaxis: A Systemic Study in Plant Morphogenesis*. Cambridge University Press. https://doi.org/10.1017/CBO9780511565446
+9. Wolfram MathWorld, “Fibonacci Number” (recurrence, Binet's formula, and convergence of successive ratios to φ). https://mathworld.wolfram.com/FibonacciNumber.html
 
 The cited biological literature includes models with differing assumptions and conclusions. Okabe (2015), for example, proposes a model in which the golden angle minimizes an energy cost associated with transitions between phyllotactic patterns; this is a proposed explanatory model, not a settled universal mechanism. Strauss et al. (2020) test light capture and show multiple comparably optimal angles under their model. These papers should be read comparatively, not treated as unanimous proof of one mechanism.
