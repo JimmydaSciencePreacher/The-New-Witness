@@ -286,10 +286,10 @@ The lesson is methodological: a small effect can be measured when the system is 
 The measurement problem has not disappeared. In a 2026 publication, NIST researchers reported a redetermination using a replication of the BIPM torsion-balance apparatus. They reported:
 
 \[
-G=(6.67366\pm0.00020)\times10^{-11}\;\text{m}^3\,\text{kg}^{-1}\,\text{s}^{-2}
+G=(6.67387\pm0.00038)\times10^{-11}\;\text{m}^3\,\text{kg}^{-1}\,\text{s}^{-2}
 \]
 
-The paper reports a relative difference of \(2.81\times10^{-4}\) from the earlier BIPM determination. NIST's separate public news summary reports a slightly different rounded experimental value; for the numerical result quoted here, the peer-reviewed paper's abstract is the controlling source. This is a particular experimental result, not a replacement by itself for the internationally recommended value of G. Its importance is that even a carefully replicated, high-precision experiment leaves researchers comparing methods, apparatus, systematic effects, and reproducibility.
+The peer-reviewed paper reports a relative standard uncertainty of \(5.7\times10^{-5}\) and a result lower by \(2.5\times10^{-4}\) (relative) than the earlier BIPM determination. A separate NIST public news summary quotes \((6.67366\pm0.00020)\times10^{-11}\) instead. Those are not identical reported numerical results, so this investigation quotes the peer-reviewed paper's stated combined result and explicitly preserves the discrepancy rather than silently combining the two. Neither individual determination by itself replaces the CODATA recommended value. [6, 13] Its importance is that even a carefully replicated, high-precision experiment leaves researchers comparing methods, apparatus, systematic effects, and reproducibility.
 
 The rounded value used in introductory calculations, \(6.6743\times10^{-11}\), is suitable for the worked example in this investigation. A precision experiment must state which recommended value or measured result it uses, its uncertainty, and the date or source of that value. [NIST's 2026 report](https://www.nist.gov/publications/redetermination-gravitational-constant-bipm-torsion-balance-nist) provides the specific experimental result; a NIST review explains the longstanding difficulty of measuring G precisely.
 
@@ -784,7 +784,7 @@ The central question will be:
    https://openstax.org/books/physics/pages/7-2-newtons-law-of-universal-gravitation-and-einsteins-theory-of-general-relativity
 4. Newton, Isaac. *Philosophiæ Naturalis Principia Mathematica* (1687). Historical primary source for the mathematical formulation of classical mechanics and universal gravitation.
 5. Cavendish, Henry. “Experiments to Determine the Density of the Earth” (1798). Historical primary account; Cavendish's stated objective was to determine Earth's mean density, not to publish a modern direct determination of G.
-6. Schlamminger, S. et al. “Redetermination of the Gravitational Constant with the BIPM torsion balance at NIST,” *Metrologia* (published online April 16, 2026). The paper reports \(G=(6.67366\pm0.00020)\times10^{-11}\,\text{m}^3\,\text{kg}^{-1}\,\text{s}^{-2}\); this is a particular experimental determination, not by itself a replacement for the CODATA recommended value.  
+6. Schlamminger, S. et al. “Redetermination of the Gravitational Constant with the BIPM torsion balance at NIST,” *Metrologia* 63, 025012 (published online April 16, 2026). The peer-reviewed paper's abstract and final combined result report \(G=(6.67387\pm0.00038)\times10^{-11}\,\text{m}^3\,\text{kg}^{-1}\,\text{s}^{-2}\), with relative standard uncertainty \(5.7\times10^{-5}\).  
    https://doi.org/10.1088/1681-7575/ae570f  
    https://www.nist.gov/publications/redetermination-gravitational-constant-bipm-torsion-balance-nist
 7. Touboul, P. et al. (MICROSCOPE Collaboration), “MICROSCOPE Mission: Final Results of the Test of the Equivalence Principle,” *Physical Review Letters* 129, 121102 (2022). The mission constrained the titanium-platinum Eötvös parameter to \([-1.5\pm2.3\,\text{(stat)}\pm1.5\,\text{(syst)}]\times10^{-15}\) and found no violation of the weak equivalence principle within its uncertainty.  
@@ -799,5 +799,7 @@ The central question will be:
     https://www.ligo.caltech.edu/
 12. NASA Science — educational and research resources on gravity, planetary motion, and general relativity.  
     https://science.nasa.gov/
+13. National Institute of Standards and Technology (NIST), “NIST Weighs In on the Mystery of the Gravitational Constant” (April 16, 2026). This public summary quotes \(G=(6.67366\pm0.00020)\times10^{-11}\); the value differs from the peer-reviewed paper's stated combined result, so the two source statements are retained distinctly.  
+    https://www.nist.gov/news-events/news/2026/04/nist-weighs-mystery-gravitational-constant
 
 These sources support the mathematical foundations, historical experiment, modern measurement, equivalence-principle test, and theoretical limits discussed here. The worked calculations are based on stated assumptions; they are not presented as measurements performed by this investigation. The 2026 NIST value is explicitly identified as one published result, while the CODATA value is separately identified as the recommended adjusted value.
