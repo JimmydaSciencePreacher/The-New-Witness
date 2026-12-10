@@ -206,6 +206,18 @@ The measurement is difficult because the gravitational force between small objec
 
 The lesson is methodological: a small effect can be measured when the system is carefully isolated, the apparatus is understood, and the expected signal is distinguished from possible sources of error.
 
+### 5.1.1 A current measurement and an important caution
+
+The measurement problem has not disappeared. In a 2026 publication, NIST researchers reported a redetermination using a replication of the BIPM torsion-balance apparatus. They reported:
+
+\[
+G=(6.67366\pm0.00020)\times10^{-11}\;\text{m}^3\,\text{kg}^{-1}\,\text{s}^{-2}
+\]
+
+The result was lower than the earlier BIPM determination by a reported relative difference of \(2.81\times10^{-4}\). This is a particular experimental result, not a replacement by itself for the internationally recommended value of G. Its importance is that even a carefully replicated, high-precision experiment leaves researchers comparing methods, apparatus, systematic effects, and reproducibility.
+
+The rounded value used in introductory calculations, \(6.6743\times10^{-11}\), is suitable for the worked example in this investigation. A precision experiment must state which recommended value or measured result it uses, its uncertainty, and the date or source of that value. [NIST's 2026 report](https://www.nist.gov/publications/redetermination-gravitational-constant-bipm-torsion-balance-nist) provides the specific experimental result; a NIST review explains the longstanding difficulty of measuring G precisely.
+
 ## 6. Gravity and orbital motion
 
 A common misconception is that gravity acts on objects that are falling, but somehow stops acting on objects in orbit.
@@ -652,7 +664,15 @@ The central question will be:
    https://openstax.org/books/physics/pages/7-2-newtons-law-of-universal-gravitation-and-einsteins-theory-of-general-relativity
 4. Newton, Isaac. *Philosophiæ Naturalis Principia Mathematica* (1687). Historical primary source for the mathematical formulation of classical mechanics and universal gravitation.
 5. Cavendish, Henry. “Experiments to Determine the Density of the Earth” (1798). Historical experimental account of the torsion-balance measurement of gravitational attraction.
-6. NASA Science — educational and research resources on gravity, planetary motion, and general relativity.  
+6. National Institute of Standards and Technology (NIST), Schlamminger et al., “Redetermination of the Gravitational Constant with the BIPM torsion balance at NIST” (April 16, 2026). This is a specific modern measurement, not by itself a new consensus recommended value.  
+   https://www.nist.gov/publications/redetermination-gravitational-constant-bipm-torsion-balance-nist
+7. Rothleitner, Christian, and Stephan Schlamminger. “Measurements of the Newtonian Constant of Gravitation, G,” *Review of Scientific Instruments* 88 (2017).  
+   https://www.nist.gov/publications/measurements-newtonian-constant-gravitation-g
+8. OpenStax, *University Physics Volume 1*, Section 13.7, “Einstein's Theory of Gravity.”  
+   https://openstax.org/books/university-physics-volume-1/pages/13-7-einsteins-theory-of-gravity
+9. LIGO Laboratory, gravitational-wave observations and scientific results.  
+   https://www.ligo.caltech.edu/
+10. NASA Science — educational and research resources on gravity, planetary motion, and general relativity.  
    https://science.nasa.gov/
 
-These sources establish the mathematical and disciplinary foundations. Specific claims about individual tests of general relativity should be supported in a later focused study by the original measurement or authoritative experimental publication.
+These sources establish the mathematical and disciplinary foundations. Specific claims about individual tests of general relativity should be supported by the original measurement or authoritative experimental publication. The 2026 NIST result is included as a dated measurement update; it should not be presented as a settled replacement for the recommended value of G.

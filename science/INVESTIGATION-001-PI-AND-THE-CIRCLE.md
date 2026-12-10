@@ -395,3 +395,42 @@ These questions require additional mathematical, physical, philosophical, or the
 **The interpretive boundary is essential:** the mathematical constancy of π does not, by itself, identify a physical cause or prove a theological claim.
 
 This is the New Witness discipline applied to the subject: define the system, establish its reference, state the relationship, identify the observed or derived result, test the explanation against alternatives, and clearly name what remains unknown.
+
+---
+
+## 13. Connections across the investigation sequence
+
+This investigation is the first part of a connected research sequence. Later investigations should build on its findings where relevant, while preserving the difference between mathematical relationships and physical mechanisms.
+
+### 13.1 The next step: φ and natural patterns
+
+[Investigation 002 — Phi, the Golden Ratio, and Phyllotaxis](INVESTIGATION-002-PHI-GOLDEN-RATIO-AND-PHYLLOTAXIS.md) examines a different mathematical constant and asks where its relationships appear in plant arrangements.
+
+The distinction is important:
+
+- **π** is defined through the circumference-to-diameter ratio of a Euclidean circle.
+- **φ** is defined by a proportion and is related to the Fibonacci sequence and the golden angle.
+
+Both arise in mathematics and geometry, but they are not interchangeable constants and do not establish the same kind of relationship. Investigation 002 should use the standards established here: define the mathematical object first, then examine natural examples through measurement and evidence rather than visual resemblance alone.
+
+### 13.2 Connections to later investigations
+
+Two later subjects return to mathematical settings in which π appears:
+
+- [Investigation 011 — Waves, Frequency, and Resonance](INVESTIGATION-011-WAVES-FREQUENCY-AND-RESONANCE.md) examines periodic behavior and angular frequency. The relation \(\omega=2\pi f\) uses π to convert frequency measured in cycles per unit time into angular frequency. This is a mathematical conversion; the physical mechanism of a wave must still be identified for each system.
+- [Investigation 018 — Probability, Statistics, and Information Theory](INVESTIGATION-018-PROBABILITY-STATISTICS-AND-INFORMATION-THEORY.md) examines probability models and the normal distribution. The appearance of π in the Gaussian density is connected to the mathematical normalization of that distribution, not to a circular physical object in every process modeled by it.
+
+These links are not claims that one investigation proves another. They identify where a previously established mathematical result is reused and where the later investigation must supply its own definitions, assumptions, and evidence.
+
+### 13.3 The continuity rule
+
+As the sequence develops, each investigation should:
+
+1. identify relevant results established in earlier investigations;
+2. link to the specific earlier file rather than repeat its entire explanation;
+3. explain whether it is reusing a mathematical definition, a theorem, a model, or an empirical finding;
+4. state what is new in the present investigation;
+5. correct or qualify an earlier connection if stronger evidence or a more precise analysis requires it.
+
+A later investigation may strengthen the overall research sequence, but it must not silently change the meaning or evidential status of an earlier result. Mathematical proof, physical measurement, model-based explanation, and interpretation remain distinct throughout.
+

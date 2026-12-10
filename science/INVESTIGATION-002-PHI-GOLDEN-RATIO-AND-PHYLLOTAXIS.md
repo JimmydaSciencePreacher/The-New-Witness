@@ -173,6 +173,14 @@ Since \(\phi^2=\phi+1\):
 \theta\approx137.507764^\circ
 \]
 
+Investigation 001 established that a complete turn is \(2\pi\) radians. Expressing this same golden angle in radians gives:
+
+\[
+\theta=\frac{2\pi}{\phi^2}\approx2.39996\text{ radians}
+\]
+
+The degree and radian values describe the same angle in different units. Here π enters because radians measure angle through circular geometry; φ determines the golden-ratio division of the turn.
+
 The remaining angle is:
 
 \[
@@ -253,7 +261,7 @@ Mitchison's 1977 analysis showed how Fibonacci phyllotaxis can arise mathematica
 
 That question has been tested rather than simply assumed.
 
-A 2019 study comparing simulated leaf arrangements found that other angles associated with Fibonacci-like sequences could be equally optimal for light capture under the modeled conditions. The authors argued that the iterative organ-positioning process itself may be a more plausible target of evolutionary selection than one uniquely privileged angle.
+Strauss and colleagues' study of simulated leaf arrangements found that other angles associated with Fibonacci-like sequences could provide comparable light capture under the modeled conditions. The authors argued that the iterative organ-positioning process itself may be a more plausible target of evolutionary selection than one uniquely privileged angle. Their results concern the models and plant forms they tested; they do not establish that all phyllotactic systems have the same light-capture outcome.
 
 This is an important caution: even when the golden angle is common and mathematically distinctive, we should not claim that every occurrence is explained by one simple advantage.
 
@@ -419,7 +427,7 @@ The mathematical claims follow from algebra, geometry, and the recurrence relati
 The biological claims are supported by published research on phyllotaxis, including:
 - Mitchison's mathematical analysis of Fibonacci phyllotaxis and spacing mechanisms (1977).
 - Kuhlemeier's review of plant phyllotaxis (2017).
-- Research comparing the golden angle with other Fibonacci-related angles in models of light capture (2019).
+- Research comparing the golden angle with other Fibonacci-related angles in models of light capture (Strauss et al., 2020; published online in 2019).
 
 These sources support the existence of phyllotactic patterns and the scientific debate about their development and possible advantages. They do not support every popular claim made about φ.
 
@@ -491,11 +499,59 @@ We will distinguish the mathematical constant from the physical mechanisms model
 
 ---
 
+
+
+---
+
+## 13. Connections across the investigation sequence
+
+This investigation builds on Investigation 001 and contributes mathematical relationships that later investigations can reuse. These connections are part of the research map, not claims that the subjects share one physical mechanism.
+
+### 13.1 Connection to Investigation 001: π and circular measure
+
+[Investigation 001 — Pi and the Circle](INVESTIGATION-001-PI-AND-THE-CIRCLE.md) established that a complete turn is \(2\pi\) radians and that radians express angle through the ratio of arc length to radius.
+
+The golden angle uses both constants in a precise but distinct way:
+
+- φ determines the proportion in which a full turn is divided;
+- π appears when that angle is expressed in radians;
+- the resulting angle can be stated as \(360^\circ/\phi^2\) or \(2\pi/\phi^2\) radians.
+
+This is a mathematical connection between proportional geometry and circular measure. It does not mean π and φ are interchangeable, or that either constant physically causes plant growth.
+
+### 13.2 Connection to Investigation 003: recurrence and growth
+
+[Investigation 003 — Euler's Number, Continuous Growth, and Decay](INVESTIGATION-003-EULERS-NUMBER-CONTINUOUS-GROWTH-AND-DECAY.md) turns from ratios in a sequence to mathematical descriptions of continuous change.
+
+The Fibonacci sequence is defined by a discrete recurrence: each term is the sum of the two preceding terms. Its successive-term ratios approach φ. Exponential growth models, by contrast, describe quantities whose rates of change are proportional to their current values and lead naturally to the constant e.
+
+Both investigations examine how simple mathematical rules generate structured relationships, but the rules and mechanisms are different. A recurrence relation is not the same thing as a continuous growth law.
+
+### 13.3 Connection to Investigation 011: periodicity and angular measure
+
+[Investigation 011 — Waves, Frequency, and Resonance](INVESTIGATION-011-WAVES-FREQUENCY-AND-RESONANCE.md) uses angular frequency, \(\omega=2\pi f\), to convert cycles per unit time into radians per unit time.
+
+The golden angle and angular frequency both rely on circular measure. Investigation 002 contributes the golden-angle relationship; Investigation 011 applies circular measure to repeating physical processes. The shared use of radians is mathematical, not evidence that plant development and wave propagation have the same mechanism.
+
+### 13.4 What this investigation contributes to the map
+
+Investigation 002 adds:
+
+1. the exact algebraic definition of φ;
+2. the limiting relationship between Fibonacci ratios and φ;
+3. the golden angle as a defined division of a full turn;
+4. a biological case in which related patterns are observed and studied;
+5. the distinction between a mathematical pattern, a developmental mechanism, and a proposed adaptive advantage.
+
+Future investigations may reuse these results, but must identify which result they use and preserve its evidential status.
+
+**Continuity rule:** each investigation inherits established results carefully, adds its own findings, and remains open to correction when stronger evidence or more precise mathematics requires it.
+
 ## References and further reading
 
 1. Kuhlemeier, C. (2017). “Phyllotaxis.” *Current Biology*, 27(17), R882–R887. https://doi.org/10.1016/j.cub.2017.05.069
 2. Mitchison, G. J. (1977). “Phyllotaxis and the Fibonacci series.” *Science*, 196(4287), 270–275. https://doi.org/10.1126/science.196.4287.270
-3. “Phyllotaxis: is the golden angle optimal for light capture?” *New Phytologist* (2019). https://doi.org/10.1111/nph.16040
+3. Strauss, S., Lempe, J., Prusinkiewicz, P., Tsiantis, M., and Smith, R.S. (2020). “Phyllotaxis: is the golden angle optimal for light capture?” *New Phytologist*, 225, 499–510. https://doi.org/10.1111/nph.16040
 4. Okabe, T. (2015). “Biophysical optimality of the golden angle in phyllotaxis.” *Scientific Reports*, 5, 15358. https://doi.org/10.1038/srep15358
 
 The cited biological literature includes models with differing assumptions and conclusions. It should be read comparatively, not treated as unanimous proof of one mechanism.
