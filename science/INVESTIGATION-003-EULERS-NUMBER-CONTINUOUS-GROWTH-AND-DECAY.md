@@ -114,7 +114,28 @@ This is the mathematical origin of the familiar continuous-compounding expressio
 
 ### 3.1 From discrete compounding to the continuous model
 
-For initial amountA(t)=Pe^{rt}
+For an initial amount \(P\), nominal annual interest rate \(r\), elapsed time \(t\) measured in years, and \(m\) compounding periods per year, the finite-compounding formula is
+
+\[
+A_m(t)=P\left(1+\frac{r}{m}\right)^{mt},
+\]
+
+assuming \(mt\) is an integer number of compounding periods. The rate \(r\) is expressed per year, so each period applies the nominal rate \(r/m\). Taking the limit as the compounding frequency increases gives
+
+\[
+\lim_{m\to\infty}P\left(1+\frac{r}{m}\right)^{mt}
+=P\left[\lim_{m\to\infty}\left(1+\frac{r}{m}\right)^m\right]^t
+=Pe^{rt}.
+\]
+
+Equivalently, if \(n\) is the total number of equal compounding intervals over the entire elapsed time \(t\), each interval has length \(t/n\), and the finite formula is \(P(1+rt/n)^n\). These are two descriptions of the same schedule; the meanings of \(m\) and \(n\) must not be confused.
+
+The discrete formula describes a finite number of compounding steps; the limiting expression describes the mathematical ideal as the step size approaches zero. It does not claim that a real financial account performs infinitely many separate transactions. It defines the continuous model.
+
+For initial amount \(P\), annual rate \(r\), and time \(t\), continuous compounding is:
+
+\[
+A(t)=Pe^{rt}
 \]
 
 This formula assumes a constant rate under the stated model. Real financial products may compound at discrete intervals, include fees, change rates, or apply other contractual rules.
