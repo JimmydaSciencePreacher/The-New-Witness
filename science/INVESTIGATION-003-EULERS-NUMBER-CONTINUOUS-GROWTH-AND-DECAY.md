@@ -96,6 +96,24 @@ As the number of compounding intervals increases without bound, the expression a
 
 This is the mathematical origin of the familiar continuous-compounding expression.
 
+### 3.1 From discrete compounding to the continuous model
+
+The same reasoning can be written for an initial amount \(P\), annual rate \(r\), and elapsed time \(t\), when interest is compounded \(m\) times per year:
+
+\[
+A_m(t)=P\left(1+\frac{rt}{m}\right)^m
+\]
+
+As the number of compounding intervals per year increases without bound, with the nominal rate and elapsed time held fixed:
+
+\[
+\lim_{m\to\infty}P\left(1+\frac{rt}{m}\right)^m=Pe^{rt}
+\]
+
+This gives the continuous-compounding model introduced below. The discrete formula describes a finite number of compounding steps; the limiting expression describes the mathematical ideal as the step size approaches zero. This limit does not claim that a real financial account performs infinitely many separate transactions. It defines the continuous model.
+
+
+
 For initial amount \(P\), annual rate \(r\), and time \(t\), continuous compounding is:
 
 \[
@@ -565,6 +583,57 @@ The next subject should move from a mathematical constant to a foundational phys
 We will ask what the laws state, what experiments support them, how reference frames and forces are defined, and where classical mechanics must give way to more complete theories. We will also ask whether a mathematical law describes observed behavior, explains its mechanism, or does both in a carefully limited sense.
 
 ---
+
+
+
+---
+
+## 14. Connections across the investigation sequence
+
+This investigation develops the mathematical distinction introduced in Investigation 002 and prepares the transition to physical laws in Investigation 004. These connections identify shared mathematical structures; they do not imply that the systems involved share one physical mechanism.
+
+### 14.1 Connection to Investigation 002: discrete recurrence and continuous change
+
+[Investigation 002 — Phi, the Golden Ratio, and Phyllotaxis](INVESTIGATION-002-PHI-GOLDEN-RATIO-AND-PHYLLOTAXIS.md) examines the Fibonacci sequence, in which each term is defined from the preceding two terms. That is a discrete recurrence. The ratios of successive Fibonacci terms approach \(\phi\).
+
+Here, Investigation 003 examines a different mathematical structure: a quantity whose instantaneous rate of change is proportional to its current value:
+
+\[
+\frac{dy}{dt}=ky
+\]
+
+Its solution is \(y(t)=y_0e^{kt}\). The discrete Fibonacci recurrence and the continuous proportional-rate differential equation are not the same rule. Both show how precise mathematical relationships can generate predictable structure, but each must be understood on its own terms.
+
+The compounding limit in Section 3.1 provides a concrete bridge: a sequence of finite, discrete steps approaches a continuous mathematical model as the step size tends to zero.
+
+### 14.2 Connection to Investigation 004: mathematical law and physical system
+
+[Investigation 004 — Newton's Laws of Motion](INVESTIGATION-004-NEWTONS-LAWS-OF-MOTION.md) moves from mathematical constants and functions to a physical theory relating force and motion.
+
+Investigation 003 establishes a disciplined distinction that Investigation 004 must preserve: an equation can describe a relationship and make predictions without, by itself, identifying every physical interaction responsible for the observed behavior. In exponential models, the mechanism must be investigated separately for each system. In Newtonian mechanics, the forces acting on the defined system must likewise be identified and justified.
+
+The shared lesson is methodological: define the system, state the mathematical relationship, identify assumptions, and test predictions against observations. The exponential law and Newton's laws describe different relationships and are not interchangeable.
+
+### 14.3 Connection to Investigation 018: models, data, and uncertainty
+
+[Investigation 018 — Probability, Statistics, and Information Theory](INVESTIGATION-018-PROBABILITY-STATISTICS-AND-INFORMATION-THEORY.md) examines how mathematical models are compared with observations and how uncertainty affects the strength of evidence.
+
+That later investigation can build on the model-testing discipline established here. Estimating an exponential rate from data, examining residuals, comparing alternative models, and testing predictions all require attention to measurement uncertainty and the limits of a dataset. A fitted exponential curve is not automatically proof that the model is uniquely correct.
+
+### 14.4 What this investigation contributes to the map
+
+Investigation 003 contributes:
+
+1. the limit definition of \(e\) through increasingly frequent compounding;
+2. the calculus property \(d(e^x)/dx=e^x\);
+3. the proportional-rate differential equation and its exponential solution;
+4. the distinction between discrete recurrence and continuous change;
+5. examples showing why the same mathematical form can describe different physical mechanisms;
+6. a model-testing discipline that later investigations can reuse.
+
+Future investigations should identify whether they inherit a definition, a mathematical result, a model, an empirical finding, or a testing method. These have different evidential status and must not be treated as interchangeable.
+
+**Continuity rule:** every investigation should strengthen its own subject while making its dependencies and contributions visible to the rest of the research map. A connection is valuable only when its mathematical or evidential basis is stated accurately.
 
 ## References and further reading
 
