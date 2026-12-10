@@ -549,7 +549,7 @@ These observations do not establish that every system follows the same law under
 
 ### 12.5 What outcome is reported?
 
-The mathematical outcome is exact: for constant (k) and the initial condition (y(0)=y_0), the proportional-rate differential equation has the solution (y(t)=y_0e^{kt}). The limit and series representations of e are exact mathematical identities.
+The mathematical outcome is exact: for constant \(k\) and the initial condition \(y(0)=y_0\), the proportional-rate differential equation has the solution \(y(t)=y_0e^{kt}\). The limit and series representations of e are exact mathematical identities.
 
 The scientific outcome is conditional: exponential models can accurately describe particular measured processes within defined conditions and ranges. Radioactive decay is supported by extensive experimental study; simplified cooling and population models require their own system-specific validation and stated assumptions. The model's validity must be evaluated for each system. [3,4,6,7]
 
