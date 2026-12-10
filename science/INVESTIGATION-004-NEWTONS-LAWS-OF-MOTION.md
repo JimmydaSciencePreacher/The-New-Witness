@@ -567,6 +567,72 @@ The central question will be:
 
 ---
 
+
+
+---
+
+## 14. Connections across the investigation sequence
+
+Investigation 004 marks a transition in the map: the first three investigations developed mathematical relationships, while this investigation examines a physical framework that uses mathematical laws to predict motion. The connections below identify what later work can inherit without treating distinct theories or mechanisms as interchangeable.
+
+### 14.1 Connection to Investigation 003: differential equations and physical change
+
+[Investigation 003 — Euler's Number, Continuous Growth, and Decay](INVESTIGATION-003-EULERS-NUMBER-CONTINUOUS-GROWTH-AND-DECAY.md) examined how a differential equation can describe continuous change. Its central example was a quantity whose rate of change is proportional to its current value.
+
+Newton's second law also becomes a differential equation when a force model is specified. For a constant-mass body:
+
+\[
+\vec F_{\text{net}}=m\frac{d\vec v}{dt}
+\]
+
+If the net force is known as a function of position, velocity, and time, this relationship can be used with initial conditions to predict motion. The mathematics of differential equations is shared, but the physical models are different: exponential growth is not a law of motion, and Newton's second law does not imply exponential behavior in every system.
+
+This connection carries forward the methodological lesson from Investigation 003: state the governing equation, specify the model and initial conditions, and distinguish a mathematical solution from evidence that the chosen physical model applies.
+
+### 14.2 Connection to Investigation 005: universal gravitation
+
+[Investigation 005 — Universal Gravitation and the Limits of the Newtonian Model](INVESTIGATION-005-UNIVERSAL-GRAVITATION-AND-LIMITS-OF-NEWTONIAN-MODEL.md) examines a specific force law: Newton's description of gravitational attraction between masses.
+
+Investigation 004 supplies the dynamical framework that turns a specified gravitational force into a prediction about acceleration and motion. Investigation 005 supplies the gravitational interaction model. These are related but distinct contributions:
+
+- Newton's second law relates net force to change in momentum.
+- Newton's law of universal gravitation models the gravitational force between masses.
+- Combining the two, with suitable assumptions and initial conditions, allows predictions of falling bodies and orbital motion.
+
+The distinction matters: Newton's laws of motion do not themselves state the inverse-square law of gravitation. That force law requires its own mathematical statement and empirical support.
+
+### 14.3 Connection to Investigation 010: electromagnetic forces
+
+[Investigation 010 — Electromagnetism](INVESTIGATION-010-ELECTROMAGNETISM.md) examines electric charge, fields, currents, and electromagnetic interactions.
+
+For a charged particle in specified electromagnetic fields, the Lorentz force provides a force model. In the non-relativistic particle description, that force can be used with Newton's second law to calculate acceleration. The particle's motion is not determined by Newton's second law alone; the electromagnetic fields and their sources must also be described.
+
+For a complete system involving electromagnetic fields, momentum carried by the fields may also need to be included in the momentum accounting. This is consistent with the system-boundary caution in Section 5.3.
+
+### 14.4 Connection to Investigation 011: oscillations and waves
+
+[Investigation 011 — Waves, Frequency, and Resonance](INVESTIGATION-011-WAVES-FREQUENCY-AND-RESONANCE.md) studies repeating disturbances and the conditions under which systems respond strongly.
+
+Newtonian mechanics provides the motion framework for many mechanical oscillators. For example, an ideal mass attached to a spring can be modeled by Hooke's law together with Newton's second law, producing a differential equation for oscillatory motion. That model requires assumptions about the spring, damping, and applied forces. Not all waves are mechanical, and electromagnetic waves require the field equations developed in electromagnetism rather than a mechanical medium.
+
+The connection therefore identifies a shared role for dynamics while preserving the different physical mechanisms behind mechanical and electromagnetic waves.
+
+### 14.5 What Investigation 004 contributes to the map
+
+This investigation contributes:
+
+1. the role of inertial reference frames in Newtonian mechanics;
+2. the distinction between net external force and individual forces;
+3. the momentum form of the second law and its constant-mass form;
+4. the fact that third-law interaction forces act on different bodies;
+5. the importance of defining system boundaries when accounting for momentum;
+6. an experimentally testable framework for predicting motion within a stated domain;
+7. the distinction between a dynamical law and the separate force models used with it.
+
+Future investigations should identify whether they are reusing a law of motion, a force law, a mathematical method, an empirical result, or a model assumption. Those contributions have different roles and evidential status.
+
+**Continuity rule:** every piece of the map must retain its own meaning while strengthening the whole. A connection is useful when the relationship is explicit, its assumptions are visible, and the evidence for each part remains traceable.
+
 ## References and further reading
 
 1. Newton, Isaac. *Philosophiæ Naturalis Principia Mathematica* (1687). Historical primary source for the formulation of classical mechanics.
