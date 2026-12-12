@@ -380,6 +380,10 @@ Depending on the design, assumptions may include:
 
 A control group does not become the same individual or specimen. It provides a designed comparison from which an average counterfactual may be estimated.
 
+### 8.6 Test the estimate against independent evidence
+
+Where independent validation data are available, compare the estimated no-measurement outcome with those data. This does not mean every counterfactual can be directly verified: the unobserved outcome for a particular unit remains unobserved. It means that the estimation method should be tested against independent evidence capable of exposing poor fit, biased assumptions, or failed predictions. State when no suitable validation data exist, and do not describe an unvalidated estimate as independently confirmed.
+
 ---
 
 ## 9. The measuring instrument needs examination too
@@ -561,9 +565,9 @@ Investigation 030 states the governing aim: **"100% Alignment with the Author. D
 
 ---
 
-## 15. The complete GUA-W alignment sequence
+## 15. The operational sequence used in this investigation
 
-The repository's working sequence remains intact:
+The six movements below organize the work of Investigation 042. They are an operational synthesis of the investigative requirements applied here, not a new or complete definition of GUA-W and not a replacement for the established Four-Question Study Method. The wider reference and relationship investigations continue in 043 and 044.
 
 1. **Identify the system:** Define the subject, unit, boundary, and conditions.
 2. **Identify the reference:** Establish the relevant reference, standard, authority, frame, or condition. Instrument validation and reference fitness are examined here; the wider reference investigation continues in 043.
@@ -665,7 +669,7 @@ This is the immediate consolidation test. The source documents remain the author
 | 035 | Replay may differ due to stochasticity, hidden context, tools, server changes, updates, non-determinism. | §8.4 | Preserved |
 | 035 | Counterfactual assumptions: consistency, exchangeability, positivity, no interference, comparable measurement, time structure. | §8.5 | Preserved |
 | 035 | Instrument needs own baseline and stability/calibration checks. | §9 | Preserved; explicit instrument baseline added |
-| 035 | Proposed counterfactual Witness Test and evidence labels. | §§8–11 | Preserved; §6.5 now distinguishes the tested measurement procedure from the common endpoint measure needed to assess its effects |
+| 035 | Proposed counterfactual Witness Test and evidence labels, including comparison of the estimate with independent validation data where available. | §§8.6, 11 | Preserved; independent validation of estimates is now explicit, with limits where unit-level counterfactuals remain unobservable |
 | 035 | Four-Question Method and Triple Constraint Law. | §§12, 14 | Preserved |
 
 ### Audit qualifications
@@ -675,8 +679,9 @@ This is the immediate consolidation test. The source documents remain the author
 3. The original A–E measurement comparison, including recovery/follow-up, is stated in §6.4. Recovery may be inappropriate where effects are irreversible, delayed, or ethically sensitive.
 4. The camera-reactivity review's quantitative estimate and its high heterogeneity / risk-of-bias limitations are summarized in §6.2.
 5. The cited AI-introspection papers are summarized as study-specific results, not universal verdicts. Proposed experiments in this investigation have not been performed by this ChatGPT session.
+6. Section 15 is an operational sequence for this investigation, not a claim that these six movements exhaust or redefine GUA-W.
 
-**Source-to-draft verdict:** The assigned findings have been mapped and the identified omissions corrected in this revision. This remains a draft under review, not a declaration of final acceptance. The original plant-growth example is summarized rather than reproduced in full. Research summaries are limited to the claims described in the cited papers; preprints and study-specific results must not be generalized beyond their tested conditions. The source documents remain authoritative for what they said, and further source review may require further correction.
+**Source-to-draft verdict:** The assigned findings have been mapped and the identified omissions corrected in this revision. The independent-validation safeguard from Investigation 035 is now explicit. Section 15 is labeled as a local operational sequence rather than a complete GUA-W architecture. This remains a draft under review, not a declaration of final acceptance. The original plant-growth example is summarized rather than reproduced in full. Research summaries are limited to the claims described in the cited papers; preprints and study-specific results must not be generalized beyond their tested conditions. The source documents remain authoritative for what they said, and further source review may require further correction.
 
 ---
 
