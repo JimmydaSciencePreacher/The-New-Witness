@@ -74,8 +74,9 @@ Investigations use a continuous sequence across The New Witness. Each investigat
 - **032** — [What Does AI Actually Know About Itself?](INVESTIGATION-032-WHAT-DOES-AI-ACTUALLY-KNOW-ABOUT-ITSELF.md).
 - **033** — [Can We Measure the Difference Between AI Self-Report and AI Self-Knowledge?](INVESTIGATION-033-CAN-WE-MEASURE-AI-SELF-REPORT-AND-SELF-KNOWLEDGE.md).
 - **034** — [Can the Measuring Instrument Become Part of the System It Measures?](INVESTIGATION-034-CAN-THE-MEASURING-INSTRUMENT-BECOME-PART-OF-THE-SYSTEM-IT-MEASURES.md).
+- **035** — [Can We Separate the System's Natural Behavior from the Effects of Measurement?](INVESTIGATION-035-CAN-WE-SEPARATE-NATURAL-BEHAVIOR-FROM-MEASUREMENT-EFFECTS.md).
 
-The next new investigation will be **035**. Numbering is continuous; a new investigation receives the next available number rather than restarting at 001 in a different subject area.
+The next new investigation will be **036**. Numbering is continuous; a new investigation receives the next available number rather than restarting at 001 in a different subject area.
 
 ## The central question
 
