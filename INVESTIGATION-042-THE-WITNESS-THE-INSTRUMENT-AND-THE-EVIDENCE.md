@@ -161,6 +161,7 @@ The target must be operationally defined.
 The source investigations identify several research examples. Their contribution is methodological: internal-state reports can be tested rather than accepted on verbal assurance. Their limits are equally important.
 
 - **Jack Lindsey, "Emergent Introspective Awareness in Large Language Models."** The study injected known concept representations into model activations and tested whether models could identify injected concepts, recall prior internal representations, distinguish some internal representations from raw text inputs, and distinguish their own outputs from artificial prefills. Some models succeeded in certain scenarios, but performance was highly unreliable and context-dependent, and results varied with model and post-training. The paper describes functional introspective behavior in tested tasks; it does not establish comprehensive introspection or human-like consciousness. [Research source](https://arxiv.org/abs/2601.01828).
+- **Nicolas Martorell, "Quantitative Introspection in Language Models: Tracking Internal States Across Conversation" (arXiv:2603.18893).** The source investigation reports a study of four operationally defined concept pairs—wellbeing, interest, focus, and impulsivity—across 40 ten-turn conversations. It compares numerical self-reports with probe-defined activation-space measurements and uses activation steering to test whether changing a measured direction changes the report. Ordinary greedy-decoded numerical answers could collapse into a small number of repeated values, while a logit-based measure showed more variation; for selected models and concept directions, reports tracked probe-defined representations and steering shifted reports in predicted directions. The operational labels describe research-defined activation directions, not proof of human subjective feelings. [Research source](https://arxiv.org/abs/2603.18893).
 - **Nicolas Martorell and Bruno Bianchi, "Don't Ask: Understanding What Numeric Self-Reports Measure in Language Models" (arXiv:2603.18893, version 3).** Across eight instruction-tuned models, rating questions displaced the probe-defined state; reports were more strongly associated with the post-question probe than the pre-question probe. The reported association was not reliably specific to the concept named in the question, and the study cautions against treating numeric self-reports as reliable measures of the pre-question state. Terms such as "wellbeing" and "interest" are operational labels for probe-defined directions, not evidence of human subjective feelings. [Research source](https://arxiv.org/abs/2603.18893).
 - **David I. Atkinson, Dillon Plunkett, and David Bau, "Identifying Introspection From the Inside."** This work distinguishes faithfulness—whether a report matches behavior—from grounding—whether it arises from the causal process responsible for that behavior. It examines a constructed preference-learning setting, not all forms of model self-report. [Research source](https://arxiv.org/abs/2610.07186).
 - **Zilu Tang and colleagues, "Interventional Training Reduces Causal Bypass in In-Context Introspection."** This work tests whether reports track an intended internal signal or exploit a correlated shortcut. It reports improvements under tested interventions while identifying limits to generalization. [Research source](https://arxiv.org/abs/2610.38911).
@@ -207,6 +208,26 @@ Test for:
 - **Model-specific overreach:** a result in one model is generalized to all AI.
 - **Concept inflation:** a functional signal labelled "confidence," "interest," or "intention" is treated as proof of human-like subjective experience.
 - **Causal overreach:** a causal effect in one setup is treated as a complete explanation of the model's operation.
+
+### 5.6 Proposed hidden-intervention Witness Test
+
+This is a proposed research protocol, not an experiment performed by this ChatGPT session.
+
+**Question:** Can a model report a specified internal representation when the intervention is not disclosed in the prompt?
+
+1. Select a concept direction or internal feature with a defined measurement procedure.
+2. Randomly assign trials to baseline, sham, and intervention conditions.
+3. Apply the intervention without revealing the condition to the model through the prompt.
+4. Use the same reporting question in every condition.
+5. Record the model's report and the independent internal measurement.
+6. Have an evaluator who does not know the trial condition score the reports.
+7. Compare detection accuracy, false-positive rate, false-negative rate, and calibration across conditions.
+8. Repeat with unrelated concepts and alternative prompts.
+9. Replicate with another model or independent research team where possible.
+
+**Predictions to test:** The report should not reliably track a hidden intervention if it is independent of the internal state; a causally coupled report should change systematically with the intervention; performance that depends on a prompt cue should fall when that cue is removed or controlled; and an unreliable measurement should fail to replicate.
+
+A single accurate answer is not enough. A meaningful result requires a reproducible relationship among the intervention, independently measured signal, and report, together with controls and transparent reporting of failures.
 
 ---
 
@@ -644,7 +665,7 @@ This is the immediate consolidation test. The source documents remain the author
 | 033 | Output, behavior, internal measurement, intervention, replication differ. | §5.1 | Preserved |
 | 033 | Operational definitions for state, measurement, intervention, ground truth, outcome, causal coupling. | §5 | Preserved |
 | 033 | Faithfulness differs from causal grounding. | §5.3 | Preserved |
-| 033 | Hidden intervention logic and controls. | §§5.4, 7 | Preserved |
+| 033 | Hidden-intervention Witness Test: undisclosed intervention, fixed reporting question, blind evaluator, detection accuracy, false-positive and false-negative rates, calibration, unrelated concepts, alternative prompts, replication. | §5.6 | Restored explicitly; kept distinct from the prompt-reactivity test in §7 |
 | 033 | Prompt/label leakage, probe overinterpretation, side effects, selective reporting, small samples, model-specific and causal overreach, concept inflation. | §5.5 | Preserved |
 | 033 | Disturbance detection distinguished from identifying intended signal; impact-matched control. | §§5.2, 5.4, 7 | Preserved |
 | 033 | Without internal access, test context, tools, permissions, behavioral calibration, correction, paraphrase, and repeated trials. | §§3–4.2, 5.1 | Preserved; paraphrase and irrelevant-prompt stability check now stated explicitly |
@@ -669,7 +690,7 @@ This is the immediate consolidation test. The source documents remain the author
 | 035 | Replay may differ due to stochasticity, hidden context, tools, server changes, updates, non-determinism. | §8.4 | Preserved |
 | 035 | Counterfactual assumptions: consistency, exchangeability, positivity, no interference, comparable measurement, time structure. | §8.5 | Preserved |
 | 035 | Instrument needs own baseline and stability/calibration checks. | §9 | Preserved; explicit instrument baseline added |
-| 035 | Proposed counterfactual Witness Test and evidence labels, including comparison of the estimate with independent validation data where available. | §§8.6, 11 | Preserved; independent validation of estimates is now explicit, with limits where unit-level counterfactuals remain unobservable |
+| 035 | Proposed counterfactual Witness Test, its predictions, and evidence labels, including comparison of the estimate with independent validation data where available. | §§8.6, 11 | Preserved; predictions and independent validation are explicit, with limits where unit-level counterfactuals remain unobservable |
 | 035 | Four-Question Method and Triple Constraint Law. | §§12, 14 | Preserved |
 
 ### Audit qualifications
