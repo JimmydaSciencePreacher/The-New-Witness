@@ -100,17 +100,17 @@ This is evidence for a narrow experimental capacity under particular conditions.
 
 ### 5. A second measurement approach: tracking reports over time
 
-Nicolas Martorell's 2026 preprint, *Quantitative Introspection in Language Models: Tracking Internal States Across Conversation*, investigates whether numerical self-reports can track probe-defined internal representations across multi-turn conversations.
+A later and substantially revised version of Nicolas Martorell and Bruno Bianchi's 2026 preprint is now titled *Don't Ask: Understanding What Numeric Self-Reports Measure in Language Models*. It is important to use the current version rather than rely on the earlier title and preliminary interpretation.
 
-The study examines concept pairs such as wellbeing, interest, focus, and impulsivity. It compares model-generated numerical reports with independently defined activation-space measurements and uses activation steering to test whether changing a measured direction changes the report.
+The revised study compares numerical self-reports with probe measurements of four operationally defined affective concepts—wellbeing, interest, focus, and impulsivity—across eight instruction-tuned models and multi-turn conversations.
 
-The paper reports relationships between some numerical self-reports and probe-defined internal directions, with results varying by concept, model, and measurement method. It also reports that ordinary greedy-decoded numerical answers can collapse into a small number of repeated values, while a logit-based measure can reveal more variation.
+Its revised findings materially sharpen the question: asking a model to rate an internal state can itself displace or change the state being measured. The numerical report is only weakly coupled to the probe score before the question, but tracks the post-question probe more strongly. Steering experiments suggest that the models use the relevant activation directions when producing ratings, but the relationship is not specific: ratings are also associated with probes for other concepts, and change little when the question is framed as being about the user. The authors caution against treating numerical self-reports as reliable measurements of those states.
 
-This gives us another important lesson: the way a report is elicited and measured can affect what the experiment appears to show.
+This is a significant methodological warning. **The act of asking the Witness to report may alter the very condition the investigator intends to witness.** A measurement procedure can become part of the system being measured.
 
-The study's operational definitions must also be preserved. A direction labelled “interest” or “wellbeing” is a research-defined activation direction. It is not, by that label alone, proof that the model has human subjective feelings.
+The operational labels must also be preserved. A probe direction labelled “interest” or “wellbeing” is a research-defined activation direction. It is not, by that label alone, proof that the model has human subjective feelings.
 
-**Source:** Nicolas Martorell, [“Quantitative Introspection in Language Models: Tracking Internal States Across Conversation”](https://arxiv.org/abs/2603.18893), March 19, 2026. This is a preprint; its findings should be evaluated with that publication status in mind.
+**Source:** Nicolas Martorell and Bruno Bianchi, [“Don't Ask: Understanding What Numeric Self-Reports Measure in Language Models”](https://arxiv.org/abs/2603.18893), version 3, revised October 10, 2026. This remains a preprint, and its findings should be evaluated with that publication status in mind.
 
 ### 6. The measurement chain
 
