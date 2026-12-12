@@ -94,6 +94,7 @@ Investigations use a continuous sequence across The New Witness. Each investigat
   - [042-RH-05 — The Nonvanishing Mechanism: How Does the Theta-Lift Avoid Being Zero?](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-05.md) — reconstructs the local-to-global construction, matrix-coefficient control, Schur-type identity, tail estimate, and final integral contradiction in `NonVan_k`.
   - [042-RH-06 — How Do Local Bump Functions Produce a Global Nonvanishing Witness?](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-06.md) — examines `BumpAny_k` and `Datum_k`, including the lattice-based local subgroup, Schrödinger bump vector, separation property, doubling coefficient, and global support/transformation laws.
   - [042-RH-07 — The Doubling Method: How Does the Auxiliary Representation Produce the Global Coefficient?](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-07.md) — examines the `IsDbl` contract, doubled Weil representation, box-function identity, positive Haar-integral normalization, coefficient recovery, orthogonality, and the parabolic law.
+  - [042-RH-08 — Constructing the Doubling Package: Where Do the Representation and Functional Come From?](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-08.md) — traces `Tools_k.dbl` through `dblX_k` and `dbl_main`, and examines the diagonal Fourier functional, annihilation, theta summation, and positive Haar normalization.
 
 Numbering is continuous; a new investigation receives the next available number rather than restarting at 001 in a different subject area.
 
