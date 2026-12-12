@@ -80,8 +80,9 @@ Investigations use a continuous sequence across The New Witness. Each investigat
 - **038** — [When the Reference Is Wrong, How Can We Know?](INVESTIGATION-038-WHEN-THE-REFERENCE-IS-WRONG-HOW-CAN-WE-KNOW.md).
 - **039** — [When Independent Witnesses Disagree, What Does the Evidence Establish?](INVESTIGATION-039-WHEN-INDEPENDENT-WITNESSES-DISAGREE-WHAT-DOES-THE-EVIDENCE-ESTABLISH.md).
 - **040** — [When Evidence Converges, Is the Agreement Genuine?](INVESTIGATION-040-WHEN-EVIDENCE-CONVERGES-IS-THE-AGREEMENT-GENUINE.md).
+- **041** — [When Does an Observed Relationship Reveal a Genuine Relationship Between Systems?](INVESTIGATION-041-WHEN-DOES-AN-OBSERVED-RELATIONSHIP-REVEAL-A-GENUINE-RELATIONSHIP-BETWEEN-SYSTEMS.md).
 
-The next new investigation will be **041**. Numbering is continuous; a new investigation receives the next available number rather than restarting at 001 in a different subject area.
+The next new investigation will be **042**. Numbering is continuous; a new investigation receives the next available number rather than restarting at 001 in a different subject area.
 
 ## The central question
 
