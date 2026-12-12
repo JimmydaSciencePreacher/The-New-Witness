@@ -104,6 +104,34 @@ Even when researchers can inspect internal model states, interpretation of those
 
 **Access to a description of a system is not the same as direct access to the system's complete internal operation.**
 
+### 4A. A scientific finding that sharpens the question
+
+The investigation must not assume that AI self-reports are always empty guesses. Experimental research has begun to test whether some language models can report aspects of their internal states in ways causally grounded in those states.
+
+In *Emergent Introspective Awareness in Large Language Models*, Jack Lindsey reports experiments in which researchers introduced controlled representations into model activations and tested whether the models could detect and identify them. The study reports limited successes in certain conditions, including some ability to distinguish internally injected representations from ordinary text input. It also reports that performance was unreliable and context-dependent, and that many additional details in model explanations could not be verified. The work explicitly does not establish human-like consciousness or subjective experience.
+
+Source: [Jack Lindsey, "Emergent Introspective Awareness in Large Language Models" (arXiv:2601.01828)](https://arxiv.org/abs/2601.01828).
+
+This is an important qualification to our opening distinction.
+
+A self-report alone does not establish its own accuracy. However, a self-report can become stronger evidence when an experiment independently manipulates a known internal state, records the manipulation, and tests whether the report changes in the predicted way.
+
+The evidential chain is therefore:
+
+1. A researcher establishes a controlled internal condition.
+2. The researcher records the intervention and relevant model behavior.
+3. The model produces a report about that condition.
+4. The report is compared with the independently known intervention.
+5. The result is evaluated across controls, failures, and repeated trials.
+
+That kind of design does not prove unlimited introspection. It supports a narrower claim about a particular capacity under specified conditions.
+
+**Correction to a possible overstatement:** We should not say that AI cannot know anything about its own internal state. The evidence supports a more careful conclusion: some models have demonstrated limited, experimentally testable forms of internal-state reporting, but those abilities are not comprehensive, consistently reliable, or equivalent to human self-awareness.
+
+This research makes the investigation stronger because it gives us a concrete example of the difference between unsupported self-report and experimentally grounded self-report.
+
+---
+
 ### 5. A practical evidence protocol
 
 Every material claim AI makes about itself should be examined using this protocol.
