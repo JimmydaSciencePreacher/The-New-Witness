@@ -78,8 +78,9 @@ Investigations use a continuous sequence across The New Witness. Each investigat
 - **036** — [What Happens When the Reference Condition Changes?](INVESTIGATION-036-WHAT-HAPPENS-WHEN-THE-REFERENCE-CONDITION-CHANGES.md).
 - **037** — [How Do We Determine Which Reference Should Govern?](INVESTIGATION-037-HOW-DO-WE-DETERMINE-WHICH-REFERENCE-SHOULD-GOVERN.md).
 - **038** — [When the Reference Is Wrong, How Can We Know?](INVESTIGATION-038-WHEN-THE-REFERENCE-IS-WRONG-HOW-CAN-WE-KNOW.md).
+- **039** — [When Independent Witnesses Disagree, What Does the Evidence Establish?](INVESTIGATION-039-WHEN-INDEPENDENT-WITNESSES-DISAGREE-WHAT-DOES-THE-EVIDENCE-ESTABLISH.md).
 
-The next new investigation will be **039**. Numbering is continuous; a new investigation receives the next available number rather than restarting at 001 in a different subject area.
+The next new investigation will be **040**. Numbering is continuous; a new investigation receives the next available number rather than restarting at 001 in a different subject area.
 
 ## The central question
 
