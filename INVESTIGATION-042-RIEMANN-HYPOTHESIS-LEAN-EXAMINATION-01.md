@@ -266,3 +266,23 @@ We will not begin with the most impressive-sounding name in the archive. We will
 10. Reading guide to the original archive: https://rh-lean-roadmap.github.io/rh-lean-roadmap/
 
 **Record boundary:** This document records one reduction only. It is not a complete reconstruction of the RH proof and does not claim to settle the ongoing human mathematical examination.
+
+
+---
+
+## 12. Audit note — a specific criticism of the formalization
+
+A separate critique has questioned whether some geometric constructions in the archive carry the mathematical content their names suggest. This criticism must be examined rather than dismissed.
+
+Eryk Schiller's 27 November 2026 preprint reports an independent build and dependency audit. It confirms that a constant-True geometry predicate is reached in the dependency graph, while the nontrivial predicate `geoOf` is not; the geometric certificate is constructed and transported, but the audit did not detect an explicit elimination of it. Schiller expressly does **not** establish that the certificate is removable, does **not** identify the archive's mathematical mechanism, and does **not** certify the claimed proof. The preprint is not peer reviewed.
+
+This finding has a limited logical implication. A trivial intermediate proposition does not, by itself, invalidate a closed theorem accepted by a sound kernel. But the existence of a kernel-checked theorem does not answer whether the surrounding construction is mathematically explanatory, faithful to its intended interpretation, or a meaningful route to the result.
+
+We therefore record two distinct questions:
+
+- **Formal validity:** Does the trusted kernel accept a proof term of the intended RH proposition under the declared axioms?
+- **Mathematical adequacy and understanding:** Do the intermediate definitions and constructions do the mathematical work their names and explanations imply, and can the argument be reconstructed and scrutinized?
+
+The present record addresses the reduction from right-half-plane nonvanishing to RH. It does not resolve the broader criticism or replace a complete mathematical audit.
+
+**Source added:** Eryk Schiller, arXiv:2611.37492, 27 November 2026, https://arxiv.org/abs/2611.37492 (preprint; not peer reviewed).
