@@ -75,8 +75,11 @@ Investigations use a continuous sequence across The New Witness. Each investigat
 - **033** — [Can We Measure the Difference Between AI Self-Report and AI Self-Knowledge?](INVESTIGATION-033-CAN-WE-MEASURE-AI-SELF-REPORT-AND-SELF-KNOWLEDGE.md).
 - **034** — [Can the Measuring Instrument Become Part of the System It Measures?](INVESTIGATION-034-CAN-THE-MEASURING-INSTRUMENT-BECOME-PART-OF-THE-SYSTEM-IT-MEASURES.md).
 - **035** — [Can We Separate the System's Natural Behavior from the Effects of Measurement?](INVESTIGATION-035-CAN-WE-SEPARATE-NATURAL-BEHAVIOR-FROM-MEASUREMENT-EFFECTS.md).
+- **036** — [What Happens When the Reference Condition Changes?](INVESTIGATION-036-WHAT-HAPPENS-WHEN-THE-REFERENCE-CONDITION-CHANGES.md).
+- **037** — [How Do We Determine Which Reference Should Govern?](INVESTIGATION-037-HOW-DO-WE-DETERMINE-WHICH-REFERENCE-SHOULD-GOVERN.md).
+- **038** — [When the Reference Is Wrong, How Can We Know?](INVESTIGATION-038-WHEN-THE-REFERENCE-IS-WRONG-HOW-CAN-WE-KNOW.md).
 
-The next new investigation will be **036**. Numbering is continuous; a new investigation receives the next available number rather than restarting at 001 in a different subject area.
+The next new investigation will be **039**. Numbering is continuous; a new investigation receives the next available number rather than restarting at 001 in a different subject area.
 
 ## The central question
 
