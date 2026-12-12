@@ -88,6 +88,7 @@ Investigations use a continuous sequence across The New Witness. Each investigat
 
 **042** — [Finding Alignment Between Science and the Biblical Witness](INVESTIGATION-042-FINDING-ALIGNMENT-BETWEEN-SCIENCE-AND-THE-BIBLICAL-WITNESS.md).
   - [042-RH-01 — The First Reduction in the Lean Proof of the Riemann Hypothesis](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-01.md) — first source-level examination of the formal RH statement, the right-half-plane nonvanishing reduction, and the functional equation.
+  - [042-RH-02 — What Is the Nonvanishing Result, and What Does Lean Use to Establish It?](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-02.md) — traces the universal Dirichlet L-function nonvanishing statement and its Galois, theta-lift, and arithmetic-window dependencies.
 
 Numbering is continuous; a new investigation receives the next available number rather than restarting at 001 in a different subject area.
 
