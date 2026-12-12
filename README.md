@@ -112,6 +112,7 @@ Investigations use a continuous sequence across The New Witness. Each investigat
   - [042-RH-22 — The Outer Dependency Ledger](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-22.md) — classifies geometric, crystalline, local-global, and automorphic inputs.
   - [042-RH-23 — The Verification Gate](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-23.md) — records the full-build, axiom-report, and independent-replay requirements.
   - [042-RH-24 — The Complete Dependency Map](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-24.md) — consolidates the architecture and preserves the verification boundary.
+  - [042-RH-25 — The Dependency Graph Is Not Yet the Exact Proof Graph](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-25.md) — distinguishes the source-scanned syntactic graph from dependencies extracted from elaborated Lean terms, and defines the build-and-extraction test still required.
 
 Numbering is continuous; a new investigation receives the next available number rather than restarting at 001 in a different subject area.
 
