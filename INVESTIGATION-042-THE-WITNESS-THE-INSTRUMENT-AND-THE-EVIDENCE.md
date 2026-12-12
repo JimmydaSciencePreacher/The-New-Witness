@@ -564,6 +564,16 @@ Whenever AI develops or communicates an interpretation, examine it with:
 
 When AI says "we can't prove that," it must state what has not been demonstrated, identify what sources already record, separate observations from proposed connections, and identify what further evidence could clarify the question.
 
+When a correction is made, preserve a visible correction record:
+
+1. The original claim.
+2. The source or evidence that exposed the problem.
+3. The distinction or assumption AI failed to preserve.
+4. The corrected statement.
+5. What remains unresolved.
+
+A correction is not a failure of the method. Refusing correction to protect a previous answer is a failure of the method.
+
 **The absence of a demonstrated mechanism does not erase an observation. An observation does not automatically prove a proposed mechanism or theological conclusion.**
 
 ---
@@ -653,7 +663,7 @@ This is the immediate consolidation test. The source documents remain the author
 | 031 | Return to original sources, not AI summaries as authority. | §§4, 12–13 | Preserved |
 | 031 | Limits of access to training data, weights, activations, and causal paths. | §3 | Preserved |
 | 031 | Triple Constraint Law, including KJV Genesis 1–2 and context. | §14 | Preserved |
-| 031 | Evidence labels and visible correction record. | §§11, 13.2 | Preserved |
+| 031 | Evidence labels and five-part visible correction record. | §§11, 13.2 | Preserved; all five correction-record elements now stated explicitly |
 | 032 | Self-report is not proof of its own accuracy. | §§3–4 | Preserved |
 | 032 | Context, retrieval, documented capability, behavior, and internal-process evidence differ. | §3 | Preserved |
 | 032 | Access is not complete introspection. | §3.1 | Preserved |
