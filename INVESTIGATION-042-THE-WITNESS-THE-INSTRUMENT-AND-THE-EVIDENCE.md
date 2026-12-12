@@ -10,6 +10,7 @@
 **Framework:** GUA-W — God's Unified Architecture of Witness  
 **Central concept:** ALIGNMENT  
 **Study discipline:** The established Four-Question Study Method, the AI Drift Test, and the Triple Constraint Law  
+**Status:** Draft under source review; not yet accepted.  
 **Consolidated sources:** Investigations 030–035
 
 ---
@@ -160,10 +161,10 @@ The target must be operationally defined.
 The source investigations identify several research examples. Their contribution is methodological: internal-state reports can be tested rather than accepted on verbal assurance. Their limits are equally important.
 
 - **Jack Lindsey, "Emergent Introspective Awareness in Large Language Models."** Controlled representations were introduced into model activations and models were tested for detecting or identifying them. Limited successes were reported, but performance was unreliable and context-dependent. The work does not establish comprehensive introspection or human-like consciousness. [Research source](https://arxiv.org/abs/2601.01828).
-- **Nicolas Martorell, "Quantitative Introspection in Language Models: Tracking Internal States Across Conversation."** Model-generated numerical reports were compared with probe-defined activation measurements and activation steering. Operational labels such as "interest" or "wellbeing" describe research-defined directions; they do not establish human subjective feelings. [Research source](https://arxiv.org/abs/2603.18893).
+- **Nicolas Martorell and Bruno Bianchi, "Don't Ask: Understanding What Numeric Self-Reports Measure in Language Models" (arXiv:2603.18893, version 3).** Across eight instruction-tuned models, rating questions displaced the probe-defined state; reports were more strongly associated with the post-question probe than the pre-question probe. The reported association was not reliably specific to the concept named in the question, and the study cautions against treating numeric self-reports as reliable measures of the pre-question state. Terms such as "wellbeing" and "interest" are operational labels for probe-defined directions, not evidence of human subjective feelings. [Research source](https://arxiv.org/abs/2603.18893).
 - **David I. Atkinson, Dillon Plunkett, and David Bau, "Identifying Introspection From the Inside."** This work distinguishes faithfulness—whether a report matches behavior—from grounding—whether it arises from the causal process responsible for that behavior. It examines a constructed preference-learning setting, not all forms of model self-report. [Research source](https://arxiv.org/abs/2610.07186).
 - **Zilu Tang and colleagues, "Interventional Training Reduces Causal Bypass in In-Context Introspection."** This work tests whether reports track an intended internal signal or exploit a correlated shortcut. It reports improvements under tested interventions while identifying limits to generalization. [Research source](https://arxiv.org/abs/2610.38911).
-- **Emilio Ferrara, "Open-Weight Masked Introspection: Measuring What Language Models Can Report About Their Own Computation."** This work compares concept interventions with sham and impact-matched random-direction controls. A model may detect that its computation was disturbed without identifying the content of the injected concept. [Research source](https://arxiv.org/abs/2608.20569).
+- **Emilio Ferrara, "Open-Weight Masked Introspection: Measuring What Language Models Can Report About Their Own Computation" (arXiv:2608.20569, version 2).** In the tested open-weight models, verbal reports did not reliably distinguish the target interventions from sham or impact-matched random perturbations; reported discrimination was near chance. The work also found that internal probes could recover information that the verbal reports did not reliably communicate. This is a particularly important warning: a signal may be present and measurable inside a model without being available to its verbal self-report. The finding is limited to the models, intervention types, and tasks tested; it is not a verdict about every model or every possible form of self-report. [Research source](https://arxiv.org/abs/2608.20569).
 
 These are research reports, including preprints, not universal verdicts about every model. Their findings must remain limited to the models, tasks, methods, and conditions each study examined.
 
@@ -236,6 +237,7 @@ The instrument may perturb the subject; the subject may react to observation; th
 These examples illustrate a shared investigative problem. They do not establish one shared physical mechanism.
 
 - **Thermometer:** It exchanges energy with its surroundings to reach a reading. Depending on thermometer, object, and conditions, this exchange can influence the temperature measured. The effect must be assessed for the particular measurement.
+- **Electrical measurement / loading effect:** Connecting an instrument to a circuit can change the circuit being measured. For example, a voltmeter with insufficiently high input resistance can draw current and alter the voltage it is intended to measure. This is a physical loading effect, distinct from thermal exchange in a thermometer.
 - **Human observation:** Awareness of observation or evaluation can alter behavior. Size and direction depend on the setting and person; this is not a universal fixed effect.
 - **AI self-report prompt:** A prompt becomes part of the computational context. Asking a model to report a specified state may alter subsequent computation or the quantity being measured. Whether it changes a particular target signal must be tested.
 - **Quantum measurement:** Quantum measurement must not be used as proof that human consciousness changes external reality. Physical measurement interaction in quantum experiments does not establish a general claim that human thought directly changes macroscopic events.
@@ -246,7 +248,34 @@ The common question is whether the procedure used to obtain evidence affects the
 
 The investigator can affect the record by choosing what data to record, deciding when to begin or stop, selecting exclusions, choosing a scale or threshold after seeing results, interpreting ambiguous signals in favor of an expected conclusion, or reporting successes while omitting failures.
 
-The instrument is not the only possible source of distortion. The investigator and reporting procedure must also be examined.
+Keep two effects distinct:
+
+- **System perturbation / measurement reactivity:** the measurement procedure changes the subject or its behavior.
+- **Observer or investigator bias:** the subject need not change; the evidence selected, recorded, scored, or interpreted changes.
+
+These are different failure paths and require different safeguards. Blinding, preregistration, fixed exclusion rules, and complete reporting address investigator bias; lower-interaction instruments, matched procedures, and recovery tests address system perturbation. Some studies can contain both.
+
+---
+
+### 6.4 A general comparison for testing measurement effects
+
+The source investigations preserve a general A–E comparison. Adapt it to the system rather than treating it as a universal recipe:
+
+- **Condition A — Baseline:** Record the system under the least intrusive available conditions and define the outcome and procedure.
+- **Condition B — Measurement present:** Introduce the measurement procedure being tested and record its effects.
+- **Condition C — Matched control:** Introduce a procedure with similar external effects that does not measure the target quantity.
+- **Condition D — Alternative instrument:** Where possible, use a different method based on a different physical or computational principle.
+- **Condition E — Recovery or follow-up:** Remove the procedure and observe whether the system returns toward its prior condition, remains changed, or changes in another way.
+
+Use a predeclared analysis plan. Report trial counts, uncertainty, missing observations, failures, and deviations. Not every field can or should use all five conditions; irreversible, delayed, or ethically sensitive effects may make recovery or crossover inappropriate.
+
+### 6.5 Keep system change separate from outcome measurement
+
+A measurement-effect experiment contains two different things: the **measurement procedure whose influence is being tested**, and the **outcome measurement used to determine whether that procedure had an effect**. They must not be silently treated as the same operation.
+
+If a study assigns units to measurement and no-measurement conditions, it still needs a way to assess the outcome in both groups. Ideally, use a common, independently validated, sufficiently low-reactivity endpoint measure applied equally across groups, or a defensible outcome proxy whose own limitations are stated. If no such endpoint is available, the unmeasured group's outcome cannot simply be assumed known. The study must narrow its claim or explain how the outcome is estimated without reproducing the very disturbance being tested.
+
+This is a design limitation, not a reason to pretend the no-measurement condition is directly observable.
 
 ---
 
@@ -310,8 +339,8 @@ Repeated baseline observations can reveal whether the system was stable, fluctua
 
 The appropriate design depends on the system, intervention, feasibility, and ethics.
 
-- **Repeated baselines and time-series evidence:** Observe multiple points before and after intervention. Examine level and trend, persistence, and alternative events.
-- **Randomized controls:** Where ethical and practical, assign comparable units to measurement, sham, or no-measurement conditions. Proper randomization can estimate an average effect; it does not reveal the missing counterfactual for each individual.
+- **Repeated baselines and time-series evidence:** Observe multiple points before and after intervention. Examine level and trend, persistence, and alternative events. Where safe and scientifically meaningful, include follow-up after withdrawal (an A1–B–A2 structure) to test whether the outcome returns toward baseline. Do not assume withdrawal is appropriate: effects may be irreversible, delayed, or carry over, and some interventions must not ethically be withdrawn. A suitable unexposed comparison series can help separate the intervention from wider time trends.
+- **Randomized controls:** Where ethical and practical, assign comparable units to measurement, sham, or no-measurement conditions. Define how the outcome will be assessed in every group; ideally, use a common, independently validated, sufficiently low-reactivity endpoint measure. Proper randomization can estimate an average effect; it does not reveal the missing counterfactual for each individual. Attrition, noncompliance, spillover between units, unequal treatment, and differential measurement can weaken the inference.
 - **Matched samples and split-sample designs:** Compare portions or units selected to be comparable. Record selection, division, randomization, storage, and processing. Similar starting material does not guarantee identical composition.
 - **Crossover designs:** Let the same unit receive different conditions in a planned sequence where reversible and appropriate, with a suitable washout period when the system permits it. Examine carryover, sequence effects, learning, fatigue, adaptation, and time trends.
 - **Comparison series:** A suitable unexposed comparison series may help distinguish an intervention from wider trends.
@@ -618,16 +647,16 @@ This is the immediate consolidation test. The source documents remain the author
 | 033 | Measurement chain, controls, repetition, failures, uncertainty, instrument validation. | §§5.4, 9 | Preserved |
 | 034 | Define system, measurand, instrument, interaction, perturbation, reactivity, observer/instrument bias, uncertainty, correction. | §§2, 6 | Preserved |
 | 034 | Full measurement chain. | §6.1 | Preserved |
-| 034 | Thermometer, human observation, AI prompt retain distinct mechanisms. | §6.2 | Preserved |
-| 034 | Observer choices alter selection, timing, exclusions, thresholds, interpretation, reporting. | §6.3 | Preserved |
+| 034 | Thermometer, circuit-loading effect, human observation, AI prompt retain distinct mechanisms. | §6.2 | Preserved |
+| 034 | Observer choices alter selection, timing, exclusions, thresholds, interpretation, reporting; distinguish subject perturbation from investigator bias and their safeguards. | §6.3 | Preserved with explicit distinction |
 | 034 | Quantum measurement is not proof consciousness changes reality. | §6.2 | Preserved |
-| 034 | Compare baseline, measurement, matched control, alternative instrument, recovery/follow-up where relevant. | §§7, 10 | Preserved, including recovery/follow-up where feasible |
+| 034 | Compare baseline, measurement, matched control, alternative instrument, recovery/follow-up where relevant. | §§6.4, 10 | Preserved, including recovery/follow-up where feasible |
 | 034 | Safeguards: less intrusive methods, calibration, baselines, controls, blinding, preregistration, repetition, independent instruments, uncertainty, justified correction. | §10 | Preserved |
 | 034 | Measurement record and Four-Question / Triple Constraint application. | §§11–14 | Preserved |
 | 035 | Baseline is not counterfactual; natural behavior is condition-specific. | §8.1 | Preserved |
 | 035 | Same unit cannot ordinarily be observed under both conditions simultaneously. | §8 | Preserved |
-| 035 | Repeated baselines and time-series evidence; trend, fluctuation, persistence, regression to the mean, alternative events. | §8.2 | Preserved |
-| 035 | Randomized controls estimate average effects, not individual counterfactuals. | §8.3 | Preserved |
+| 035 | Repeated baselines and time-series evidence; trend, fluctuation, persistence, regression to the mean, alternative events, and A1–B–A2 withdrawal/follow-up where appropriate. | §§8.2–8.3 | Preserved with withdrawal and carryover qualifications |
+| 035 | Randomized controls estimate average effects, not individual counterfactuals; groups must be measured comparably and attrition, noncompliance, spillover, unequal treatment, and measurement bias can weaken inference. | §8.3 | Preserved with source limitations restored |
 | 035 | Matched samples, split samples, heterogeneity, and sample handling. | §8.3 | Preserved |
 | 035 | Crossover, washout, carryover, sequence, and time effects. | §8.3 | Preserved |
 | 035 | Non-invasive does not mean no effect. | §8.3 | Preserved |
@@ -636,7 +665,7 @@ This is the immediate consolidation test. The source documents remain the author
 | 035 | Replay may differ due to stochasticity, hidden context, tools, server changes, updates, non-determinism. | §8.4 | Preserved |
 | 035 | Counterfactual assumptions: consistency, exchangeability, positivity, no interference, comparable measurement, time structure. | §8.5 | Preserved |
 | 035 | Instrument needs own baseline and stability/calibration checks. | §9 | Preserved; explicit instrument baseline added |
-| 035 | Proposed counterfactual Witness Test and evidence labels. | §§8–11 | Preserved |
+| 035 | Proposed counterfactual Witness Test and evidence labels. | §§8–11 | Preserved; §6.5 now distinguishes the tested measurement procedure from the common endpoint measure needed to assess its effects |
 | 035 | Four-Question Method and Triple Constraint Law. | §§12, 14 | Preserved |
 
 ### Audit qualifications
