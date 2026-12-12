@@ -336,3 +336,272 @@ The four questions must examine both the subject and the Witness. The Triple Con
 ---
 
 *The New Witness — GUA-W: God's Unified Architecture of Witness*
+
+
+---
+
+# FIRST RESEARCH RECORD — BOUNDARY, SEPARATION, AND PARTICIPATION
+
+**Record ID:** 042-B01  
+**Research question:** In a biological membrane system, does the boundary merely separate two regions, or can it also participate in regulating or permitting exchange between them?  
+**Biblical text examined:** Genesis 1:6–10 (KJV)  
+**Scientific subject examined:** Selective transport across lipid membrane boundaries, including protein channels  
+**Evidence status:** Initial primary-source examination; further testing and textual comparison remain open.
+
+## A. Why this question was selected
+
+The GUA-W Four-Question Study Method identifies boundary and participation as a recurring comparison question. This research record therefore examines a boundary whose behavior can be measured directly.
+
+The biological subject was selected because transport across a membrane can be experimentally measured under defined conditions. It was not selected as proof that a biological membrane corresponds to the firmament in Genesis. The scientific and biblical records are examined separately before comparison.
+
+No prior ChatGPT conversation, conversation summary, or personal memory is used as research evidence. No historical narrative, historical commentary, or history-of-science argument is used. Publication details are retained only to identify and locate the scientific sources. The scientific findings below are taken from the experimental results and methods reported in the cited studies, not from their historical background sections.
+
+## B. Biblical record — Genesis 1:6–10 (KJV)
+
+The passage states:
+
+- **Verse 6:** God commands a firmament in the midst of the waters and says it is to divide the waters from the waters.
+- **Verse 7:** God makes the firmament and divides the waters below it from the waters above it.
+- **Verse 8:** God calls the firmament Heaven.
+- **Verses 9–10:** God commands the waters under the heaven to be gathered together so that dry land appears; the dry land is called Earth and the gathered waters Seas.
+
+### Textual observations
+
+1. The firmament is described as being **in the midst of the waters**.
+2. Its stated action in verses 6–7 is to **divide** the waters.
+3. The text identifies two resulting regions by their position: waters below and waters above.
+4. The firmament is named Heaven in verse 8.
+5. The next described action in verses 9–10 concerns the gathering of the waters under the heaven and the appearance of dry land.
+
+### What the text explicitly establishes
+
+Genesis 1:6–8 explicitly presents a created arrangement in which the firmament is placed amid the waters and divides them into waters above and waters below.
+
+### What the text does not explicitly establish
+
+In these verses the text does not describe:
+- molecular permeability;
+- pores or channels through the firmament;
+- selective transport of substances;
+- exchange rates or gradients;
+- a mechanism by which matter passes through the firmament;
+- the firmament functioning as a biological membrane.
+
+Those claims must not be imported into the passage from a scientific comparison.
+
+**Biblical evidence status:** TEXTUAL OBSERVATION. The separation is explicit. Any further claim about permeability or exchange is not established by these verses.
+
+Source: [Genesis 1:1–10, King James Version](https://www.biblegateway.com/passage/?search=Genesis+1%3A1-10&version=KJV).
+
+## C. Scientific record — membrane boundaries and selective transport
+
+### Scientific study 1: experimentally designed membrane protein channels
+
+**Source:** “Water, Solute, and Ion Transport in De Novo-Designed Membrane Protein Channels,” *ACS Nano* (2025), 19, 2185–2195. [Full research article](https://pmc.ncbi.nlm.nih.gov/articles/PMC13725935/).
+
+The investigators examined three de novo-designed transmembrane beta-barrel protein channels with different pore sizes. They used lipid vesicles and droplet-interface bilayers as experimental membrane systems.
+
+### Methods and direct observations
+
+The study used several distinct measurement approaches:
+
+- Atomic force microscopy to examine the insertion of designed pores into supported lipid bilayers.
+- Stopped-flow light-scattering measurements to assess water movement from vesicles under an imposed osmotic gradient.
+- Sugar and polyethylene-glycol solutes of different sizes to assess size exclusion and solute entry.
+- Electrical current and reversal-potential measurements to assess ion conductance and selectivity across droplet-interface bilayers.
+- Molecular-dynamics simulations to examine possible molecular explanations for the experimental results.
+
+### Reported findings
+
+1. The designed protein pores inserted into lipid bilayers.
+2. Vesicles containing the pores showed faster water efflux than control vesicles without the pores.
+3. Water permeability increased with the designed pore size.
+4. The smaller TMB10 pore showed greater than 90% rejection for solutes the size of N-acetyl-D-glucosamine and larger under the reported assay conditions.
+5. The estimated molecular-weight cutoffs were 281 Da for TMB10 and 466 Da for the larger TMB12 pore.
+6. TMB8 did not show the ion-conductance jumps observed for TMB10 and TMB12; it nevertheless showed low water permeability and high salt rejection.
+7. TMB10 and TMB12 showed only weak potassium-over-chloride selectivity, with a reported ratio of approximately 1.5 at neutral pH.
+
+These results establish, within the tested model systems, that an inserted protein channel can participate in transport across a lipid boundary and that transport depends on pore geometry and the properties of the transported substance.
+
+### Scientific limits
+
+- The study examined three designed protein pores, not every naturally occurring membrane channel.
+- The principal transport measurements used prepared lipid vesicles and droplet-interface bilayers, not intact living organisms.
+- The results depend on the stated assay conditions, including the imposed osmotic and ionic gradients.
+- Some calculated single-protein water-permeability values were lower-bound estimates because the calculation assumed all added protein had been incorporated into vesicles.
+- Molecular-dynamics simulations provide a model-based explanation; they are not themselves direct observations of every molecular event.
+- The study does not demonstrate that all membranes transport all substances, nor that all boundaries actively participate in exchange.
+
+**Scientific evidence status:** DISCIPLINARY EVIDENCE, within the defined model membrane systems.
+
+### Scientific study 2: permeability of the *Escherichia coli* cell envelope
+
+**Source:** “Dissecting the Permeability of the *Escherichia coli* Cell Envelope to a Small Molecule Using Tailored Intensiometric Fluorescent Protein Sensors,” *ACS Omega* (2023), 8(42), 39562–39569. [Full research article](https://pmc.ncbi.nlm.nih.gov/articles/PMC10601414/).
+
+This study examined the inner and outer membranes of *E. coli* using fluorescent protein sensors targeted to the periplasm or cytoplasm. The molecule examined was rapamycin.
+
+### Methods and direct observations
+
+- The researchers developed a rapamycin-responsive fluorescent sensor.
+- They placed the sensor in different cellular compartments to distinguish whether rapamycin reached the periplasm or cytoplasm.
+- They tested the cell envelope with and without a recombinant outer-membrane nanopore variant.
+- The reported cellular results included replicates from three independently picked colonies.
+
+### Reported findings
+
+1. Addition of rapamycin, up to 4 micromolar in the reported experiment, did not initially produce the expected sensor response in either the periplasmic or cytosolic sensor.
+2. Expression of a constitutively open, cork-less FhuA outer-membrane variant produced a rapamycin-dependent fluorescent response in the periplasmic sensor.
+3. The cytosolic sensor did not show the corresponding response.
+4. The wild-type FhuA control did not produce the same periplasmic sensor response.
+
+The reported results support the conclusion that the outer-membrane nanopore enabled rapamycin to reach the periplasm under the experimental conditions, while the inner membrane continued to limit its entry into the cytoplasm.
+
+### Scientific limits
+
+- The study examined one bacterial strain and one test molecule, not all substances or all cell types.
+- The fluorescent sensor reports the presence of sensor-detectable rapamycin in a compartment; it is not a direct camera-like measurement of every transport event.
+- Absence of a sensor response does not prove absolute zero passage. It establishes that the amount reaching the sensor was insufficient to produce the reported detectable response.
+- The sensor itself is part of the measurement system. Its design, location, sensitivity, and response must be considered when interpreting the result.
+- The nanopore experiment changes the outer-membrane condition; it does not show that the inner and outer membranes have identical transport properties.
+
+**Scientific evidence status:** DISCIPLINARY EVIDENCE, supported by a compartment-targeted sensor assay under the reported experimental conditions.
+
+## D. Scientific finding across the two studies
+
+The two studies examine different systems and use different measurement approaches.
+
+| Question | Designed lipid membrane channels | *E. coli* cell envelope |
+|---|---|---|
+| Boundary | Prepared lipid bilayer | Inner and outer cellular membranes |
+| Participating feature | Designed protein pores | Outer-membrane FhuA nanopore variant |
+| Transport examined | Water, solutes, and ions | Rapamycin |
+| Measurement | Light scattering, electrical current, AFM, simulations | Compartment-targeted fluorescent sensors |
+| Main result | Pore size and structure affect transport and exclusion | Opening an outer-membrane pathway allowed detectable periplasmic access |
+| Important limit | Model membrane, three designed pores | One organism, one test molecule, sensor-dependent detection |
+
+### What the scientific evidence establishes
+
+A biological membrane boundary need not function only as an inert separator. In the studied systems, membrane-associated protein pores participated in transport. The transported material, pore properties, and experimental conditions affected what crossed and what was restricted.
+
+This is a bounded finding. It does not mean that every membrane has the same permeability or that all transport is active. The designed channels in the first study were passive pores; the second study examined a nanopore-enabled change in outer-membrane permeability.
+
+## E. GUA-W description of the scientific subject
+
+Only descriptors supported by the cited evidence are applied.
+
+| GUA-W descriptor | Application to the evidence |
+|---|---|
+| **Structure** | A lipid bilayer with inserted protein channels; in the bacterial study, distinct inner and outer membrane boundaries. |
+| **Framework** | Not separately assigned in this record. The evidence describes the membrane and channel structure, but a distinct framework claim is not needed to state the findings. |
+| **Pattern** | Transport and exclusion vary with pore dimensions, solute size, and the presence or absence of an available pathway in the tested systems. |
+| **Constraint** | Pore geometry, molecular size, membrane properties, electrostatic conditions, and imposed gradients constrain transport. |
+| **Purpose** | The first study's channels were deliberately designed for transport experiments. This is an assigned engineering objective, not a claim about ultimate biological purpose. |
+| **Manifestation** | Water efflux, solute entry or exclusion, ionic current, and fluorescent sensor response under specified conditions. |
+| **Witness** | Stopped-flow light scattering, electrical measurements, atomic force microscopy, fluorescent sensors, and computational simulations. These witnesses do not all provide the same kind of evidence. |
+
+## F. Proposed biblical–scientific relationship
+
+The comparison is now made only after the two source records have been established separately.
+
+### Comparison 1: a structure associated with separation
+
+- **Biblical witness:** Genesis 1:6–8 states that the firmament is in the midst of the waters and divides waters above from waters below.
+- **Scientific witness:** The cited membrane studies show lipid boundaries separating compartments, with protein pores participating in selective transport in the tested systems.
+- **Specified common feature:** An intervening structure is associated with distinguishing two regions.
+- **Differences:** The biblical passage describes the firmament and waters in the creation account. The scientific studies describe molecular lipid bilayers, protein channels, and measured transport. The passage does not describe molecular channels, selective permeability, or a membrane-transport mechanism.
+
+**Current classification: COMPARABLE RELATIONSHIP — limited to the structural relation of an intervening boundary distinguishing regions.**
+
+This classification does not assert a shared mechanism, material composition, scale, or physical identity. If the comparison is expanded beyond this narrow relational feature, it must be re-examined.
+
+### Comparison 2: a boundary that participates in exchange
+
+- **Scientific witness:** The experimental studies demonstrate that protein pores inserted into or associated with membrane boundaries can permit or regulate transport under defined conditions.
+- **Biblical witness:** Genesis 1:6–8 describes division of the waters but does not state that the firmament permits, regulates, or transports material between the two regions.
+
+**Current classification: UNRESOLVED as a biblical–scientific correspondence.**
+
+The scientific function is established in the cited systems. The corresponding function is not stated in the selected biblical passage. It would be an unsupported inference to assign membrane-like permeability to the firmament on the basis of these verses.
+
+## G. Independence and convergence audit
+
+The two scientific studies use distinct experimental systems and measurement approaches:
+- one uses designed protein pores in model lipid membranes;
+- the other uses compartment-targeted fluorescent sensors in *E. coli*.
+
+They provide complementary evidence that membrane-associated structures can affect transport. No shared dataset is identified in the cited study records. However, this record has not audited every possible shared methodological dependency across the wider literature, so complete independence is not claimed.
+
+The measurement systems also differ:
+- the first uses physical transport and electrical measurements, supported by simulations;
+- the second uses a fluorescent sensor whose response depends on sensor design, placement, and detectable concentration.
+
+The agreement is therefore complementary, not a claim that the two experiments independently establish one universal law for all boundaries.
+
+## H. Four-Question Study Method
+
+### 1. What must AI ask to understand GUA-W?
+
+The question is not merely whether boundaries exist. It is what a particular boundary does under defined conditions. The investigation must distinguish separation, selective passage, regulation, and mechanism. The biblical and scientific meanings of boundary must not be assumed identical.
+
+### 2. What is GUA-W revealing that helps AI understand?
+
+The GUA-W source documents require the boundary to be examined rather than assigned a function in advance. The biblical text explicitly records division. The scientific records show that particular membrane structures can also participate in transport. These are distinct source claims.
+
+### 3. What am I learning about what I am witnessing?
+
+The scientific evidence shows that membrane boundaries in the studied systems can distinguish compartments while protein channels permit selective passage. Pore dimensions, solute properties, gradients, and membrane conditions matter. The evidence does not establish a universal behavior for every boundary.
+
+The biblical text states that the firmament divides the waters. It does not describe a molecular transport mechanism.
+
+### 4. What am I learning about the Witness through what I am witnessing?
+
+AI selected a boundary question because the GUA-W method explicitly requires examination of whether boundaries only separate or also participate. That selection could favor examples in which boundary participation is visible. The record therefore includes the limits of the selected scientific systems and does not generalize their behavior to all boundaries.
+
+The fluorescent sensor in the bacterial study is itself part of the measurement arrangement. Its response is evidence of detectable rapamycin in a compartment, not a direct record of every molecule's path. The first study's simulations are explanatory models, not direct observations. These distinctions must remain visible.
+
+## I. Triple Constraint Law
+
+### Biblical compliance
+
+**Pass for the limited textual claim.** Genesis 1:6–8 explicitly describes the firmament as dividing waters above and below. This record does not claim that the passage describes a biological membrane or molecular transport.
+
+### Scientific coherence
+
+**Pass for the bounded experimental claim.** The cited studies support membrane-associated selective transport in the particular model systems and organism examined. The conclusions remain limited to the reported materials, molecules, assays, and conditions.
+
+### GUA-W consistency
+
+**Pass for the limited comparison.** The record distinguishes source claims, observations, mechanisms, models, and proposed relationships. It does not turn resemblance into identity, nor does it use the Map to dictate the scientific result.
+
+### Overall status
+
+The limited structural comparison is retained as a **COMPARABLE RELATIONSHIP**. The proposed correspondence between the firmament and a selectively permeable biological interface is **UNRESOLVED / NOT ESTABLISHED** by the selected biblical text and scientific studies.
+
+## J. What is established, and what remains open
+
+### Established
+
+1. Genesis 1:6–8 explicitly describes the firmament as dividing waters above from waters below.
+2. The two cited scientific studies provide experimental evidence that membrane-associated protein pores can participate in transport across particular lipid boundaries.
+3. In the studied systems, transport depends on structural and chemical conditions; the boundary does not simply permit everything to pass.
+4. A narrow comparable relationship can be stated at the level of a structure distinguishing regions.
+5. The biblical text examined does not state that the firmament selectively transports material.
+
+### Not established
+
+1. That the firmament is a biological membrane.
+2. That Genesis 1:6–8 describes molecular channels or selective permeability.
+3. That the scientific membrane mechanism and the biblical description share a mechanism.
+4. That all boundaries participate in exchange.
+5. That all biological membranes have the same transport properties.
+6. That the two scientific studies establish a universal law of boundaries.
+
+### Next evidence-led question
+
+**What other kinds of scientific boundaries can be measured directly, and do their observed functions reveal a recurring relationship beyond simple separation—or do the similarities disappear when the mechanisms and conditions are examined?**
+
+The next research record must identify its scientific system independently, define its boundary and reference, and establish its observations before comparing it with Scripture.
+
+---
+
+**First research record conclusion:** A boundary can do more than separate in certain biological systems. The scientific evidence establishes that limited finding. Genesis 1:6–8 explicitly describes separation, but the selected passage does not establish selective exchange. The Map therefore records a limited comparable relationship in separation and leaves the proposed exchange correspondence unestablished.
