@@ -87,6 +87,7 @@ Investigations use a continuous sequence across The New Witness. Each investigat
 - **041** — [When Does an Observed Relationship Reveal a Genuine Relationship Between Systems?](INVESTIGATION-041-WHEN-DOES-AN-OBSERVED-RELATIONSHIP-REVEAL-A-GENUINE-RELATIONSHIP-BETWEEN-SYSTEMS.md).
 
 **042** — [Finding Alignment Between Science and the Biblical Witness](INVESTIGATION-042-FINDING-ALIGNMENT-BETWEEN-SCIENCE-AND-THE-BIBLICAL-WITNESS.md).
+  - [042-RH-01 — The First Reduction in the Lean Proof of the Riemann Hypothesis](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-01.md) — first source-level examination of the formal RH statement, the right-half-plane nonvanishing reduction, and the functional equation.
 
 Numbering is continuous; a new investigation receives the next available number rather than restarting at 001 in a different subject area.
 
