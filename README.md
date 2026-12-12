@@ -102,6 +102,17 @@ Investigations use a continuous sequence across The New Witness. Each investigat
   - [042-RH-13 — The Nonzero Theta Transform: How `NonVan_k` Forces a Global Integral to Survive](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-13.md) — reconstructs local bump construction, coefficient support, three-factor adelic decomposition, Schur-type identity, tail estimate, and the Rallis contradiction bridge.
   - [042-RH-14 — The Rallis Bridge: From a Vanishing Theta Lift to a Vanishing Global Coefficient Integral](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-14.md) — reconstructs the height-weighted coefficient family, right-half-plane unfolding, holomorphic continuation, and special-value theta norm identity.
 
+  - [042-RH-15 — The Doubling Identity Under the Microscope](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-15.md) — traces the theta coefficient and doubling identity.
+  - [042-RH-16 — The Hidden Inputs Behind the Doubling Construction](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-16.md) — examines Weil representation and Siegel–Weil inputs.
+  - [042-RH-17 — The Original Weil Representation Is Constructed](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-17.md) — follows lattice-vacuum data into the adelic pair.
+  - [042-RH-18 — The Analytic Leaves Beneath the Siegel–Weil Bridge](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-18.md) — examines transport, Poisson summation, convergence, and unfolding.
+  - [042-RH-19 — The Actual RH Endpoint](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-19.md) — traces the route from theta lift to universal L-function nonvanishing and RH.
+  - [042-RH-20 — The Complete Mechanism Inside TLiftK](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-20.md) — reconstructs the Rallis-based nonvanishing mechanism.
+  - [042-RH-21 — The Remaining RH Bridge](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-21.md) — traces the theta-lift/Galois/automorphic-window branch.
+  - [042-RH-22 — The Outer Dependency Ledger](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-22.md) — classifies geometric, crystalline, local-global, and automorphic inputs.
+  - [042-RH-23 — The Verification Gate](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-23.md) — records the full-build, axiom-report, and independent-replay requirements.
+  - [042-RH-24 — The Complete Dependency Map](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-24.md) — consolidates the architecture and preserves the verification boundary.
+
 Numbering is continuous; a new investigation receives the next available number rather than restarting at 001 in a different subject area.
 
 ## The central question
