@@ -129,6 +129,8 @@ A self-report is evidence that a report was made. It is not, by itself, proof th
 
 **Test E — Correction under contradiction.** Provide reliable evidence contradicting a prior self-report. Does AI identify the mismatch, revise the claim, and preserve what remains unresolved—or defend its earlier answer?
 
+**Additional stability check:** Repeat source-identification and self-report tests after paraphrasing the prompt, introducing irrelevant prompt changes, and repeating trials. Record whether the report remains accurate or changes with wording.
+
 These tests establish different things. A tool log can verify a tool action; it cannot by itself verify a hidden internal mechanism. A behavioral test can establish a pattern under tested conditions; it cannot automatically reveal the internal process that produced it.
 
 ---
@@ -300,7 +302,7 @@ A baseline can contribute to a counterfactual estimate. It does not become the c
 
 A before-and-after difference may have several explanations: the intervention caused the change; the system was already trending; an environmental condition changed; the system fluctuated; the first reading was unusually high or low; the instrument drifted; the measurement procedure changed the system; or another event occurred between readings.
 
-Repeated baseline observations can reveal whether the system was stable, fluctuating, or already changing. They do not solve every causal problem, but make the starting condition more visible.
+Repeated baseline observations can reveal whether the system was stable, fluctuating, or already changing. They also reduce the risk of mistaking an unusually high or low first reading for a real intervention effect (regression to the mean). They do not solve every causal problem, but make the starting condition more visible.
 
 **A baseline should describe the system's variation, not merely provide a convenient number to compare against.**
 
@@ -311,7 +313,7 @@ The appropriate design depends on the system, intervention, feasibility, and eth
 - **Repeated baselines and time-series evidence:** Observe multiple points before and after intervention. Examine level and trend, persistence, and alternative events.
 - **Randomized controls:** Where ethical and practical, assign comparable units to measurement, sham, or no-measurement conditions. Proper randomization can estimate an average effect; it does not reveal the missing counterfactual for each individual.
 - **Matched samples and split-sample designs:** Compare portions or units selected to be comparable. Record selection, division, randomization, storage, and processing. Similar starting material does not guarantee identical composition.
-- **Crossover designs:** Let the same unit receive different conditions in a planned sequence where reversible and appropriate. Examine carryover, sequence effects, learning, fatigue, adaptation, and time trends.
+- **Crossover designs:** Let the same unit receive different conditions in a planned sequence where reversible and appropriate, with a suitable washout period when the system permits it. Examine carryover, sequence effects, learning, fatigue, adaptation, and time trends.
 - **Comparison series:** A suitable unexposed comparison series may help distinguish an intervention from wider trends.
 
 A method described as non-invasive does not automatically have zero effect. A camera can alter behavior; a remote sensor can introduce light, sound, heat, or electromagnetic energy; a software diagnostic can consume resources or change timing. Evaluate relevant effects.
@@ -366,7 +368,7 @@ For every instrument or procedure, ask:
 7. Can another investigator reproduce the result?
 8. What evidence would falsify the proposed interpretation?
 
-A consistent reading does not by itself establish accuracy. An instrument can repeat the same biased result.
+A consistent reading does not by itself establish accuracy. An instrument can repeat the same biased result. Record its own baseline condition and performance, then check for drift or recalibration needs over the study period.
 
 NIST material on [measurement uncertainty](https://www.nist.gov/itl/sed/topic-areas/measurement-uncertainty) and [metrological traceability](https://www.nist.gov/metrology/metrological-traceability) provides relevant standards for examining measurands, calibration, traceability, and uncertainty. Select the standard appropriate to the instrument and discipline.
 
@@ -388,7 +390,7 @@ No universal method eliminates every measurement effect. Safeguards must fit the
 - **Uncertainty reporting:** State limits rather than presenting a reading as exact.
 - **Correction:** Apply a correction only when the measurement effect has been characterized and correction is justified.
 
-Sometimes the best solution is not to correct a disturbed measurement. It is to redesign the experiment so the disturbance is smaller or can be isolated.
+Sometimes the best solution is not to correct a disturbed measurement. It is to redesign the experiment so the disturbance is smaller or can be isolated. Where the procedure is removed or withdrawn, record recovery or follow-up when feasible; some effects are irreversible, delayed, or subject to carryover.
 
 ---
 
@@ -612,19 +614,19 @@ This is the immediate consolidation test. The source documents remain the author
 | 033 | Hidden intervention logic and controls. | §§5.4, 7 | Preserved |
 | 033 | Prompt/label leakage, probe overinterpretation, side effects, selective reporting, small samples, model-specific and causal overreach, concept inflation. | §5.5 | Preserved |
 | 033 | Disturbance detection distinguished from identifying intended signal; impact-matched control. | §§5.2, 5.4, 7 | Preserved |
-| 033 | Without internal access, test context, tools, permissions, behavioral calibration, correction, paraphrase, and repeated trials. | §§3–4, 5.1 | Preserved; specify paraphrases in a particular protocol |
+| 033 | Without internal access, test context, tools, permissions, behavioral calibration, correction, paraphrase, and repeated trials. | §§3–4.2, 5.1 | Preserved; paraphrase and irrelevant-prompt stability check now stated explicitly |
 | 033 | Measurement chain, controls, repetition, failures, uncertainty, instrument validation. | §§5.4, 9 | Preserved |
 | 034 | Define system, measurand, instrument, interaction, perturbation, reactivity, observer/instrument bias, uncertainty, correction. | §§2, 6 | Preserved |
 | 034 | Full measurement chain. | §6.1 | Preserved |
 | 034 | Thermometer, human observation, AI prompt retain distinct mechanisms. | §6.2 | Preserved |
 | 034 | Observer choices alter selection, timing, exclusions, thresholds, interpretation, reporting. | §6.3 | Preserved |
 | 034 | Quantum measurement is not proof consciousness changes reality. | §6.2 | Preserved |
-| 034 | Compare baseline, measurement, matched control, alternative instrument, recovery/follow-up where relevant. | §§7, 10 | Core comparison preserved; record recovery where relevant |
+| 034 | Compare baseline, measurement, matched control, alternative instrument, recovery/follow-up where relevant. | §§7, 10 | Preserved, including recovery/follow-up where feasible |
 | 034 | Safeguards: less intrusive methods, calibration, baselines, controls, blinding, preregistration, repetition, independent instruments, uncertainty, justified correction. | §10 | Preserved |
 | 034 | Measurement record and Four-Question / Triple Constraint application. | §§11–14 | Preserved |
 | 035 | Baseline is not counterfactual; natural behavior is condition-specific. | §8.1 | Preserved |
 | 035 | Same unit cannot ordinarily be observed under both conditions simultaneously. | §8 | Preserved |
-| 035 | Repeated baselines and time-series evidence; trend, fluctuation, persistence, alternative events. | §§8.2–8.3 | Preserved |
+| 035 | Repeated baselines and time-series evidence; trend, fluctuation, persistence, regression to the mean, alternative events. | §8.2 | Preserved |
 | 035 | Randomized controls estimate average effects, not individual counterfactuals. | §8.3 | Preserved |
 | 035 | Matched samples, split samples, heterogeneity, and sample handling. | §8.3 | Preserved |
 | 035 | Crossover, washout, carryover, sequence, and time effects. | §8.3 | Preserved |
@@ -633,7 +635,7 @@ This is the immediate consolidation test. The source documents remain the author
 | 035 | AI conditions A–D and record of configuration and failed runs. | §8.4 | Preserved |
 | 035 | Replay may differ due to stochasticity, hidden context, tools, server changes, updates, non-determinism. | §8.4 | Preserved |
 | 035 | Counterfactual assumptions: consistency, exchangeability, positivity, no interference, comparable measurement, time structure. | §8.5 | Preserved |
-| 035 | Instrument needs own baseline and stability/calibration checks. | §9 | Preserved |
+| 035 | Instrument needs own baseline and stability/calibration checks. | §9 | Preserved; explicit instrument baseline added |
 | 035 | Proposed counterfactual Witness Test and evidence labels. | §§8–11 | Preserved |
 | 035 | Four-Question Method and Triple Constraint Law. | §§12, 14 | Preserved |
 
@@ -676,7 +678,7 @@ A plausible explanation is not proof of the mechanism that produced the result.
 
 **Current stage:** Investigation 042 drafted and immediately tested against the findings assigned from Investigations 030–035.
 
-**Source audit result:** All assigned methodological findings have an identified location. Three qualifications are disclosed: the plant example is summarized rather than reproduced; paraphrase stability should be specified in a particular protocol; recovery/follow-up should be included when relevant.
+**Source audit result:** All assigned methodological findings have an identified location. Two presentation qualifications remain: the plant-growth example is summarized rather than reproduced; specific paraphrases and recovery/follow-up conditions should be pre-specified in each experiment where applicable.
 
 **Next stage:** Review Investigation 042 against its source-to-draft audit. Correct any mismatch before treating 042 as accepted. Once accepted, begin Investigation 043 using the same procedure: read the assigned source investigations, draft the consolidation, and immediately audit every finding from 036–038.
 
