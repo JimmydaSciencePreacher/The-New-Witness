@@ -64,6 +64,10 @@ The study must preserve the distinction between what each passage explicitly say
 - `theology/NOAH-AND-THE-EIGHT.md` — initial biblical case study.
 - `science/` — scientific investigations and safeguards.
 
+## AI research plan
+
+- **[GUA-W Map — AI Research and Operating Plan](GUA-W-MAP-AI-USE-PLAN.md)** — operating plan for AI use of the GUA-W Map, grounded in Investigations 030–041 and the GUA-W source methodology.
+
 ## Numbered investigations
 
 Investigations use a continuous sequence across The New Witness. Each investigation begins with its own title page, investigation number, research field, controlling concept, study discipline, status, and central question.
@@ -82,7 +86,9 @@ Investigations use a continuous sequence across The New Witness. Each investigat
 - **040** — [When Evidence Converges, Is the Agreement Genuine?](INVESTIGATION-040-WHEN-EVIDENCE-CONVERGES-IS-THE-AGREEMENT-GENUINE.md).
 - **041** — [When Does an Observed Relationship Reveal a Genuine Relationship Between Systems?](INVESTIGATION-041-WHEN-DOES-AN-OBSERVED-RELATIONSHIP-REVEAL-A-GENUINE-RELATIONSHIP-BETWEEN-SYSTEMS.md).
 
-The next new investigation will be **042**. Numbering is continuous; a new investigation receives the next available number rather than restarting at 001 in a different subject area.
+**042** — [Finding Alignment Between Science and the Biblical Witness](INVESTIGATION-042-FINDING-ALIGNMENT-BETWEEN-SCIENCE-AND-THE-BIBLICAL-WITNESS.md).
+
+Numbering is continuous; a new investigation receives the next available number rather than restarting at 001 in a different subject area.
 
 ## The central question
 
