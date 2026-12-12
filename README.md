@@ -100,6 +100,7 @@ Investigations use a continuous sequence across The New Witness. Each investigat
   - [042-RH-11 — The Galois Representation Gateway Through GUA-W: What Does the Theta-Lift Architecture Actually Produce?](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-11.md) — examines `TLiftK`, `Row0b`, the geometric/integral/local-global conversion, and applies GUA-W's descriptive grammar and four-question method without conflating mathematical mechanisms.
   - [042-RH-12 — What Is the Lift Itself? Unpacking `IsLift`, the Theta Integral, and the Dimension Threshold](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-12.md) — reads the three-field lift contract (automorphy, weights, local intertwining), the theta integral, and the construction `d₀ = max(N, 2n)`.
   - [042-RH-13 — The Nonzero Theta Transform: How `NonVan_k` Forces a Global Integral to Survive](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-13.md) — reconstructs local bump construction, coefficient support, three-factor adelic decomposition, Schur-type identity, tail estimate, and the Rallis contradiction bridge.
+  - [042-RH-14 — The Rallis Bridge: From a Vanishing Theta Lift to a Vanishing Global Coefficient Integral](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-14.md) — reconstructs the height-weighted coefficient family, right-half-plane unfolding, holomorphic continuation, and special-value theta norm identity.
 
 Numbering is continuous; a new investigation receives the next available number rather than restarting at 001 in a different subject area.
 
