@@ -78,7 +78,7 @@ Investigations use a continuous sequence across The New Witness. Each investigat
 - **032** — [What Does AI Actually Know About Itself?](INVESTIGATION-032-WHAT-DOES-AI-ACTUALLY-KNOW-ABOUT-ITSELF.md).
 - **033** — [Can We Measure the Difference Between AI Self-Report and AI Self-Knowledge?](INVESTIGATION-033-CAN-WE-MEASURE-AI-SELF-REPORT-AND-SELF-KNOWLEDGE.md).
 - **034** — [Can the Measuring Instrument Become Part of the System It Measures?](INVESTIGATION-034-CAN-THE-MEASURING-INSTRUMENT-BECOME-PART-OF-THE-SYSTEM-IT-MEASURES.md).
-- **035** — [Can We Separate the System's Natural Behavior from the Effects of Measurement?](INVESTIGATION-035-CAN-WE-SEPARATE-NATURAL-BEHAVIOR-FROM-MEASUREMENT-EFFECTS.md).
+- **035** — [Can We Separate the System's Natural Behavior from the Effects of Measurement?](INVESTIGATION-035-CAN-WE-SEPARATE-THE-SYSTEMS-NATURAL-BEHAVIOR-FROM-MEASUREMENT-EFFECTS.md).
 - **036** — [What Happens When the Reference Condition Changes?](INVESTIGATION-036-WHAT-HAPPENS-WHEN-THE-REFERENCE-CONDITION-CHANGES.md).
 - **037** — [How Do We Determine Which Reference Should Govern?](INVESTIGATION-037-HOW-DO-WE-DETERMINE-WHICH-REFERENCE-SHOULD-GOVERN.md).
 - **038** — [When the Reference Is Wrong, How Can We Know?](INVESTIGATION-038-WHEN-THE-REFERENCE-IS-WRONG-HOW-CAN-WE-KNOW.md).
@@ -91,6 +91,7 @@ Investigations use a continuous sequence across The New Witness. Each investigat
   - [042-RH-02 — What Is the Nonvanishing Result, and What Does Lean Use to Establish It?](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-02.md) — traces the universal Dirichlet L-function nonvanishing statement and its Galois, theta-lift, and arithmetic-window dependencies.
   - [042-RH-03 — The Theta-Lift Existence Result: What Does the Lean Proof Actually Construct?](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-03.md) — examines the formal theta-lift target and its hypotheses.
   - [042-RH-04 — How the Lean Archive Constructs the Theta-Lift Existence Theorem](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-04.md) — traces the dimension threshold, nonvanishing, automorphy, projection, and weight/local compatibility steps.
+  - [042-RH-05 — The Nonvanishing Mechanism: How Does the Theta-Lift Avoid Being Zero?](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-05.md) — reconstructs the local-to-global construction, matrix-coefficient control, Schur-type identity, tail estimate, and final integral contradiction in `NonVan_k`.
 
 Numbering is continuous; a new investigation receives the next available number rather than restarting at 001 in a different subject area.
 
