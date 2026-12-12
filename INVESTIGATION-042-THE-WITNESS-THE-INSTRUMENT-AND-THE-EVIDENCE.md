@@ -672,8 +672,9 @@ This is the immediate consolidation test. The source documents remain the author
 
 1. The original plant-growth example is not reproduced in full. Its evidential lesson—that a system can change over time without the intervention—is retained in §8.2.
 2. Paraphrase stability is included in the replication logic; a particular experiment should specify paraphrases and irrelevant prompt changes in advance.
-3. Recovery/follow-up after removing a measurement procedure should be recorded when relevant and feasible.
-4. The research examples are summarized at the level needed to preserve their methodological contribution. This draft does not claim that proposed experiments have been performed by this AI session.
+3. The original A–E measurement comparison, including recovery/follow-up, is stated in §6.4. Recovery may be inappropriate where effects are irreversible, delayed, or ethically sensitive.
+4. The camera-reactivity review's quantitative estimate and its high heterogeneity / risk-of-bias limitations are summarized in §6.2.
+5. The cited AI-introspection papers are summarized as study-specific results, not universal verdicts. Proposed experiments in this investigation have not been performed by this ChatGPT session.
 
 **Source-to-draft verdict:** The assigned findings have been mapped and the identified omissions corrected in this revision. This remains a draft under review, not a declaration of final acceptance. The original plant-growth example is summarized rather than reproduced in full. Research summaries are limited to the claims described in the cited papers; preprints and study-specific results must not be generalized beyond their tested conditions. The source documents remain authoritative for what they said, and further source review may require further correction.
 
@@ -705,9 +706,9 @@ A plausible explanation is not proof of the mechanism that produced the result.
 
 ## Chat handoff
 
-**Current stage:** Investigation 042 drafted and immediately tested against the findings assigned from Investigations 030–035.
+**Current stage:** Investigation 042 drafted, compared against the original source files 030–035, and revised after omissions were identified.
 
-**Source audit result:** All assigned methodological findings have an identified location. Two presentation qualifications remain: the plant-growth example is summarized rather than reproduced; specific paraphrases and recovery/follow-up conditions should be pre-specified in each experiment where applicable.
+**Source audit result:** The first source comparison exposed omissions; this revision restores the identified material and updates the source-to-draft map. The plant-growth example is summarized rather than reproduced. Investigation 042 remains a draft under review, not accepted.
 
 **Next stage:** Review Investigation 042 against its source-to-draft audit. Correct any mismatch before treating 042 as accepted. Once accepted, begin Investigation 043 using the same procedure: read the assigned source investigations, draft the consolidation, and immediately audit every finding from 036–038.
 
