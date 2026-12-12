@@ -403,6 +403,23 @@ The investigator must explain why the evidence supports the causal claim and why
 
 **What this witnesses:** Causal inference requires a body of evidence and scientific judgment. No isolated criterion or numerical checklist settles every causal question.
 
+### 12A. Use causal language precisely
+
+A further distinction is necessary: the research question, the numerical association, and the interpretation of that association are not the same thing.
+
+A 2026 BMJ methods paper recommends distinguishing:
+- **Causal effect:** the causal quantity the investigator wants to know.
+- **Association:** the numerical relationship actually estimated without yet assigning a causal interpretation.
+- **Estimated causal effect:** an association interpreted as an estimate of a causal effect under specified assumptions.
+
+Calling a question causal does not make the result causal. The strength of the interpretation still depends on evidence supporting the assumptions.
+
+This sharpens our GUA-W discipline. We may state the causal question directly—"What is the effect of changing A on B?"—while reporting the observed statistical association separately. Only then do we explain why, under the design and assumptions, that association can be interpreted as an estimated causal effect.
+
+**Source:** [How and when to use causal and associational language](https://www.bmj.com/content/392/bmj-2025-085749), *BMJ* (published 17 February 2026).
+
+**What this witnesses:** Careful language keeps the target causal question distinct from the observed estimate and from the assumptions that permit causal interpretation.
+
 ### 13. When observational evidence can support causal inference
 
 The phrase "correlation does not equal causation" is a useful warning, but it can be misused to imply that observational studies can never support causal conclusions.
