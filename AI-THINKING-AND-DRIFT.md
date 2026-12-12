@@ -118,6 +118,7 @@ The investigator's output is itself part of the record and can be examined for a
 AI is an instrument participating in the investigation, not the authority that determines what the evidence is allowed to mean.
 
 **Drift is not an acceptable destination. Correction is part of the investigation.**
+100% Alignment with the Author. Drift is departure from 100% alignment
 
 ---
 
