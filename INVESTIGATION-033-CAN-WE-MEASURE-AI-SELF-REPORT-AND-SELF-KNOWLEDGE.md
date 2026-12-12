@@ -137,6 +137,28 @@ This adds a warning to our measurement protocol: high accuracy on ordinary test 
 
 **Source:** Zilu Tang et al., [“Interventional Training Reduces Causal Bypass in In-Context Introspection”](https://arxiv.org/abs/2610.38911), October 28, 2026. This is a preprint.
 
+### 5C. A stronger control: Does the report identify the signal, or merely detect disturbance?
+
+Emilio Ferrara's *Open-Weight Masked Introspection: Measuring What Language Models Can Report About Their Own Computation* (arXiv:2608.20569, version 2 dated December 9, 2026) provides a particularly important test of the experimental logic.
+
+The study tested eight open-weight models, ranging from 0.5B to 15B parameters, and additional larger-model settings. It compared three conditions:
+
+1. a concept vector deliberately injected into the model's activations;
+2. a sham condition with no intervention;
+3. a random direction scaled to produce a comparable effect on the model's next-token distribution.
+
+That third condition matters. A model might report that something happened simply because its computation was disturbed. If so, it has detected a disturbance, not identified the specific concept or internal change.
+
+Ferrara reports that self-reports often responded to disturbances and could sometimes identify where an intervention occurred, but generally carried little or no more information about the injected concept than the impact-matched random direction. In most reported concept-detection comparisons, the advantage over the matched control was very small. Meanwhile, linear probes could distinguish the concept from the control in the measured activations. The paper also reports that trained reporters could detect the particular replacements on which they were trained, while generalization remained limited.
+
+This result directly challenges an easy interpretation of earlier concept-injection experiments. A report that follows an intervention is not necessarily a report that identifies the content of that intervention. The report may be responding to the fact of disruption.
+
+**Source:** Emilio Ferrara, [“Open-Weight Masked Introspection: Measuring What Language Models Can Report About Their Own Computation”](https://arxiv.org/abs/2608.20569), version 2, December 9, 2026. This is a preprint.
+
+**Methodological consequence:** A sham control is not enough. The experiment also needs a control intervention matched for its effect on model output but unrelated to the target concept. Otherwise, disturbance detection can be mistaken for content-specific introspection.
+
+This sharpens our proposed Witness Test: it must test not only whether the report changes after an intervention, but whether the report distinguishes the intended internal change from a different change of comparable impact.
+
 ### 6. The measurement chain
 
 A credible experiment should make each link visible.
