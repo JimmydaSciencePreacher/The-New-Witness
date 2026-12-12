@@ -405,6 +405,14 @@ A control group does not become the same individual or specimen. It provides a d
 
 Where independent validation data are available, compare the estimated no-measurement outcome with those data. This does not mean every counterfactual can be directly verified: the unobserved outcome for a particular unit remains unobserved. It means that the estimation method should be tested against independent evidence capable of exposing poor fit, biased assumptions, or failed predictions. State when no suitable validation data exist, and do not describe an unvalidated estimate as independently confirmed.
 
+**Predictions to test in a counterfactual Witness investigation:**
+
+- If the baseline is stable and the comparison design is valid, the estimated no-intervention trajectory should be compatible with the control evidence.
+- If the system was already changing, a single pre-intervention reading will not adequately predict the later no-intervention condition.
+- If measurement changes the system, the measurement condition should diverge from an appropriate no-measurement or sham condition.
+- If the instrument drifts, reference checks should reveal changes in its performance.
+- If the comparison is poorly matched, the estimated counterfactual may fail when tested against additional independent data.
+
 ---
 
 ## 9. The measuring instrument needs examination too
