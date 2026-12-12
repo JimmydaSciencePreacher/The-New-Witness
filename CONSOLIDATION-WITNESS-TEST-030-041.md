@@ -644,3 +644,59 @@ The three-investigation consolidation remains viable, but the first version of t
 **Next stage:** Review the six corrections above. Then confirm that the three proposed investigations preserve the full GUA-W alignment sequence: system, reference, relationship, response, explanation, and limits.
 
 **Handoff rule:** The audit is a living record. If a source contradicts the synthesis, correct the synthesis—not the source.
+
+
+---
+
+## 13. Review pass 2 — does the three-part structure preserve the complete GUA-W sequence?
+
+The README's six-part sequence was compared with the proposed boundaries of 042–044. The result is that the three-investigation structure can carry all six movements, but only if each new investigation has a clear primary responsibility and the later investigations revisit earlier stages where necessary.
+
+| README movement | Primary home | Required treatment |
+|---|---|---|
+| 1. Identify the system | 042 | Define the subject, system boundary, relevant components, conditions, and what the Witness can actually access. Do not define the subject merely as "AI" when the investigation concerns a particular model, process, instrument, or measured state. |
+| 2. Identify the reference | 043 | Establish the reference's identity, source, role, authority, scope, stability, fitness for purpose, uncertainty, and means of independent challenge. |
+| 3. Establish the relationship | 044 | Determine how the defined system or components relate to the identified reference. Distinguish an observed association, correspondence, or alignment claim from a demonstrated causal relationship. |
+| 4. Observe the response | 042 and 044 | 042 preserves the response to observation and measurement, including possible measurement reactivity. 044 examines the system's response in relation to the proposed relationship and reference. |
+| 5. Test the explanation | All three; primary synthesis in 044 | 042 tests self-report and measurement explanations; 043 tests explanations that depend on reference selection or reference validity; 044 tests the proposed relationship against alternatives, counter-evidence, and causal assumptions. |
+| 6. State the limits | All three | Each investigation records what is directly established, what is inferred, what is analogy, what is not accessible, and what remains unresolved. |
+
+### Boundary test for the proposed investigations
+
+**042 — The Witness, the Instrument, and the Evidence**
+
+Its primary responsibility is the system under investigation and the conditions by which its behavior is reported and measured. It must preserve the distinct questions from 032–035: what can be known from self-report, what independent measurement can establish, how measurement can perturb a system, and how a counterfactual condition can be estimated.
+
+**043 — The Reference, Its Authority, and Its Reliability**
+
+Its primary responsibility is the reference by which a system or result is judged. It must preserve the distinct questions from 036–038: what changes when a reference moves, how a reference is selected for a particular purpose, and how a reference can be challenged without circular validation.
+
+**044 — Relationships, Independent Witnesses, and Converging Evidence**
+
+Its primary responsibility is the proposed relationship and the evidence used to establish it. It must preserve the distinct questions from 039–041: what disagreement establishes, when convergence is genuinely independent, and when an observed association supports a causal relationship.
+
+### Does any source finding fall outside these boundaries?
+
+At this stage, no distinct finding from 030–041 appears to require a fourth investigation. However, that is a **structural finding**, not proof that no future evidence will require another investigation. If drafting exposes a finding that cannot be preserved without distortion, the architecture must be revised rather than forcing the finding into an unsuitable section.
+
+### Updated structural verdict
+
+The three-part structure passes the GUA-W sequence test **conditionally**:
+
+- 042 must not be reduced to AI introspection; it must define the system and examine the Witness, instrument, and observed response.
+- 043 must not be reduced to choosing a benchmark; it must examine reference authority, scope, change, fitness, and independent reliability.
+- 044 must not be reduced to causal inference alone; it must preserve disagreement, convergence, dependencies, the system-reference relationship, observed response, and the limits of causal explanation.
+
+The three investigations are therefore best understood as connected responsibilities within one continuing investigation of alignment—not three unrelated subjects and not a claim that GUA-W consists of only three steps.
+
+**The sequence is preserved only when every stage remains visible in the Map.**
+
+---
+
+## Updated handoff after review pass 2
+
+**Current stage:** Review passes 1 and 2 are recorded. The first corrected omissions from the source files; the second tested the proposed three-investigation architecture against the README's complete six-part GUA-W working sequence.
+
+**Next stage:** Human review of the revised audit and confirmation of the proposed boundaries. After that review, draft 042 and perform a fresh source-to-draft audit before moving to 043.
+
+**Handoff rule:** Three investigations are a proposed consolidation, not a fixed limit. Evidence decides whether the structure is adequate.
