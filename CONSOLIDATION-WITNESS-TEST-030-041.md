@@ -102,7 +102,7 @@ Preserve:
 - The direction of accountability differs by claim type: theological claims answer to Scripture in context; scientific claims answer to appropriate scientific evidence and method.
 - Four evidence statuses must remain distinct: direct witness, interpretation, inference or hypothesis, and unknown or unresolved.
 - Saying "we can't prove that" does not end the inquiry. AI must state what has not been demonstrated, preserve what has been observed, and identify what further evidence could clarify the question.
-- Six named forms of drift: authority, evidence, category, certainty, scope, defensive, and negative drift.
+- Seven named forms of drift: authority, evidence, category, certainty, scope, defensive, and negative drift.
 - A visible correction procedure: return to the question and primary source, locate the departure, withdraw or revise the unsupported claim, rebuild, and preserve unresolved matters.
 
 **Destination:** The correction and accountability protocol must govern all three new investigations. Investigation 042 should demonstrate it directly because AI's own report is its subject.
@@ -536,3 +536,111 @@ The consolidation succeeds only if those distinctions survive.
 ---
 
 *The New Witness — GUA-W: God's Unified Architecture of Witness*
+
+
+---
+
+## 12. Review pass 1 — corrections required before this audit can govern drafting
+
+The first review compared the audit against the actual source files and the repository README. The three-part consolidation remains a promising structure, but the review found omissions and one counting error. These corrections are part of the audit record, not reasons to discard the work.
+
+### Correction 1 — Investigation 030 contains a distinct four-part AI Drift Test
+
+The first audit preserved the seven drift categories and the correction procedure, but it did not separately preserve the **AI Drift Test** established in Investigation 030.
+
+That test asks:
+
+1. **Author / Word:** What is the governing reference for this claim? In a theological claim, what does the relevant passage explicitly say in context?
+2. **Creation / Evidence:** What does the evidence actually witness? Which observations, measurements, or textual statements support the claim?
+3. **AI's reasoning:** What relationships has AI constructed from that evidence? Has it introduced assumptions, omitted contrary evidence, or moved beyond what the sources establish?
+4. **Alignment:** Does the conclusion remain accountable to the governing reference and the evidence, or has the reasoning drifted?
+
+Investigation 030 explicitly says this AI-focused audit is **not a replacement** for the established Four-Question Study Method. That distinction must remain explicit in 042–044. The AI Drift Test and the Four-Question Study Method are related, but they are not interchangeable.
+
+**Required destination:** Preserve the AI Drift Test as an operational check within 042–044, while keeping the Four-Question Study Method as the established recursive study method.
+
+### Correction 2 — Preserve the stated alignment aim without turning it into an unsupported measurement claim
+
+Investigation 030 ends with the statement:
+
+> 100% Alignment with the Author. Drift is departure from 100% alignment.
+
+The first audit did not record this statement. It must be preserved because it is part of the source investigation's stated aim.
+
+However, its use must remain disciplined. The statement records the investigation's governing theological aim; it does not by itself establish that an AI system's alignment can be numerically measured as 100% by a scientific instrument. Any operational measurement claim would require a separate definition, observable criteria, and evidence.
+
+**Required destination:** 042 should preserve the statement and clarify the distinction between the stated governing aim and any proposed empirical measure. 043–044 must remain accountable to the same alignment commitment.
+
+### Correction 3 — Restore the repository's central concept and working sequence
+
+The README identifies **ALIGNMENT** as the repository's central concept and defines it as:
+
+> Alignment is the relationship of a person, component, process, or system to an identifiable reference, authority, governing condition, or set of constraints.
+
+It also asks: **aligned with what, according to whose authority or which demonstrable governing conditions, and how can that relationship be witnessed?**
+
+The README's working investigation sequence is:
+
+1. Identify the system — define what is being examined.
+2. Identify the reference — establish the relevant authority, standard, frame, law, or condition.
+3. Establish the relationship — determine how the parts or agents relate to that reference.
+4. Observe the response — record actions, states, and measurable outcomes.
+5. Test the explanation — compare claims with primary evidence and consider counter-evidence.
+6. State the limits — distinguish direct evidence, interpretation, analogy, and open questions.
+
+The first audit's three movements—Witness, Reference, Relationship—do not yet make the **system and its boundary**, the **observed response**, or the **testing of the explanation** explicit enough. These are not optional details; they are part of the repository's stated working sequence.
+
+**Required structural refinement:**
+
+- 042 must explicitly identify the system being examined, its boundary, the Witness, the instrument or procedure, and the response being recorded. It should not begin and end with AI self-report alone.
+- 043 must examine the reference in relation to the defined system, including its role, scope, authority, stability, and fitness for purpose.
+- 044 must examine the proposed relationship to the reference, the response actually observed, the independence or dependence of evidence, and whether the explanation survives counter-evidence and causal scrutiny.
+- All three must state limits and unresolved questions.
+
+This does not require a fourth investigation. It requires the three proposed investigations to preserve the complete repository sequence rather than reducing GUA-W alignment to three headings.
+
+### Correction 4 — Preserve the exact boundary between the Triple Constraint Law and the Four-Question Method
+
+Investigation 031 states that the Triple Constraint Law examines whether a material claim is admissible within GUA-W:
+
+- **Biblical compliance:** for theological claims, consistency with the KJV Genesis 1–2 foundation and relevant Scriptural context, distinguishing explicit text from interpretation.
+- **Scientific coherence:** accurate representation of relevant evidence, methods, assumptions, scope, and limitations.
+- **GUA-W consistency:** preservation of the established governing order, distinctions, and relationships.
+
+The first audit summarized these correctly at a high level, but it omitted the explicit KJV Genesis 1–2 foundation and the source's explanation that the constraints determine whether a claim is admissible within GUA-W. Restore those details. Do not turn the three constraints into a numerical score, and do not let one constraint impersonate another.
+
+The Four-Question Method guides the inquiry; the Triple Constraint Law examines material claims. Both must remain distinct and active.
+
+### Correction 5 — Correct the drift-category count
+
+Investigation 030 lists **seven**, not six, forms of drift:
+
+1. Authority drift.
+2. Evidence drift.
+3. Category drift.
+4. Certainty drift.
+5. Scope drift.
+6. Defensive drift.
+7. Negative drift.
+
+The earlier phrase "six named forms" was a counting error. The list itself contained all seven. The count has been corrected above.
+
+### Correction 6 — Keep the original central questions verbatim
+
+The source-to-destination table is intended to preserve every original central question. The question for Investigation 041 has now been corrected to match its source wording exactly. In the final drafting audit, all twelve central questions must be checked verbatim against the source files, not reconstructed from summaries.
+
+### Review verdict
+
+The three-investigation consolidation remains viable, but the first version of this audit was **not yet complete enough to govern drafting**. It omitted the AI Drift Test, omitted Investigation 030's stated alignment aim, and did not sufficiently preserve the README's system–reference–relationship–response–explanation–limits sequence. These are now recorded as mandatory corrections.
+
+**No Investigation 042 should be drafted until these corrections are accepted and the three proposed boundaries are checked against the complete GUA-W working sequence.**
+
+---
+
+## Updated chat handoff
+
+**Current stage:** Consolidation Witness Test reviewed against all twelve source investigations and the repository README. Review pass 1 identified and recorded corrections.
+
+**Next stage:** Review the six corrections above. Then confirm that the three proposed investigations preserve the full GUA-W alignment sequence: system, reference, relationship, response, explanation, and limits.
+
+**Handoff rule:** The audit is a living record. If a source contradicts the synthesis, correct the synthesis—not the source.
