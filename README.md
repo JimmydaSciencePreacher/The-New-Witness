@@ -92,6 +92,7 @@ Investigations use a continuous sequence across The New Witness. Each investigat
   - [042-RH-03 — The Theta-Lift Existence Result: What Does the Lean Proof Actually Construct?](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-03.md) — examines the formal theta-lift target and its hypotheses.
   - [042-RH-04 — How the Lean Archive Constructs the Theta-Lift Existence Theorem](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-04.md) — traces the dimension threshold, nonvanishing, automorphy, projection, and weight/local compatibility steps.
   - [042-RH-05 — The Nonvanishing Mechanism: How Does the Theta-Lift Avoid Being Zero?](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-05.md) — reconstructs the local-to-global construction, matrix-coefficient control, Schur-type identity, tail estimate, and final integral contradiction in `NonVan_k`.
+  - [042-RH-06 — How Do Local Bump Functions Produce a Global Nonvanishing Witness?](INVESTIGATION-042-RIEMANN-HYPOTHESIS-LEAN-EXAMINATION-06.md) — examines `BumpAny_k` and `Datum_k`, including the lattice-based local subgroup, Schrödinger bump vector, separation property, doubling coefficient, and global support/transformation laws.
 
 Numbering is continuous; a new investigation receives the next available number rather than restarting at 001 in a different subject area.
 
