@@ -62,7 +62,17 @@ The study must preserve the distinction between what each passage explicitly say
 - `framework/ALIGNMENT-PRINCIPLE.md` — definition and conceptual boundaries.
 - `methodology/WITNESS-METHOD.md` — evidence and reasoning standards.
 - `theology/NOAH-AND-THE-EIGHT.md` — initial biblical case study.
-- `science/SCIENTIFIC-INVESTIGATION.md` — scientific application and safeguards.
+- `science/` — scientific investigations and safeguards.
+
+## Numbered investigations
+
+Investigations use a continuous sequence across The New Witness. Each investigation begins with its own title page, investigation number, research field, controlling concept, study discipline, status, and central question.
+
+- **001–029** — Scientific investigations: [Open the science investigation series](science/).
+- **030** — [The Witness Must Examine Its Own Thinking](INVESTIGATION-030-THE-WITNESS-MUST-EXAMINE-ITS-OWN-THINKING.md).
+- **031** — [Applying the Four-Question Method to AI](INVESTIGATION-031-APPLYING-THE-FOUR-QUESTION-METHOD-TO-AI.md).
+
+The next new investigation will be **032**. Numbering is continuous; a new investigation receives the next available number rather than restarting at 001 in a different subject area.
 
 ## The central question
 
